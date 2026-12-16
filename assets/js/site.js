@@ -858,3 +858,76 @@ document.documentElement.classList.add('js');
   new IntersectionObserver(function (es) { visible = es[0].isIntersecting; apply(); }, { threshold: 0 }).observe(block);
   if (mq.addEventListener) mq.addEventListener('change', apply); else if (mq.addListener) mq.addListener(apply);
 })();
+
+/* Home: client reviews. One review shown at a time; names (or Previous/Next on phones) switch between them.
+   Does nothing if the section is absent. Without JS every review stays visible and the names are jump links. */
+(function () {
+  var sec = document.querySelector('#beat-3.rr');
+  if (!sec) return;
+  var panel = sec.querySelector('.rr-panel');
+  var figs = Array.prototype.slice.call(sec.querySelectorAll('.rr-q'));
+  if (!panel || !figs.length) return;
+  var cur = sec.querySelector('.rr-cur');
+  var pager = sec.querySelector('.rr-pager');
+  var btns = Array.prototype.slice.call(sec.querySelectorAll('a.rr-name')).map(function (a, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'rr-name';
+    b.textContent = a.textContent;
+    b.setAttribute('aria-controls', 'rr-panel');
+    b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', function () { show(i); });
+    a.parentNode.replaceChild(b, a);
+    return b;
+  });
+  /* names: show the first few, the rest behind a "show more" button */
+  var SHOW = 4, list = sec.querySelector('.rr-names'), box = null, more = null, moreTxt = null, moreIco = null;
+  function setOpen(open) {
+    if (!box) return;
+    box.classList.toggle('is-open', open);
+    more.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreTxt.textContent = open ? 'Show fewer' : 'Show ' + (btns.length - SHOW) + ' more reviews';
+    moreIco.textContent = open ? '–' : '+';
+  }
+  if (list && btns.length > SHOW) {
+    if (!list.id) list.id = 'rr-names';
+    box = document.createElement('div');
+    box.className = 'rr-list';
+    list.parentNode.insertBefore(box, list);
+    box.appendChild(list);
+    btns.forEach(function (b, j) { if (j >= SHOW && b.parentNode) b.parentNode.classList.add('rr-extra'); });
+    more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'rr-more';
+    more.setAttribute('aria-controls', list.id);
+    moreIco = document.createElement('i');
+    moreIco.setAttribute('aria-hidden', 'true');
+    moreTxt = document.createElement('span');
+    more.appendChild(moreIco);
+    more.appendChild(moreTxt);
+    more.addEventListener('click', function () { setOpen(!box.classList.contains('is-open')); });
+    box.appendChild(more);
+    setOpen(false);
+  }
+  var at = -1;
+  function show(i) {
+    i = (i + figs.length) % figs.length;
+    if (i === at) return;
+    if (box && i >= SHOW && !box.classList.contains('is-open')) setOpen(true);
+    figs.forEach(function (f, j) { f.classList.toggle('is-on', j === i); f.hidden = j !== i; });
+    btns.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+    if (cur) cur.textContent = String(i + 1);
+    at = i;
+  }
+  var start = 0;
+  figs.forEach(function (f, j) { if (location.hash === '#' + f.id) start = j; });
+  show(start);
+  sec.classList.add('rr-js');
+  panel.setAttribute('aria-live', 'polite');
+  if (pager) {
+    pager.hidden = false;
+    var prev = pager.querySelector('.rr-prev'), next = pager.querySelector('.rr-next');
+    if (prev) prev.addEventListener('click', function () { show(at - 1); });
+    if (next) next.addEventListener('click', function () { show(at + 1); });
+  }
+})();
