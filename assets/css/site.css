@@ -3847,3 +3847,22 @@ body.t-topic .topic-list .arow:hover .athumb{box-shadow:0 12px 28px rgba(30,30,3
   .ay2 .closing h2{font-size:32px;line-height:40px}
 }
 .ay1b .cc h2.cc-q{font-size:22px;line-height:30px;font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-0.22px;color:var(--olive)}
+
+/* T-124: /contact/ now matches demo2's contact page (olive d2-banner hero section.d2-banner.d2m.ct-d2, no closing band).
+   From demo2 site.css lines 2787 and 2814-2835, every rule scoped to body.page-contact; the generic .d2-banner rules above supply the olive + amp-mark background. */
+body.page-contact .d2m .d2-kicker{color:#fff}
+body.page-contact main>section.ct-d2{padding:104px 0 112px;border-bottom:1px solid rgba(255,255,255,.35)}
+body.page-contact .ct-d2 .c-1-7,body.page-contact .ct-d2 .c-1-7 p,body.page-contact .ct-d2 .c-1-7 .lead,body.page-contact .ct-d2 .c-1-7 .eyebrow,body.page-contact .ct-d2 .cstep b,body.page-contact .ct-d2 .cstep .n{color:#fff}
+body.page-contact .ct-d2 .cstep{border-color:rgba(255,255,255,.35)}
+body.page-contact .ct-d2 h1{max-width:none}
+body.page-contact .ct-d2 .bcard{border-color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.14)}
+body.page-contact .ct-d2 .bcard h2{color:var(--olive)}
+body.page-contact .ct-d2 .bcard .btn{background:var(--olive);color:#fff;box-shadow:none}
+body.page-contact .ct-d2 .bcard .btn:hover{background:#5f6030;color:#fff}
+@media (max-width:1023px){
+  body.page-contact main>section.ct-d2{padding:88px 0 96px}
+}
+@media (max-width:760px){
+  body.page-contact main>section.ct-d2{padding:64px 0 72px}
+  body.page-contact .ct-d2 .bcard{margin-top:16px}
+}
