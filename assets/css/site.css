@@ -3351,3 +3351,27 @@ body.page-our-team .tm-who{margin-top:auto;padding-top:16px;font-size:15px;line-
 @media (max-width:1023px){body.page-our-team .tm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){body.page-our-team .tm-grid{grid-template-columns:1fr;gap:20px}}
 @media (prefers-reduced-motion:reduce){body.page-our-team .tm-card{transition:none}body.page-our-team .tm-card:hover{transform:none}}
+
+/* ---------- Our Team: As seen on cards in the From &insights style (T-111) ---------- */
+/* Values copied from demo2 .hf-ins-band / body.page-home .hm-media rules. Scoped to the Our Team "As seen on" section only. */
+body.page-our-team .tm-sec .tm-grid{margin-top:32px;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px}
+body.page-our-team .tm-sec .hf-ic{flex:1;min-width:0;display:flex;flex-direction:column;border:1px solid rgba(30,30,30,.12);border-radius:6px;background:var(--parch);color:var(--ink);text-decoration:none;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,border-color .25s ease}
+body.page-our-team .tm-sec .hf-ic.icA{padding:0;gap:0;overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .6s cubic-bezier(.2,.7,.2,1)}
+body.page-our-team .tm-sec .icA .icA-media{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--ink)}
+body.page-our-team .tm-sec .icA .icA-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+body.page-our-team .tm-sec .icA .icA-badge{position:absolute;left:10px;top:10px;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:4px;background:var(--ink);color:#fff;font-size:11px;line-height:17px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+body.page-our-team .tm-sec .icA .icA-badge svg{display:block}
+body.page-our-team .tm-sec .icA .icA-play{position:absolute;right:10px;bottom:10px;width:36px;height:36px;border-radius:50%;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+body.page-our-team .tm-sec .icA .icA-play svg{margin-left:2px;width:18px;height:18px}
+body.page-our-team .tm-sec .icA .icA-body{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px}
+body.page-our-team .tm-sec .icA .icA-t{font-family:var(--serif);font-weight:400;font-size:18px;line-height:25px;color:var(--ink);letter-spacing:-0.01em}
+body.page-our-team .tm-sec .hf-arr{display:inline-block;margin-left:6px;color:var(--ink);transition:transform .25s ease}
+body.page-our-team .tm-sec .hf-ic.icA:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+@media (hover:hover){
+  body.page-our-team .tm-sec .hf-ic.icA:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(0,0,0,.18);border-color:rgba(30,30,30,.35)}
+  body.page-our-team .tm-sec .icA:hover .icA-media img{transform:scale(1.04)}
+  body.page-our-team .tm-sec .icA:hover .hf-arr{transform:translateX(4px)}
+}
+@media (prefers-reduced-motion:reduce){body.page-our-team .tm-sec .hf-ic.icA,body.page-our-team .tm-sec .icA .icA-media img,body.page-our-team .tm-sec .hf-arr{transition:none!important}body.page-our-team .tm-sec .hf-ic.icA:hover{transform:none}body.page-our-team .tm-sec .icA:hover .icA-media img{transform:none}}
+@media (max-width:1279px){body.page-our-team .tm-sec .tm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){body.page-our-team .tm-sec .tm-grid{grid-template-columns:1fr;gap:16px}body.page-our-team .tm-sec .icA .icA-t{font-size:20px;line-height:28px}body.page-our-team .tm-sec .icA .icA-body{padding:16px 20px 20px}}
