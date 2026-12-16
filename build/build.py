@@ -42,7 +42,7 @@ SITE = [
     ("about-you-previous", "about-you-previous", "About you (previous version) – &amp;together (Demo)", "aboutyou",
      "We specialise in helping creative entrepreneurs turn business success into personal financial freedom.", False, "", "page-about-you"),
     ("contact", "contact", "Book your 15-minute call – &amp;together (Demo)", "contact",
-     "In 15 minutes, we'll get to know you and check we're the right fit. If it makes sense for you, we'll book a 90-minute deep dive into your finances.", False),
+     "In 15 minutes, we'll get to know you and check we're the right fit.", False),
 ]
 
 ABOUT = [("our-story", "Our story"), ("our-team", "Our team")]
