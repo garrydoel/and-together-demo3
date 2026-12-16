@@ -3351,3 +3351,88 @@ body.page-faqs .faq-d2 .faq-chips .chip:focus-visible{outline:2px solid #fff;out
   body.page-faqs .faq-d2 .d2-banner-in{grid-template-columns:minmax(0,1fr) 280px;gap:48px}
   body.page-faqs .faq-d2 h1{font-size:46px;line-height:54px}
 }
+
+/* =========================================================
+   T-100: olive opening banners (About you, Our story, Our team, Our approach, Our fees)
+   Flat olive #727337 with the logo ampersand (assets/img/amp-mark-logo.svg) faded at 8% white behind the copy,
+   cropped by the section edges, as in the Home "Built by founders" band. All text white (4.97:1).
+   Buttons parchment with ink text; focus rings white. Fees card stays a light card with its own dark text.
+   Scoped to section.t100-banner; ":root" prefix lifts these rules above the page-level hero rules.
+   ========================================================= */
+:root .t100-banner{background:var(--olive);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+:root .t100-banner::before{content:"";position:absolute;z-index:0;top:50%;left:calc(50% - 600px);width:760px;aspect-ratio:19/15.6;transform:translateY(-50%);background:url(../img/amp-mark-logo.svg) center/contain no-repeat;opacity:.08;pointer-events:none}
+:root .t100-banner>.wrap{position:relative;z-index:1}
+@media (max-width:1240px){:root .t100-banner::before{left:-40px}}
+@media (max-width:760px){:root .t100-banner::before{width:min(520px,135vw);left:-15vw}}
+/* Text */
+:root .t100-banner :is(h1,p,.kicker,.eb,.lead,.eyebrow,.ticks){color:#fff}
+:root .t100-banner .arrow,:root .t100-banner a.arrow:hover{color:#fff;text-decoration:underline;text-decoration-color:#fff;text-underline-offset:4px}
+/* Buttons */
+:root .t100-banner .btn{background:var(--parch);color:var(--ink);box-shadow:none}
+:root .t100-banner .btn:hover{background:#fff;color:var(--ink);box-shadow:none}
+/* Focus */
+:root .t100-banner :focus-visible,
+:root .t100-banner.ot .ot-act .btn:focus-visible,
+:root .t100-banner.ot .ot-item:focus-visible,
+:root .t100-banner .os-hero-cta .btn:focus-visible,
+:root .t100-banner .os-hero-cta .arrow:focus-visible,
+:root .t100-banner .os2-idx-l li a:focus-visible,
+:root .t100-banner .th-p:focus-visible{outline-color:#fff}
+/* Our story: four-part index */
+:root .t100-banner .os2-idx-h,
+:root .t100-banner .os2-idx-n,
+:root .t100-banner .os2-idx-t,
+:root .t100-banner .os2-idx-s,
+:root .t100-banner .os2-idx-a,
+:root .t100-banner .os2-idx-l li a{color:#fff}
+:root .t100-banner .os2-idx-l,
+:root .t100-banner .os2-idx-l li a{border-color:rgba(255,255,255,.4)}
+/* Our team: portrait captions */
+:root .t100-banner .th-p,
+:root .t100-banner .th-cap,
+:root .t100-banner .th-name{color:#fff}
+/* Our approach: three-pillar nav */
+:root .t100-banner.ot .ot-r .eyebrow{color:#fff}
+:root .t100-banner.ot .ot-list,
+:root .t100-banner.ot .ot-list li{border-color:rgba(255,255,255,.4)}
+:root .t100-banner.ot .ot-item{color:#fff}
+:root .t100-banner.ot .ot-num{color:transparent;-webkit-text-stroke-color:#fff}
+:root .t100-banner.ot .ot-item:hover .ot-num,
+:root .t100-banner.ot .ot-item:focus-visible .ot-num{color:#fff}
+:root .t100-banner.ot .ot-name,
+:root .t100-banner.ot .ot-item:hover .ot-name,
+:root .t100-banner.ot .ot-sub,
+:root .t100-banner.ot .ot-ch{color:#fff}
+:root .t100-banner.ot .ot-item:hover .ot-name{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+/* Our fees: "at a glance" card stays light, with a parchment edge on olive */
+:root .page-our-fees .t100-banner .feecard.fee-rows{border-color:var(--parch)}
+
+/* =========================================================
+   T-100: Google rating links always look like links
+   Home hero rating and quote band heading rating: the words are always underlined (1px, offset 5px),
+   2px on hover; an up-right arrow follows the words and nudges 2px up-right on hover. The "5.0" number in the
+   quote band heading and the stars are not underlined. Existing focus outlines unchanged.
+   ========================================================= */
+.home-hero.hh2 .gr-rating:hover > span:not(.sr-only),
+.grq .grq-rating:hover > span:not(.sr-only){text-decoration:none}
+.home-hero.hh2 .gr-rating > .gr-t,
+.grq .grq-rating > .gr-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.home-hero.hh2 .gr-rating:hover > .gr-t:not(.sr-only),
+.grq .grq-rating:hover > .gr-t:not(.sr-only){text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.home-hero.hh2 .gr-rating .gr-ext,
+.grq .grq-rating .gr-ext{flex:none;margin-left:-4px;transition:transform .2s ease}
+.grq .grq-rating .gr-ext{width:16px;height:16px}
+.home-hero.hh2 .gr-rating:hover .gr-ext,
+.grq .grq-rating:hover .gr-ext{transform:translate(2px,-2px)}
+@media (prefers-reduced-motion:reduce){
+  .home-hero.hh2 .gr-rating .gr-ext,
+  .grq .grq-rating .gr-ext{transition:none}
+}
+/* Quote band heading link stays on one row at 360-760px (stars, 5.0, words, arrow) */
+@media (max-width:760px){
+  .grq .grq-rating{gap:8px}
+  .grq .grq-rating > .gr-t{white-space:nowrap}
+  .grq .grq-rating .gr-ext{width:14px;height:14px}
+  .grq .grq-rating .gr-stars svg{width:20px;height:20px}
+}
+@media (max-width:374px){.grq .grq-rating .gr-stars svg{width:19px;height:19px}}
