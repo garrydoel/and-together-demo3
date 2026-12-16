@@ -163,7 +163,7 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
 {header(slug, R, HOME, section, dark)}<main id="main" tabindex="-1">
 {body.strip()}
 </main>
-{footer(R, HOME, "Closing photo: Daniel Olah / Unsplash" if slug == "home" else "")}<a class="to-top" href="#main" aria-label="Back to top"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg><span class="to-top-tx" aria-hidden="true">Back to top</span></a>
+{footer(R, HOME, "Hero and closing photo: Daniel Olah / Unsplash" if slug == "home" else "")}<a class="to-top" href="#main" aria-label="Back to top"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg><span class="to-top-tx" aria-hidden="true">Back to top</span></a>
 </body>
 </html>
 '''
