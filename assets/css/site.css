@@ -3327,3 +3327,11 @@ body:is(.t-hub,.t-topic) .d2m .chip:focus-visible{outline:2px solid #fff;outline
 @media (min-width:1024px) and (max-width:1279px){
   body.page-insights .ih-d2 .d2-banner-in{grid-template-columns:minmax(0,1fr) 280px;gap:48px}
 }
+/* T-115: &insights hub banner uses the Videos compact banner padding (Garry, 16 Dec). Hub only. */
+body.t-hub main>section.d2m.d2-banner.ih-d2{padding:72px 0 80px}
+@media (max-width:1023px){
+  body.t-hub main>section.d2m.d2-banner.ih-d2{padding:64px 0 64px}
+}
+@media (max-width:760px){
+  body.t-hub main>section.d2m.d2-banner.ih-d2{padding:48px 0 56px}
+}
