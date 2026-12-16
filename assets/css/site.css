@@ -3082,6 +3082,7 @@ noscript:has(.vnojs){display:block;position:absolute;inset:0}
 .home-hero.hh2 .gr-hq{color:#fff;margin-top:18px}
 .home-hero.hh2 .gr-hq blockquote p{font-family:var(--serif);font-style:italic;font-size:17px;line-height:24px;color:#fff;margin:0}
 .home-hero.hh2 .gr-hq figcaption{font-size:13px;line-height:20px;color:#fff}
+.home-hero.hh2 .gr-hq blockquote p+p{margin-top:8px}
 .gr-swap{flex-direction:column;align-items:flex-start;gap:4px;max-width:640px;margin-top:16px}
 .gr-swap blockquote p{font-family:var(--serif);font-style:italic;font-size:18px;line-height:26px;margin:0}
 .gr-swap figcaption{font-family:var(--sans);font-size:13px;line-height:20px}
