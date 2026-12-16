@@ -3769,3 +3769,50 @@ body.page-our-fees .fx-parts td{white-space:nowrap}
 @media (max-width:1199px){body.page-our-fees .fx-glance .feecard.fee-rows{max-width:760px}}
 body.page-our-fees li.rule h3{color:#5C5D2C}
 
+/* =========================================================
+   T-116: &insights topic pages (body.t-topic: founders-wealth, investing, advice-and-fees, about-together) lay their
+   article rows out as a card grid, per garry-refs/insights-grid-layout-0815.png: no card box; 16:9 image, date line,
+   serif title, "Watch the video →"-style link. CSS only, scoped to body.t-topic .topic-list; no global .arow rule touched.
+   Columns: 4 at >=1024px, 2 at 601-1023px, 1 at <=600px. Overrides the .arow mobile rules (max-width 1023px / 760px) too.
+   No reveal/opacity: site.js adds no data-reveal on topic pages, so cards show without JS and with reduced motion.
+   ========================================================= */
+body.t-topic .topic-list .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:28px;row-gap:48px;align-items:stretch}
+body.t-topic .topic-list .arow,
+body.t-topic .topic-list .arow:first-child{position:relative;display:flex;flex-direction:column;align-items:stretch;grid-template-columns:none;gap:0;padding:0;border-top:0;border-radius:var(--r)}
+body.t-topic .topic-list .arow>[class*="c-"]{grid-column:auto}
+body.t-topic .topic-list .arow .athumb{width:100%;max-width:none;aspect-ratio:16/9;margin:0;border-radius:var(--r)}
+body.t-topic .topic-list .arow .abody{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding-top:20px}
+body.t-topic .topic-list .arow .abody>p{max-width:none}
+/* date line: eyebrow text unchanged in HTML ("Guide · date" / "Video · date"), shown small, olive, sentence case */
+body.t-topic .topic-list .arow .eyebrow{margin:0;font-size:13px;line-height:20px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--olive-dk)}
+body.t-topic .topic-list .arow .t{font-family:var(--serif);font-weight:400;font-size:18px;line-height:26px;letter-spacing:-0.01em;color:var(--ink);margin:12px 0 16px}
+/* Deliberate: the reference card shows only image, date, title and link, so the summary is hidden visually.
+   The summary paragraphs are still in the HTML; this rule alone hides them. */
+body.t-topic .topic-list .arow .abody>p.fs16{display:none}
+/* link sits at the foot of the card; decorative arrow after the text (not underlined: inline-block stops the underline) */
+body.t-topic .topic-list .arow .ulink{display:inline-block;margin-top:auto;align-self:flex-start;color:var(--olive-dk);font-size:15px}
+body.t-topic .topic-list .arow .ulink::after{content:"\2192";display:inline-block;margin-left:8px;text-decoration:none}
+/* whole card clickable, same overlay trick as .acard */
+body.t-topic .topic-list .arow .ulink::before{content:"";position:absolute;inset:0;z-index:1}
+body.t-topic .topic-list .arow:hover .ulink{text-decoration-thickness:2px}
+body.t-topic .topic-list .arow .athumb{transition:none}
+body.t-topic .topic-list .arow:hover .athumb{box-shadow:0 12px 28px rgba(30,30,30,.14)}
+@media (prefers-reduced-motion:no-preference){
+  body.t-topic .topic-list .arow .athumb{transition:box-shadow .2s ease}
+}
+@supports selector(:has(*)){
+  body.t-topic .topic-list .arow:has(.ulink:focus-visible){outline:2px solid var(--olive);outline-offset:3px}
+  body.t-topic .topic-list .arow .ulink:focus-visible{outline:none}
+}
+@media (max-width:1023px){
+  body.t-topic .topic-list .wrap{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;row-gap:40px}
+  body.t-topic .topic-list .arow,
+  body.t-topic .topic-list .arow:first-child{grid-template-columns:none;gap:0}
+  body.t-topic .topic-list .arow .athumb{max-width:none}
+}
+@media (max-width:760px){
+  body.t-topic .topic-list .arow .t{font-size:18px;line-height:26px}
+}
+@media (max-width:600px){
+  body.t-topic .topic-list .wrap{grid-template-columns:minmax(0,1fr);row-gap:40px}
+}
