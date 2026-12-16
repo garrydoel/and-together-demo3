@@ -3190,3 +3190,102 @@ body.page-home #beat-5 .trail-wrap .stp .t2{max-width:30ch}
   body.page-home #beat-5 .trail-wrap .stp .t1,body.page-home #beat-5 .trail-wrap .stp .t2{padding-right:0}
   body.page-home #beat-5 .trail-wrap .stp .t2{max-width:none}
 }
+
+/* ---------- Home: client reviews ----------
+   One review at a time beside a list of names. Scoped to .page-home #beat-3.rr.
+   Without JS (no .rr-js) every review is stacked in full and the names are jump links. */
+.page-home #beat-3.rr{background:var(--parch);color:var(--ink);padding:80px 0}
+.page-home #beat-3.rr :focus-visible{outline:2px solid var(--olive-dk);outline-offset:3px;border-radius:2px}
+#beat-3.rr .rr-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px 96px;align-items:start}
+#beat-3.rr .rr-h{font-size:40px;line-height:50px;color:var(--olive);margin:0 0 20px}
+#beat-3.rr .rr-line{margin:0}
+#beat-3.rr .rr-gr{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:var(--sans);font-size:15px;line-height:22px;font-weight:500;color:var(--ink);text-decoration:none}
+#beat-3.rr .rr-gr .gr-stars{display:inline-flex;gap:2px;color:var(--olive)}
+#beat-3.rr .rr-gr .gr-stars svg{width:17px;height:17px;fill:currentColor;display:block}
+#beat-3.rr .rr-gr-sep{color:var(--olive-dk)}
+#beat-3.rr .rr-gr-go{color:var(--olive-dk);font-weight:600;white-space:nowrap}
+#beat-3.rr .rr-gr-go i{font-style:normal}
+#beat-3.rr .rr-gr:hover .rr-gr-go{text-decoration:underline;text-underline-offset:4px}
+
+/* names */
+#beat-3.rr .rr-names{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid rgba(30,30,30,.14)}
+#beat-3.rr .rr-names li{border-bottom:1px solid rgba(30,30,30,.14)}
+#beat-3.rr .rr-name{display:block;width:100%;text-align:left;padding:11px 0;font-family:var(--sans);font-size:16px;line-height:24px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:6px;transition:color .2s ease,text-decoration-color .2s ease}
+#beat-3.rr .rr-name:hover{text-decoration-color:rgba(30,30,30,.3)}
+#beat-3.rr .rr-name[aria-pressed="true"]{color:var(--olive-dk);font-weight:600;text-decoration-color:var(--olive)}
+
+/* names: show more (JS only; the wrapper and button are created by the script) */
+@media screen{
+  #beat-3.rr.rr-js .rr-list:not(.is-open) .rr-extra{display:none}
+  #beat-3.rr.rr-js .rr-list.is-open .rr-extra{animation:rr-fade .25s ease both}
+}
+@keyframes rr-fade{from{opacity:0}to{opacity:1}}
+#beat-3.rr .rr-more{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin:6px 0 0;padding:0;border:0;background:transparent;font-family:var(--sans);font-size:15px;line-height:22px;font-weight:600;color:var(--olive-dk);text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:6px;transition:text-decoration-color .2s ease}
+#beat-3.rr .rr-more:hover{text-decoration-color:var(--olive)}
+#beat-3.rr .rr-more i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1.5px solid var(--olive-dk);border-radius:50%;font-style:normal;font-size:16px;line-height:1;flex:none}
+@media print{#beat-3.rr .rr-more{display:none!important}}
+
+/* Previous / Next (phones, JS only) */
+#beat-3.rr .rr-pager{display:none}
+#beat-3.rr .rr-pager[hidden]{display:none!important}
+#beat-3.rr .rr-pager button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--olive-dk);border-radius:var(--r);font-family:var(--sans);font-size:15px;font-weight:600;color:var(--olive-dk);background:transparent;transition:background-color .2s ease,color .2s ease}
+#beat-3.rr .rr-pager button:hover{background:var(--olive-dk);color:#fff}
+#beat-3.rr .rr-pager i{font-style:normal;font-size:18px;line-height:1}
+#beat-3.rr .rr-count{margin:0;font-family:var(--sans);font-size:15px;line-height:22px;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* reviews */
+#beat-3.rr .rr-q{margin:0;scroll-margin-top:24px}
+#beat-3.rr .rr-q+.rr-q{margin-top:48px;padding-top:48px;border-top:1px solid rgba(30,30,30,.14)}
+#beat-3.rr .rr-q blockquote::before{content:"\201C";content:"\201C"/"";display:block;height:36px;font-family:var(--serif);font-size:80px;line-height:1;color:var(--olive)}
+#beat-3.rr .rr-q blockquote p{font-family:var(--serif);font-weight:400;font-size:22px;line-height:35px;letter-spacing:-.005em;color:var(--ink);max-width:34em;margin:0;text-wrap:pretty}
+#beat-3.rr .rr-q blockquote p+p{margin-top:18px}
+#beat-3.rr .rr-q figcaption{display:flex;align-items:center;gap:14px;margin-top:28px;font-family:var(--sans);font-size:15px;line-height:22px;font-weight:600;color:var(--olive-dk)}
+#beat-3.rr .rr-q figcaption::before{content:"";width:28px;height:2px;background:var(--olive);flex:none}
+
+/* with JS: only the current review is laid out (the rest are [hidden] / display:none), so the panel
+   is as tall as the review on show. On two-column layouts the panel stretches to the grid row, which
+   is at least as tall as the names column, so the section never drops below the list. */
+#beat-3.rr.rr-js .rr-panel{display:block;align-self:stretch}
+#beat-3.rr.rr-js .rr-panel .rr-q{margin:0;padding:0;border:0}
+#beat-3.rr.rr-js .rr-q[hidden],#beat-3.rr.rr-js .rr-q:not(.is-on){display:none}
+#beat-3.rr.rr-js .rr-q.is-on{animation:rr-in .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rr-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media print{#beat-3.rr.rr-js .rr-panel .rr-q,#beat-3.rr.rr-js .rr-panel .rr-q[hidden]{display:block;animation:none;margin-top:32px}#beat-3.rr .rr-pager{display:none!important}}
+
+@media (max-width:1023px){
+  #beat-3.rr .rr-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  #beat-3.rr .rr-names{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:28px;border:0}
+  #beat-3.rr .rr-names li{border:0}
+  #beat-3.rr .rr-name{width:auto;padding:8px 0}
+}
+@media (min-width:761px) and (max-width:1023px){
+  /* names wrap inline with the show-more button at the end of the row */
+  #beat-3.rr.rr-js .rr-list{margin-top:28px}
+  #beat-3.rr.rr-js .rr-names{display:inline;margin:0}
+  #beat-3.rr.rr-js .rr-names li{display:inline}
+  #beat-3.rr.rr-js .rr-name{display:inline-block;margin:0 28px 4px 0;vertical-align:middle}
+  #beat-3.rr.rr-js .rr-more{margin:0 0 4px;vertical-align:middle}
+}
+@media (max-width:760px){
+  .page-home #beat-3.rr{padding:56px 0}
+  #beat-3.rr .rr-h{font-size:30px;line-height:38px;margin-bottom:16px}
+  #beat-3.rr .rr-gr{font-size:14px;line-height:20px}
+  #beat-3.rr .rr-gr .gr-stars svg{width:16px;height:16px}
+  #beat-3.rr .rr-gr-sep{display:none}
+  #beat-3.rr .rr-gr-go{flex-basis:100%}
+  #beat-3.rr .rr-grid{gap:28px}
+  #beat-3.rr.rr-js .rr-names{display:none}
+  #beat-3.rr.rr-js .rr-more{display:none}
+  #beat-3.rr.rr-js .rr-pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(30,30,30,.14)}
+  #beat-3.rr .rr-q blockquote::before{font-size:64px;height:28px}
+  #beat-3.rr .rr-q blockquote p{font-size:19px;line-height:30px}
+  #beat-3.rr .rr-q blockquote p+p{margin-top:14px}
+  #beat-3.rr .rr-q+.rr-q{margin-top:40px;padding-top:40px}
+  #beat-3.rr .rr-q figcaption{margin-top:22px}
+}
+@media (max-width:380px){
+  #beat-3.rr .rr-pager button{padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  #beat-3.rr .rr-name,#beat-3.rr .rr-pager button,#beat-3.rr.rr-js .rr-q,#beat-3.rr.rr-js .rr-q.is-on,#beat-3.rr .rr-more,#beat-3.rr.rr-js .rr-list .rr-extra{transition:none!important;transform:none!important;animation:none!important}
+}
