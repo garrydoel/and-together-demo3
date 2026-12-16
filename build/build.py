@@ -15,7 +15,8 @@ PAGES = ROOT / "build" / "pages"
 # slug, output dir, title, nav section, meta description (page's own copy), dark header?
 SITE = [
     ("home", "", "&amp;together – Financial freedom for founders and leaders (Demo)", None,
-     "Financial planning with clarity, not complexity. Know when work becomes optional, exit when you're ready and live life on your terms.", True),
+     "Financial planning with clarity, not complexity. Know when work becomes optional, exit when you're ready and live life on your terms.", True,
+     '<link rel="stylesheet" href="assets/css/home.css">'),
     ("our-story", "our-story", "Our story – &amp;together (Demo)", "about",
      "Built around you. We started with one question: if we were the clients, what would we want? The answer shaped our independence, our fees and how we invest.", False),
     # Our story now carries Our purpose too (Garry 14 Dec 16:13 UK, Option B). Pre-merge copy of Our story lives at /our-story-previous/ (noindex, unlinked, tag story-purpose-pre-merge).
@@ -175,6 +176,8 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
     _v = hashlib.md5((ROOT / "assets/css/site.css").read_bytes() + (ROOT / "assets/js/site.js").read_bytes()).hexdigest()[:8]
     html = re.sub(r'(assets/css/site\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _v + '"', html)
     html = re.sub(r'(assets/js/site\.js)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _v + '"', html)
+    _vh = hashlib.md5((ROOT / "assets/css/home.css").read_bytes()).hexdigest()[:8]
+    html = re.sub(r'(assets/css/home\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vh + '"', html)
     out.write_text(html, encoding="utf-8")
     print("wrote", out.relative_to(ROOT))
 
