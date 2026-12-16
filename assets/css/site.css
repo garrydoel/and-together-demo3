@@ -3769,3 +3769,6 @@ body.page-our-fees .fx-parts td{white-space:nowrap}
 @media (max-width:1199px){body.page-our-fees .fx-glance .feecard.fee-rows{max-width:760px}}
 body.page-our-fees li.rule h3{color:#5C5D2C}
 
+/* T-125: homepage closing band two-button row (from Demo2) */
+body.page-home #beat-7 .hm-cta2{display:flex;flex-wrap:wrap;gap:16px}
+@media (max-width:760px){body.page-home #beat-7 .hm-cta2{flex-direction:column}body.page-home #beat-7 .hm-cta2 .btn{width:100%}}
