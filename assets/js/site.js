@@ -936,3 +936,45 @@ document.documentElement.classList.add('js');
   var nf = document.querySelector('.page-home [data-hm-news]');
   if (nf) nf.addEventListener('submit', function (e) { e.preventDefault(); });
 })();
+
+/* Our Fees page, from demo2 (T-112) */
+(function () {
+  var form = document.getElementById('fee-calc');
+  if (!form) return;
+  var amt = document.getElementById('fc-amount'), yrs = document.getElementById('fc-years');
+  var R = 0.07, F1 = 0.01, F2 = 0.0167, MIN = 1000, MAX = 100000000;
+  var q = function (k) { return form.querySelector('[data-fc="' + k + '"]'); };
+  var fmt = function (n) { return Math.round(n).toLocaleString('en-GB'); };
+  amt.readOnly = false; yrs.readOnly = false;
+  function err(input, msg) {
+    var id = input.id + '-err', e = document.getElementById(id);
+    if (!msg) { if (e) e.remove(); input.removeAttribute('aria-invalid'); input.setAttribute('aria-describedby', input.id + '-hint'); return; }
+    if (!e) { e = document.createElement('span'); e.className = 'fx-err'; e.id = id; input.parentNode.appendChild(e); }
+    e.textContent = msg; input.setAttribute('aria-invalid', 'true');
+    input.setAttribute('aria-describedby', input.id + '-hint ' + id);
+  }
+  var timer;
+  function calc() {
+    var a = parseFloat(String(amt.value).replace(/[^0-9.]/g, '')), n = parseInt(yrs.value, 10), ok = true;
+    if (!(a >= MIN && a <= MAX)) { err(amt, 'Enter an amount between £1,000 and £100,000,000.'); ok = false; } else err(amt);
+    if (!(n >= 1 && n <= 50)) { err(yrs, 'Enter a number of years between 1 and 50.'); ok = false; } else err(yrs);
+    if (!ok) return;
+    var v1 = a * Math.pow(1 + R - F1, n), v2 = a * Math.pow(1 + R - F2, n);
+    q('amount').textContent = fmt(a);
+    q('years').textContent = n;
+    if (q('years').nextSibling) q('years').nextSibling.textContent = n === 1 ? ' year' : ' years';
+    q('v1').textContent = fmt(v1); q('v2').textContent = fmt(v2);
+    q('diff').textContent = fmt(Math.round(v1) - Math.round(v2));
+    q('b1').style.width = '100%'; q('b2').style.width = (v2 / v1 * 100).toFixed(2) + '%';
+  }
+  function later() { clearTimeout(timer); timer = setTimeout(calc, 350); }
+  amt.addEventListener('input', later); yrs.addEventListener('input', later);
+  amt.addEventListener('blur', function () {
+    var a = parseFloat(String(amt.value).replace(/[^0-9.]/g, ''));
+    if (a >= MIN && a <= MAX) amt.value = fmt(a);
+    calc();
+  });
+  yrs.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+
+})();

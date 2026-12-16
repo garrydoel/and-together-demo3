@@ -3684,3 +3684,88 @@ body.t-hub main>section.d2m.d2-banner.ih-d2{padding:72px 0 80px}
   body.t-hub main>section.d2m.d2-banner.ih-d2{padding:48px 0 56px}
 
 }
+
+/* ---------- Our Fees page, from demo2 (T-112) ---------- */
+/* demo2's global ".amp-mark,.te-amp" image rule, scoped to this page so other demo3 pages keep their own ampersand */
+body.page-our-fees .amp-mark,body.page-our-fees .te-amp{display:block;width:.86em;height:.71em;color:transparent!important;background:url(../img/amp-mark.svg) center/contain no-repeat;overflow:hidden;text-indent:-9999px}
+.d2-amp{display:block;pointer-events:none;user-select:none;-webkit-user-select:none}
+
+body.page-our-fees .ph{display:block;margin:16px 0;padding:14px 18px;border:1px dashed rgba(30,30,30,.35);border-radius:var(--r);background:transparent;color:#5c5c5c;font-family:var(--sans);font-size:15px;line-height:24px;font-style:normal;font-weight:400}
+body.page-our-fees span.ph{display:inline-block;margin:0;padding:2px 8px}
+body.page-our-fees .olive .ph,body.page-our-fees .charcoal .ph,body.page-our-fees .d2-banner .ph,body.page-our-fees .hf .ph{border-color:rgba(255,255,255,.5);color:#fff}
+
+body.page-our-fees .fx-glance .g{align-items:start;row-gap:48px}
+body.page-our-fees .fx-glance h2{margin-bottom:20px}
+body.page-our-fees .fx-total{margin:0 0 36px}
+body.page-our-fees .fx-parts{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--rule);border-radius:var(--r)}
+body.page-our-fees .fx-parts caption{text-align:left;caption-side:top;margin-bottom:12px}
+body.page-our-fees .fx-parts th,body.page-our-fees .fx-parts td{padding:14px 20px;border-top:1px solid var(--rule);text-align:left;vertical-align:middle;font-size:15px;line-height:22px}
+body.page-our-fees .fx-parts tbody tr:first-child th,body.page-our-fees .fx-parts tbody tr:first-child td{border-top:0}
+body.page-our-fees .fx-parts th{font-weight:600;color:var(--ink)}
+body.page-our-fees .fx-parts th small{display:block;font-weight:400;font-size:13px;line-height:18px}
+body.page-our-fees .fx-parts td{text-align:right}
+body.page-our-fees .fx-parts .ph{font-size:13px;line-height:20px}
+body.page-our-fees .fx-parts tfoot th,body.page-our-fees .fx-parts tfoot td{background:#000;color:#fff;border-top:0}
+body.page-our-fees .fx-parts tfoot td{font-family:var(--serif);font-size:18px;line-height:26px}
+
+body.page-our-fees .fx-calc-sec .g{align-items:start;row-gap:40px}
+body.page-our-fees .fx-calc{background:var(--linen);border-radius:var(--r);padding:36px}
+body.page-our-fees .fx-fields{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+body.page-our-fees .fx-field label{display:block;font-weight:600;font-size:15px;line-height:22px;margin-bottom:8px;color:var(--ink)}
+body.page-our-fees .fx-field input{width:100%;height:56px;padding:0 16px;border:1px solid #8a8a7a;border-radius:var(--r);background:#fff;font:500 20px/1 var(--sans);color:var(--ink)}
+body.page-our-fees .fx-field input:focus-visible{outline:2px solid var(--olive);outline-offset:2px;border-color:var(--olive)}
+body.page-our-fees .fx-field input[readonly]{background:#fff;color:var(--ink);cursor:default}
+body.page-our-fees .fx-hint{display:block;font-size:13px;line-height:20px;margin-top:6px;color:#55554a}
+body.page-our-fees .fx-out{display:block;margin-top:32px;border-top:1px solid var(--rule);padding-top:24px}
+body.page-our-fees .fx-sum{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 16px}
+body.page-our-fees .fx-row{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:16px;margin-bottom:18px}
+body.page-our-fees .fx-lab{margin:0;font-size:15px;line-height:22px;color:var(--ink)}
+body.page-our-fees .fx-val{margin:0;font-family:var(--serif);font-size:28px;line-height:36px;color:var(--ink);font-variant-numeric:tabular-nums}
+body.page-our-fees .fx-bar{grid-column:1/-1;display:block;height:10px;margin-top:8px;background:rgba(30,30,30,.08);border-radius:5px;overflow:hidden}
+body.page-our-fees .fx-bar i{display:block;height:100%;border-radius:5px;transition:width .4s ease}
+body.page-our-fees .fx-us .fx-bar i{background:var(--olive)}
+body.page-our-fees .fx-ind .fx-bar i{background:#8a8a7a}
+body.page-our-fees .fx-diff{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:16px;margin-top:24px;padding:18px 20px;background:var(--olive);color:#fff;border-radius:var(--r)}
+body.page-our-fees .fx-diff .fx-lab{color:#fff;font-weight:600}
+body.page-our-fees .fx-diff .fx-val{color:#fff;font-size:32px;line-height:40px}
+body.page-our-fees .fx-assume{margin:20px 0 0;font-size:13px;line-height:20px;color:#55554a}
+body.page-our-fees .fx-assume .ph{display:inline;padding:1px 6px;font-size:13px;line-height:20px;border-color:rgba(30,30,30,.35);color:#55554a}
+body.page-our-fees .fx-err{display:block;font-size:13px;line-height:20px;margin-top:6px;color:#8a1f11;font-weight:600}
+@media (prefers-reduced-motion:reduce){body.page-our-fees .fx-bar i{transition:none}}
+@media (max-width:1023px){
+  body.page-our-fees .fx-glance .c-1-6,body.page-our-fees .fx-glance .c-7-13,
+  body.page-our-fees .fx-calc-sec .c-1-6,body.page-our-fees .fx-calc-sec .c-7-13{grid-column:1/-1}
+}
+@media (max-width:760px){
+  body.page-our-fees .fx-calc{padding:24px 20px}
+  body.page-our-fees .fx-fields{grid-template-columns:1fr}
+  body.page-our-fees .fx-val{font-size:24px;line-height:32px}
+  body.page-our-fees .fx-diff .fx-val{font-size:26px;line-height:34px}
+  body.page-our-fees .fx-parts th,body.page-our-fees .fx-parts td{padding:12px 14px}
+}
+
+body.page-our-fees .fx-glance .feecard.fee-rows{background:#fff;border:1px solid #727337;border-radius:4px;box-shadow:none;padding:27px 31px 23px}
+body.page-our-fees .fx-glance .ftable tbody th,body.page-our-fees .fx-glance .ftable tbody td{border-top-color:rgba(30,30,30,.14)}
+body.page-our-fees .fx-glance .ftable tbody tr:last-child .fu{border-radius:0 0 4px 4px}
+body.page-our-fees .fx-glance .ftable thead th.u,body.page-our-fees .fx-glance .ftable .fu{background:#727337;color:#fff}
+body.page-our-fees .fx-glance .ftable .fu small{color:#fff}
+html.rv-on body.page-our-fees .fx-glance .fee-rows.fx tbody tr,html.rv-on body.page-our-fees .fx-glance .fee-rows.fx thead tr{animation:none}
+body.page-our-fees .fx-parts tfoot th,body.page-our-fees .fx-parts tfoot td{background:#727337}
+body.page-our-fees .fx-parts tfoot td{white-space:nowrap}
+@media (max-width:760px){body.page-our-fees .fx-glance .feecard.fee-rows{padding:19px 15px}body.page-our-fees .fx-parts tfoot td{white-space:normal}}
+body.page-our-fees .fx-glance .g{row-gap:0}
+body.page-our-fees .fx-glance-intro{grid-row:1}
+body.page-our-fees .fx-glance-parts{grid-row:2}
+body.page-our-fees .fx-glance-table{grid-row:1/span 2}
+@media (max-width:1023px){body.page-our-fees .fx-glance-table{grid-row:2;margin-bottom:40px}body.page-our-fees .fx-glance-parts{grid-row:3}}
+@media (max-width:1199px){
+  body.page-our-fees .fx-glance .c-1-6,body.page-our-fees .fx-glance .c-7-13{grid-column:1/-1}
+  body.page-our-fees .fx-glance-intro{max-width:760px}
+  body.page-our-fees .fx-glance-table{grid-row:2;margin-bottom:48px}
+  body.page-our-fees .fx-glance-parts{grid-row:3;max-width:760px}
+}
+body.page-our-fees .fx-parts td{white-space:nowrap}
+@media (max-width:760px){body.page-our-fees .fx-parts td{padding-left:6px}body.page-our-fees .fx-parts .ph{font-size:12px;padding:2px 6px}}
+@media (max-width:1199px){body.page-our-fees .fx-glance .feecard.fee-rows{max-width:760px}}
+body.page-our-fees li.rule h3{color:#5C5D2C}
+
