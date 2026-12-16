@@ -3569,3 +3569,74 @@ body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 :is(.pf-story,.pf-othe
 @media (max-width:760px){body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-hero.pf-d2{padding:16px 0 56px;background-position:right -90px bottom 24px}}
 /* T-117: demo2 line 2605 ".amp-mark{...}" draws the quote band ampersand as amp-mark.svg; demo3 lacks it, so it is copied here scoped to the two profile pages. */
 body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .amp-mark{display:block;width:.86em;height:.71em;color:transparent!important;background:url(../img/amp-mark.svg) center/contain no-repeat;overflow:hidden;text-indent:-9999px}
+
+/* ---------- T-110 Our story: demo2 banner and story blocks ----------
+   /our-story/ now matches demo2's story page (<div class="os2 os3">: olive d2-banner with the amp mark,
+   "Our story in four parts" side nav, Part 1-4 sections, quote, founders). Rules copied from demo2's site.css.
+   Everything is scoped under .os3, which only the new story page uses, so no other page changes
+   (the shared .os2-* rules above are identical in demo2 and are reused as they are).
+   Reveal motion and reduced motion use the existing [data-reveal] rules; nothing here hides content without JS. */
+.os3 .d2-banner{position:relative;overflow:hidden;isolation:isolate;background-color:var(--olive);color:#fff;padding:128px 0 112px;
+  background-image:url(../img/amp-mark.svg);background-repeat:no-repeat;background-size:min(760px,62vw) auto;background-position:right max(-80px,calc(50% - 720px)) center}
+.os3 .d2-banner::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--olive);opacity:.92}
+.os3 .d2-banner-in{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
+.os3 .d2-banner-main{max-width:760px}
+.os3 .d2-banner .d2-kicker{font-family:var(--sans);font-size:13px;line-height:1.6;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;margin:0 0 20px}
+.os3 .d2-banner h1{color:#fff;font-size:56px;line-height:64px;margin:0 0 28px;max-width:20ch}
+.os3 .d2-banner h2,.os3 .d2-banner h3{color:#fff}
+.os3 .d2-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px}
+.os3 .d2-banner .btn{background:var(--parch);color:var(--ink)}
+.os3 .d2-banner .btn:hover{background:#fff;color:var(--ink)}
+.os3 .d2-banner .btn.btn-out{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.os3 .d2-banner .btn.btn-out:hover{background:#fff;color:var(--ink)}
+.os3 .d2-banner :focus-visible{outline:2px solid #fff;outline-offset:4px}
+.os3 .d2-banner-side{border-top:1px solid rgba(255,255,255,.35);padding-top:24px}
+.os3 .d2-side-nav{list-style:none;margin:0;padding:0}
+.os3 .d2-side-nav li{margin:0;border-bottom:1px solid rgba(255,255,255,.22)}
+.os3 .d2-side-nav a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 4px;color:#fff;font-size:17px;line-height:26px;font-weight:500;text-decoration:none}
+.os3 .d2-side-nav a::after{content:"›";display:inline-block;font-size:20px;line-height:1;transition:transform .25s ease}
+.os3 .d2-side-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.os3 .d2-side-nav a:hover::after{transform:translateX(4px)}
+.os3 .d2-side-nav a[aria-current]{font-weight:700}
+.os3 .d2-side-nav a:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){.os3 .d2-side-nav a::after{transition:none}.os3 .d2-side-nav a:hover::after{transform:none}}
+@media (min-width:1024px){
+  .os3 .d2-banner-in{grid-template-columns:minmax(0,1fr) 320px;gap:80px}
+  .os3 .d2-banner-side{border-top:0;padding-top:0;border-left:1px solid rgba(255,255,255,.35);padding-left:40px;align-self:end}
+}
+@media (max-width:1023px){
+  .os3 .d2-banner{padding:96px 0 80px;background-size:min(560px,80vw) auto;background-position:right -40px center}
+  .os3 .d2-banner h1{font-size:46px;line-height:54px}
+}
+@media (max-width:760px){
+  .os3 .d2-banner{padding:64px 0 56px;background-size:360px auto;background-position:right -90px top 24px}
+  .os3 .d2-banner h1{font-size:36px;line-height:44px;margin-bottom:20px}
+  .os3 .d2-cta{margin-top:28px}
+  .os3 .d2-cta .btn{width:100%}
+}
+/* demo2's Our story overrides (.os3) */
+.os3 .d2-banner h1{color:#fff;max-width:16ch}
+.os3 .os3-nav-h{font-size:13px;line-height:20px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;margin:0 0 8px;opacity:1}
+.os3 .d2-side-nav a{font-size:17px}
+.os3 .os2-chap{margin:10px 0 0;color:#55562a}
+.os3 .os2-chap::before{content:"";display:block;width:48px;height:2px;background:var(--olive);margin-bottom:16px}
+.os3 .os2-dk .os2-chap{color:#E6E7C8}
+.os3 .os2-dk .os2-chap::before{background:#E6E7C8}
+.os3 .os3-h2s{font-size:36px;line-height:46px;max-width:780px}
+.os3 .os3-split{gap:20px;border-radius:0;overflow:visible}
+.os3 .os3-split>div{background:var(--parch);border-radius:6px;padding:36px 36px 40px;border-top:4px solid #fff}
+.os3 .os3-split>div+div{border-left:0}
+.os3 .os3-split h3,.os3 .os3-split p{color:var(--ink)}
+.os3 .os3-split h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:34px;margin:0 0 12px}
+.os3 .os3-close{margin-top:40px;max-width:720px;font-family:var(--serif);font-size:24px;line-height:34px;color:#fff}
+.os3 .os2-quote blockquote p{max-width:900px}
+.os3 .os2-tn{color:#5C5D2C}
+.os3 .os3-nw{white-space:nowrap}
+@media (max-width:760px){
+  .os3 .os3-h2s{font-size:26px;line-height:34px}
+  .os3 .os3-split{grid-template-columns:1fr}
+  .os3 .os3-split>div{padding:28px 24px 30px}
+  .os3 .os3-split>div+div{border-top:4px solid #fff}
+  .os3 .os3-split h3{font-size:22px;line-height:30px}
+  .os3 .os3-close{font-size:20px;line-height:30px}
+}
