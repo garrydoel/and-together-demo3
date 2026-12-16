@@ -23,7 +23,8 @@ SITE = [
     ("our-story-previous", "our-story-previous", "Our story (previous version) – &amp;together (Demo)", "about",
      "Built around you. We started with one question: if we were the clients, what would we want? The answer shaped our independence, our fees and how we invest.", False, "", "page-our-story"),
     ("our-team", "our-team", "Our team – &amp;together (Demo)", "about",
-     "Matthew Abouzeid built and ran Vanguard’s largest European book of business. Mohneet Dhir led the design of Vanguard’s LifeStrategy funds.", False),
+     "Matthew Abouzeid built and ran Vanguard’s largest European book of business. Mohneet Dhir led the design of Vanguard’s LifeStrategy funds.", False,
+     '<link rel="stylesheet" href="../assets/css/our-team.css">'),
     # Founder profiles at the live URL structure (team-profiles-mock, Garry 13 Dec 2026); meta = live sentence from each profile
     ("matthew-abouzeid", "about-us/our-team/matthew-abouzeid", "Matthew Abouzeid – Our team – &amp;together (Demo)", "about",
      "Fifteen years inside Vanguard, with a front-row seat to how advice and investing really work.", False),
@@ -178,6 +179,8 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
     html = re.sub(r'(assets/js/site\.js)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _v + '"', html)
     _vh = hashlib.md5((ROOT / "assets/css/home.css").read_bytes()).hexdigest()[:8]
     html = re.sub(r'(assets/css/home\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vh + '"', html)
+    _vt = hashlib.md5((ROOT / "assets/css/our-team.css").read_bytes()).hexdigest()[:8]
+    html = re.sub(r'(assets/css/our-team\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vt + '"', html)
     out.write_text(html, encoding="utf-8")
     print("wrote", out.relative_to(ROOT))
 

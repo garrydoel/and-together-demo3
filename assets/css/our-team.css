@@ -1,0 +1,43 @@
+/* In the press band (T-139), Our team page only. Copied from the homepage band in home.css (T-136);
+   every selector is scoped to body.page-our-team so nothing leaks to other pages. */
+body.page-our-team .sp-sec{padding:80px 0}
+body.page-our-team .sp-press{background:#fff;color:var(--ink)}
+body.page-our-team .sp-sec :focus-visible{outline:2px solid var(--olive-dk);outline-offset:3px;border-radius:2px}
+body.page-our-team .sp-sec h2{font-size:40px;line-height:50px;margin:0 0 16px}
+body.page-our-team .sp-sec .wrap{min-width:0}
+
+/* Layer 2: In the press */
+body.page-our-team .sp-press-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;list-style:none;margin:32px 0 0;padding:0}
+body.page-our-team .sp-pr{display:flex;height:100%;min-height:240px;background:var(--linen);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+body.page-our-team .sp-pr-ph{position:relative;flex:0 0 36%;max-width:220px;background:var(--parch)}
+body.page-our-team .sp-pr-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 12%}
+body.page-our-team .sp-pr-b{display:flex;flex-direction:column;align-items:flex-start;padding:28px 28px 24px;min-width:0}
+body.page-our-team .sp-cw{display:flex;flex-direction:column;gap:2px;margin:0 0 14px}
+body.page-our-team .sp-cw-word{font-family:var(--sans);font-size:26px;line-height:30px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+body.page-our-team .sp-cw-lab{font-family:var(--sans);font-size:11px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);opacity:.75}
+body.page-our-team .sp-pr h3{font-family:var(--serif);font-weight:400;font-size:22px;line-height:31px;letter-spacing:-.01em;color:var(--olive);margin:0 0 20px;text-wrap:pretty}
+body.page-our-team .sp-pr-link{margin-top:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;line-height:22px;font-weight:600;color:var(--olive-dk);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+body.page-our-team .sp-pr-link svg{width:14px;height:14px;flex:none}
+body.page-our-team .sp-pr-link:hover{text-decoration-thickness:2px}
+
+@media (max-width:860px){
+  body.page-our-team .sp-press-list{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:760px){
+  body.page-our-team .sp-sec{padding:56px 0}
+  body.page-our-team .sp-sec h2{font-size:30px;line-height:38px}
+  body.page-our-team .sp-pr{min-height:200px}
+  body.page-our-team .sp-pr-ph{flex-basis:34%}
+  body.page-our-team .sp-pr-b{padding:20px 18px 16px}
+  body.page-our-team .sp-cw-word{font-size:22px;line-height:26px}
+  body.page-our-team .sp-pr h3{font-size:19px;line-height:27px;margin-bottom:12px}
+}
+
+/* Our team only: the white founders section above (.tw-sec) already ends with 112px of bottom padding
+   (64px at max-width 760px), so the band drops its own top padding and, on wider screens, pulls up 32px
+   over that empty white padding. Visible gap from the founder cards to the heading: 80px desktop, 64px phones.
+   Bottom padding stays 80px / 56px. */
+body.page-our-team .tw-sec+.sp-press{padding-top:0;margin-top:-32px}
+@media (max-width:760px){
+  body.page-our-team .tw-sec+.sp-press{margin-top:0}
+}
