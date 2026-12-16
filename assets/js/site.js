@@ -858,3 +858,8 @@ document.documentElement.classList.add('js');
   new IntersectionObserver(function (es) { visible = es[0].isIntersecting; apply(); }, { threshold: 0 }).observe(block);
   if (mq.addEventListener) mq.addEventListener('change', apply); else if (mq.addListener) mq.addListener(apply);
 })();
+
+(function () {
+  var nf = document.querySelector('.page-home [data-hm-news]');
+  if (nf) nf.addEventListener('submit', function (e) { e.preventDefault(); });
+})();
