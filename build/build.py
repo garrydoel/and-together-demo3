@@ -35,7 +35,7 @@ SITE = [
     ("faqs", "faqs", "FAQs – &amp;together (Demo)", "what",
      "Everything you might want to know before working with us, grouped so you can find your question fast.", False),
     ("about-you", "about-you", "About you – &amp;together (Demo)", "aboutyou",
-     "Most people come to us at a turning point. You might be getting ready to sell the business you built, thinking about when you can stop working, or facing a change you didn&rsquo;t plan for.", False,
+     "Most people come to us when they're thinking about what comes next. You might be preparing to sell the business you've built, wondering when work could become optional, or looking forward to an exciting new chapter in your life.", False,
      '<link rel="preload" href="../assets/fonts/LibreCaslonText-Bold.woff2" as="font" type="font/woff2" crossorigin>'),
     # Copy of the About you page as it was before design 1b (Garry 14 Dec 16:06 UK 'Keep a copy of the old one in case we need to go back').
     # Not linked from anywhere, not in a sitemap, noindex like every demo page. To restore: copy build/pages/about-you-previous.html over about-you.html and rebuild.
