@@ -3245,3 +3245,109 @@ section.bf-sec-team .ux-fig{font-family:var(--serif);font-size:56px;line-height:
   .grq .grq-rating .gr-stars svg{width:20px;height:20px}
 }
 @media (max-width:374px){.grq .grq-rating .gr-stars svg{width:19px;height:19px}}
+
+/* ---------- Our Team page, from demo2 (T-109) ---------- */
+/* demo2 line 2605 is ".amp-mark,.te-amp{...}"; .amp-mark is used on many demo3 pages, so only the .te-amp half is copied, scoped to this page. */
+body.page-our-team .te-amp{display:block;width:.86em;height:.71em;color:transparent!important;background:url(../img/amp-mark.svg) center/contain no-repeat;overflow:hidden;text-indent:-9999px}
+
+.d2-banner{position:relative;overflow:hidden;isolation:isolate;background-color:var(--olive);color:#fff;padding:128px 0 112px;
+  background-image:url(../img/amp-mark.svg);background-repeat:no-repeat;background-size:min(760px,62vw) auto;background-position:right max(-80px,calc(50% - 720px)) center}
+.d2-banner::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--olive);opacity:.92}
+.d2-banner--charcoal,.d2-banner--charcoal::before{background-color:var(--ink)}
+.d2-banner--no-amp{background-image:none}
+.d2-banner--compact{padding:96px 0 80px}
+.d2-banner-in{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
+.d2-banner-main{max-width:760px}
+.d2-banner .d2-kicker{font-family:var(--sans);font-size:13px;line-height:1.6;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;margin:0 0 20px}
+.d2-banner h1{color:#fff;font-size:56px;line-height:64px;margin:0 0 28px;max-width:20ch}
+.d2-banner h2,.d2-banner h3{color:#fff}
+.d2-banner-copy p{font-size:19px;line-height:30px;font-weight:300;color:#fff;margin:0 0 16px;max-width:62ch}
+.d2-banner-copy p:last-child{margin-bottom:0}
+.d2-banner-copy a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.d2-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px}
+.d2-banner .btn{background:var(--parch);color:var(--ink)}
+.d2-banner .btn:hover{background:#fff;color:var(--ink)}
+.d2-banner .btn.btn-out,.d2-banner .btn.btn-light{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.d2-banner .btn.btn-out:hover,.d2-banner .btn.btn-light:hover{background:#fff;color:var(--ink)}
+.d2-banner :focus-visible{outline:2px solid #fff;outline-offset:4px}
+.d2-banner-side{border-top:1px solid rgba(255,255,255,.35);padding-top:24px}
+.d2-side-nav{list-style:none;margin:0;padding:0}
+.d2-side-nav li{margin:0;border-bottom:1px solid rgba(255,255,255,.22)}
+.d2-side-nav a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 4px;color:#fff;font-size:17px;line-height:26px;font-weight:500;text-decoration:none}
+.d2-side-nav a::after{content:"›";display:inline-block;font-size:20px;line-height:1;transition:transform .25s ease}
+.d2-side-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.d2-side-nav a:hover::after{transform:translateX(4px)}
+.d2-side-nav a[aria-current]{font-weight:700}
+.d2-side-nav a:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){.d2-side-nav a::after{transition:none}.d2-side-nav a:hover::after{transform:none}}
+@media (min-width:1024px){
+  .d2-banner-in{grid-template-columns:minmax(0,1fr) 320px;gap:80px}
+  .d2-banner-side{border-top:0;padding-top:0;border-left:1px solid rgba(255,255,255,.35);padding-left:40px;align-self:end}
+}
+@media (max-width:1023px){
+  .d2-banner{padding:96px 0 80px;background-size:min(560px,80vw) auto;background-position:right -40px center}
+  .d2-banner h1{font-size:46px;line-height:54px}
+}
+@media (max-width:760px){
+  .d2-banner,.d2-banner--compact{padding:64px 0 56px;background-size:360px auto;background-position:right -90px top 24px}
+  .d2-banner h1{font-size:36px;line-height:44px;margin-bottom:20px}
+  .d2-banner-copy p{font-size:17px;line-height:27px}
+  .d2-cta{margin-top:28px}
+  .d2-cta .btn{width:100%}
+}
+body.page-our-team .team-d2 .tb-intro{text-transform:none;letter-spacing:0;font-size:18px;line-height:28px;font-weight:500;margin-bottom:24px}
+body.page-our-team .team-d2 h1{max-width:none}
+body.page-our-team .team-d2 h1 br{display:inline}
+body.page-our-team .team-d2 .tb-more{margin:32px 0 0}
+body.page-our-team .team-d2 .tb-more a{color:#fff;font-weight:600;font-size:17px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+body.page-our-team .team-d2 .tb-more a:hover{text-decoration-thickness:2px}
+body.page-our-team .team-d2 .tb-more i{font-style:normal}
+body.page-our-team .team-d2 .th-p,body.page-our-team .team-d2 .th-cap,body.page-our-team .team-d2 .th-name{color:#fff}
+body.page-our-team .team-d2 .th-p:focus-visible{outline-color:#fff}
+body.page-our-team .team-d2 .th-photo{height:400px}
+body.page-our-team .team-d2{padding:112px 0 112px}
+@media (min-width:1024px){
+  body.page-our-team .team-d2 .d2-banner-in{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
+}
+@media (max-width:1023px){
+  body.page-our-team .team-d2{padding:88px 0 80px}
+  body.page-our-team .team-d2 .th-photo{height:360px}
+}
+@media (max-width:760px){
+  body.page-our-team .team-d2{padding:56px 0 56px}
+  body.page-our-team .team-d2 .tb-intro{font-size:17px;line-height:26px;margin-bottom:16px}
+  body.page-our-team .team-d2 .th-photo{height:240px}
+}
+@media (max-width:380px){body.page-our-team .team-d2 .th-cap .th-nw{white-space:normal}}
+
+body.page-our-team .tc-desc{margin-top:16px}
+body.page-our-team .tc-creds{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+body.page-our-team .tc-creds li{border-top:1px solid var(--rule);padding:16px 0}
+body.page-our-team .tc-creds li:last-child{border-bottom:1px solid var(--rule)}
+body.page-our-team .tc-fig{display:block;font-family:var(--serif);font-size:30px;line-height:38px;letter-spacing:-0.015em;color:var(--olive)}
+body.page-our-team .tc-txt{display:block;margin-top:2px;font-size:16px;line-height:24px;color:var(--ink)}
+@media (max-width:600px){body.page-our-team .tc-fig{font-size:26px;line-height:34px}}
+
+body.page-our-team .tw-intro{margin-top:20px;max-width:760px}
+body.page-our-team .tw-intro+.tw-intro{margin-top:12px}
+body.page-our-team .te-list{list-style:none;margin:0;padding:0}
+body.page-our-team .te-list li{margin:0}
+body.page-our-team .g:has(>.c-1-7>.te-card){align-items:stretch}
+body.page-our-team .c-1-7:has(>.te-card){display:flex}
+
+body.page-our-team .tm-head h2{margin:0}
+body.page-our-team .tm-grid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
+body.page-our-team .tm-item{margin:0;display:flex}
+body.page-our-team .tm-card{display:flex;flex-direction:column;flex:1;background:#fff;border-radius:var(--r);overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+body.page-our-team .tm-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(30,30,30,.10)}
+body.page-our-team .tm-card:focus-visible{outline:3px solid var(--olive);outline-offset:4px}
+body.page-our-team .tm-img{display:block;aspect-ratio:16/9;overflow:hidden;background:var(--rule)}
+body.page-our-team .tm-img img{width:100%;height:100%;object-fit:cover;display:block}
+body.page-our-team .tm-body{display:flex;flex-direction:column;flex:1;padding:20px 24px 24px}
+body.page-our-team .tm-meta{font-size:13px;line-height:20px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#5C5D2C}
+body.page-our-team .tm-t{margin-top:8px;font-family:var(--serif);font-size:20px;line-height:28px;letter-spacing:-0.01em}
+body.page-our-team .tm-card:hover .tm-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+body.page-our-team .tm-who{margin-top:auto;padding-top:16px;font-size:15px;line-height:22px;color:#4a4a4a}
+@media (max-width:1023px){body.page-our-team .tm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){body.page-our-team .tm-grid{grid-template-columns:1fr;gap:20px}}
+@media (prefers-reduced-motion:reduce){body.page-our-team .tm-card{transition:none}body.page-our-team .tm-card:hover{transform:none}}
