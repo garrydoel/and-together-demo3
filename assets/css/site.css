@@ -3160,3 +3160,20 @@ section.bf-sec-team .ux-fig{font-family:var(--serif);font-size:56px;line-height:
    15px at <=860px (48px -> 33px, proportionate: 40 x 48/130.5). 861-1023px unchanged. Internal gaps unchanged. */
 @media (min-width:1024px){.home-hero.hh2 .hh2-top{padding-top:182.5px}}
 @media (max-width:860px){.home-hero.hh2 .hh2-top{padding-top:33px}}
+
+/* Home "How it starts": thin olive line and dot per step, stepping down left to right */
+body.page-home #beat-5 .trail-wrap .stp{padding-top:28px}
+body.page-home #beat-5 .trail-wrap .stp:nth-child(2){margin-top:48px}
+body.page-home #beat-5 .trail-wrap .stp:nth-child(3){margin-top:96px}
+body.page-home #beat-5 .trail-wrap .stp:nth-child(4){margin-top:144px}
+body.page-home #beat-5 .trail-wrap .stp::before{content:"";position:absolute;left:0;top:0;width:calc(100% - 24px);height:1px;background:rgba(114,115,55,.45)}
+body.page-home #beat-5 .trail-wrap .stp::after{content:"";position:absolute;left:0;top:-5px;width:11px;height:11px;border-radius:50%;background:var(--olive)}
+body.page-home #beat-5 .trail-wrap .stp .t2{max-width:30ch}
+@media (max-width:1023px){
+  body.page-home #beat-5 .trail-wrap .stps{border-left:1px solid rgba(114,115,55,.45);margin-left:5px!important}
+  body.page-home #beat-5 .trail-wrap .stp,body.page-home #beat-5 .trail-wrap .stp:nth-child(n){padding:0 0 32px 28px;min-height:0;margin-top:0}
+  body.page-home #beat-5 .trail-wrap .stp::before{display:none}
+  body.page-home #beat-5 .trail-wrap .stp::after{left:-6px;top:7px}
+  body.page-home #beat-5 .trail-wrap .stp .t1,body.page-home #beat-5 .trail-wrap .stp .t2{padding-right:0}
+  body.page-home #beat-5 .trail-wrap .stp .t2{max-width:none}
+}
