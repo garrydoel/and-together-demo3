@@ -931,3 +931,8 @@ document.documentElement.classList.add('js');
     if (next) next.addEventListener('click', function () { show(at + 1); });
   }
 })();
+
+(function () {
+  var nf = document.querySelector('.page-home [data-hm-news]');
+  if (nf) nf.addEventListener('submit', function (e) { e.preventDefault(); });
+})();
