@@ -3173,3 +3173,20 @@ body.page-home .home-hero.hh2 .acts .arrow{margin-left:8px}
 /* Home hero: mountain range photo treatment (matches demo2) */
 body.page-home .home-hero.hh2 .bg img{object-position:60% 62%}
 body.page-home .home-hero.hh2 .bg::after{background:linear-gradient(90deg,rgba(8,16,18,.86) 0%,rgba(8,16,18,.74) 38%,rgba(8,16,18,.42) 70%,rgba(8,16,18,.3) 100%),linear-gradient(180deg,rgba(8,16,18,0) 55%,rgba(8,16,18,.6) 100%)}
+
+/* Home "How it starts": thin olive line and dot per step, stepping down left to right */
+body.page-home #beat-5 .trail-wrap .stp{padding-top:28px}
+body.page-home #beat-5 .trail-wrap .stp:nth-child(2){margin-top:48px}
+body.page-home #beat-5 .trail-wrap .stp:nth-child(3){margin-top:96px}
+body.page-home #beat-5 .trail-wrap .stp:nth-child(4){margin-top:144px}
+body.page-home #beat-5 .trail-wrap .stp::before{content:"";position:absolute;left:0;top:0;width:calc(100% - 24px);height:1px;background:rgba(114,115,55,.45)}
+body.page-home #beat-5 .trail-wrap .stp::after{content:"";position:absolute;left:0;top:-5px;width:11px;height:11px;border-radius:50%;background:var(--olive)}
+body.page-home #beat-5 .trail-wrap .stp .t2{max-width:30ch}
+@media (max-width:1023px){
+  body.page-home #beat-5 .trail-wrap .stps{border-left:1px solid rgba(114,115,55,.45);margin-left:5px!important}
+  body.page-home #beat-5 .trail-wrap .stp,body.page-home #beat-5 .trail-wrap .stp:nth-child(n){padding:0 0 32px 28px;min-height:0;margin-top:0}
+  body.page-home #beat-5 .trail-wrap .stp::before{display:none}
+  body.page-home #beat-5 .trail-wrap .stp::after{left:-6px;top:7px}
+  body.page-home #beat-5 .trail-wrap .stp .t1,body.page-home #beat-5 .trail-wrap .stp .t2{padding-right:0}
+  body.page-home #beat-5 .trail-wrap .stp .t2{max-width:none}
+}
