@@ -31,7 +31,7 @@ SITE = [
     ("our-approach", "our-approach", "Our approach – &amp;together (Demo)", "what",
      "Three parts, one plan. &amp;plan maps your money, business and goals. &amp;portfolio invests for the long term. &amp;together keeps it on track as life changes.", False),
     ("our-fees", "our-fees", "Our fees – &amp;together (Demo)", "what",
-     "Great advice should be accessible, aligned and fair, with no hidden costs or nasty surprises.", False),
+     "We believe great financial advice should come with clear, fair and transparent pricing. You'll always know what you're paying, what you're getting and why it matters.", False),
     ("faqs", "faqs", "FAQs – &amp;together (Demo)", "what",
      "Everything you might want to know before working with us, grouped so you can find your question fast.", False),
     ("about-you", "about-you", "About you – &amp;together (Demo)", "aboutyou",
