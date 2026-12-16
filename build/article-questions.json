@@ -1,0 +1,409 @@
+{
+ "_note": "Questions block per article (T-066, Garry 13 Dec 14:39 UK 'Yes to all 27'). Answers must appear word for word in the article's own text; gen_insights.py checks this and fails otherwise. Questions are short labels only.",
+ "all-eggs-one-basket": [
+  [
+   "Who took part in this research?",
+   "We interviewed more than 20 entrepreneurs at different points in their journeys: building and scaling businesses, selling them, and living with the results. These were in-depth conversations, not a survey."
+  ],
+  [
+   "When does putting everything into the business become a problem?",
+   "In the early years, putting everything into the business is normal. Often it's necessary. The trouble starts when the habit outlasts the need."
+  ],
+  [
+   "Why do founders keep cash in the business rather than saving personally?",
+   "Founders described client bases that could change quickly and turnover that could double one year and halve the next. Faced with that, the sensible response is to keep cash in the company as a buffer against the next downturn. Personal saving waits."
+  ]
+ ],
+ "when-can-i-stop-working-five-decisions-that-could-change-everything": [
+  [
+   "How much is enough?",
+   "Retirement isn't about reaching one magic number. The amount you need depends on the life you want to live — and the choices you make."
+  ],
+  [
+   "How much do you actually want to spend?",
+   "They know what they earn. They know what their investments are worth. But they don't really know what their ideal life costs."
+  ],
+  [
+   "What if you could spend more while you're young enough to enjoy it?",
+   "This isn't a prediction. But it raises an interesting possibility. A good financial plan helps you explore that question without putting your later years at unnecessary risk."
+  ],
+  [
+   "What do five more years of work cost?",
+   "And those five years at 55 might be worth more to you than five years at 85. That's not a financial calculation. It's a life decision."
+  ]
+ ],
+ "personal-wealth-strategy-essential-when-building-a-business": [
+  [
+   "Why should founders build wealth outside the business?",
+   "FTAdviser reports that a personal wealth buffer can help founders avoid being trapped in an underperforming business or a poor exit deal."
+  ],
+  [
+   "Is personal wealth a plan B?",
+   "She describes personal wealth as essential rather than a \"plan B\"."
+  ],
+  [
+   "What should founders think about today?",
+   "Dhir encourages founders to think about their pension and where they want the business to be in 10 years, because that will dictate what they do today."
+  ]
+ ],
+ "together-investment-principles-4-why-staying-invested-consistently-beats-timing-markets": [
+  [
+   "What should a portfolio do?",
+   "Mohneet believes a portfolio should help you sleep at night as well as grow your wealth."
+  ],
+  [
+   "Which asset class has performed best since 1900?",
+   "According to Mohneet, global equities have been the best-performing major liquid asset class since 1900, ahead of bonds and cash."
+  ],
+  [
+   "What is the best portfolio?",
+   "Mohneet suggests the best portfolio is usually the one you can stay committed to, because, as she puts it, peace of mind compounds as well."
+  ]
+ ],
+ "together-investment-principles-3-why-we-dont-pick-stocks-the-case-for-a-strategic-approach": [
+  [
+   "Should you start by asking which stocks to buy?",
+   "Mohneet says that asking which stocks to buy is usually the wrong place to start, even though it is one of the most common questions &together receives."
+  ],
+  [
+   "Why is building wealth around one company fragile?",
+   "Any individual company can succeed, disappoint or disappear, so building wealth around one idea or company is fragile."
+  ],
+  [
+   "How can you own future winners without picking them?",
+   "A portfolio diversified across regions, sectors and industries gives exposure to future winners without having to pick them in advance."
+  ]
+ ],
+ "together-investment-principles-2-why-trading-on-market-noise-quietly-erodes-returns": [
+  [
+   "What is the hidden cost of investing?",
+   "Mohneet argues that the biggest cost of investing is often doing something when you shouldn't."
+  ],
+  [
+   "What can unnecessary decisions cost?",
+   "Unnecessary decisions can bring tax and fees, time out of the market and missed recoveries."
+  ],
+  [
+   "Is doing nothing neglect?",
+   "She suggests that sometimes doing nothing is not neglect but investing discipline."
+  ]
+ ],
+ "3708-2": [
+  [
+   "What did the best institutional investors have in common?",
+   "Mohneet says the best investors she worked with in institutional investing were usually the calmest."
+  ],
+  [
+   "What do large institutions focus on?",
+   "Large institutions focus on asset allocation, cost control, diversification and patience rather than following trends."
+  ],
+  [
+   "What is the real investing edge?",
+   "Her bottom line is that the real investing edge is discipline, not information."
+  ]
+ ],
+ "together-investment-principles-what-makes-our-investing-approach-different": [
+  [
+   "Do institutional investors pick last year's best funds?",
+   "Mohneet explains that institutional investors rarely build portfolios by picking last year's best-performing funds."
+  ],
+  [
+   "Where does the process start?",
+   "The process starts with first principles: target returns, sensible risk, liquidity needs, unavoidable costs and which risks are worth taking."
+  ],
+  [
+   "When is active management used?",
+   "Active management is used only where it earns its place, through a repeatable process and a realistic chance of outperforming after fees."
+  ]
+ ],
+ "the-power-of-diversification": [
+  [
+   "Do most individual shares beat the stock market?",
+   "Most individual shares don't beat the stock market. Yet over the long run, stock markets have created enormous wealth."
+  ],
+  [
+   "Why are the winners hard to spot?",
+   "The list does not look like a single, obvious bet. It includes technology businesses, but also a tobacco company, a pharmaceutical group, a retailer, an oil producer and an engineering firm."
+  ],
+  [
+   "What does missing the biggest winners cost?",
+   "Leaving out the ten best cost 1.11 percentage points a year. Leaving out the ten worst added just 0.27."
+  ],
+  [
+   "Is diversification only about spreading risk?",
+   "Diversification is usually described as a way of spreading risk. The evidence suggests it is also a way of improving your chances of owning the companies that will drive future returns, before anyone knows which they are."
+  ]
+ ],
+ "why-staying-invested-matters": [
+  [
+   "How long have bear markets usually lasted?",
+   "The eight bear markets since 1970 averaged about nine months, and only two lasted more than a year."
+  ],
+  [
+   "Should money you need soon depend on the stock market?",
+   "Short is not painless: the average fall was 32%, and the largest was 39%. That is why money you may need soon shouldn't depend on the stock market."
+  ],
+  [
+   "Do recoveries wait for good news?",
+   "Markets look ahead. In March 2009 and March 2020, prices began to recover while the economic news was still poor. Waiting for the outlook to feel certain can mean buying back in at higher prices."
+  ]
+ ],
+ "the-cost-of-waiting": [
+  [
+   "Is waiting the careful choice?",
+   "Waiting can feel like the careful choice. But it is still a choice, with a cost of its own: while money sits in cash, markets carry on without it."
+  ],
+  [
+   "What is the hardest decision after selling a business?",
+   "After a sale, a large dividend or years of building cash, the hardest investment decision is often not what to buy. It is when to start, and how much to keep to one side."
+  ],
+  [
+   "Who is Unlucky Jim?",
+   "Vanguard calls him Unlucky Jim. Between September 1997 and December 2024 he invested seven lump sums, £45,000 in total, each one shortly before markets fell sharply. He invested at no other time, and he never sold."
+  ],
+  [
+   "What money belongs in cash?",
+   "Spending, tax bills, business commitments, emergencies: anything you may need in the next few years. Cash is the right home for it."
+  ]
+ ],
+ "3731-2": [
+  [
+   "Did knowing the internet would change the world tell investors what to buy?",
+   "The internet changed the world. An investor who predicted that would have been completely right — and it still would not have told them what to buy."
+  ],
+  [
+   "How did the Nasdaq perform before the dot-com fall?",
+   "Between 1995 and 1999, the Nasdaq rose every single calendar year."
+  ],
+  [
+   "Was Google the obvious winner in the 1990s?",
+   "In the 1990s there wasn't simply Google. There was Yahoo!, AltaVista, Excite, Lycos and a long list of other search engines competing for dominance."
+  ]
+ ],
+ "how-to-be-a-great-investor": [
+  [
+   "Why do people struggle with investing?",
+   "Nobody fails at investing for lack of information. There has never been more of it."
+  ],
+  [
+   "Is a falling portfolio the biggest risk?",
+   "Most people think of risk as the value of their portfolio falling. That is real, but usually temporary."
+  ],
+  [
+   "What does inflation do to the value of money?",
+   "Inflation at the Bank of England's 2% target would cut the purchasing power of £100,000 to about £55,000 in 30 years."
+  ],
+  [
+   "When is the right time to invest?",
+   "The right time to invest is generally when you have money you won't need for many years. The right time to sell is when you need it."
+  ]
+ ],
+ "investing-with-together": [
+  [
+   "What is this guide?",
+   "This is our investment policy: a reference point, for you and for us, for how your portfolio is built and looked after."
+  ],
+  [
+   "Is concentration the best way to keep wealth?",
+   "That concentration may have created the wealth, but it is rarely the best way to keep it. Building a business and building a resilient personal portfolio are different jobs."
+  ],
+  [
+   "What happens when a large sum arrives?",
+   "A large sum arrives at once. We help you avoid rushed decisions, keep near-term needs in cash, and invest the rest according to an agreed plan rather than the headlines that week."
+  ],
+  [
+   "How does the portfolio change once it funds your life?",
+   "The portfolio now funds your life. Its job changes: a reliable income, protection against inflation and sequence risk, and growth for the decades ahead and for the next generation."
+  ]
+ ],
+ "magnificent-seven-are-index-funds-too-tech-concentrated": [
+  [
+   "Are index funds too concentrated in tech?",
+   "Mohneet sees the debate about tech concentration in index funds as healthy, but she notes that market concentration has happened before and that, in her view, passive funds have still outperformed over time."
+  ],
+  [
+   "What are Mohneet's rules of thumb?",
+   "Her rules of thumb are to keep it simple, avoid fads, save early and regularly, stay invested patiently and keep costs low so returns can compound."
+  ]
+ ],
+ "the-limits-of-market-narratives-why-resilient-portfolios-outperform-predictive-str": [
+  [
+   "Why are market narratives a weak basis for decisions?",
+   "Market narratives play an important role in shaping investor behaviour. They provide a framework through which complex and often conflicting information can be interpreted. However, their very coherence is often what limits their usefulness as a basis for investment decisions."
+  ],
+  [
+   "Why do investors feel they must act?",
+   "In periods of heightened uncertainty, investors often feel compelled to take action."
+  ],
+  [
+   "Why is market timing hard?",
+   "Market timing requires not only identifying when to exit, but also when to re-enter, and both decisions must be correct to add value."
+  ]
+ ],
+ "day-in-the-life-of-a-fund-manager-vanguards-mohneet-dhir": [
+  [
+   "How is the LifeStrategy asset allocation set?",
+   "Mohneet explains that LifeStrategy funds follow a strategic asset allocation set through research when the funds were designed, and the aim is not to change it over the short to medium term."
+  ],
+  [
+   "What does the portfolio review team do?",
+   "She describes the portfolio review team's job as checking that each fund is healthy, meets its objectives and holds the allocation investors were promised."
+  ],
+  [
+   "What do the hardest periods call for?",
+   "She says the hardest periods, such as 2022, call for discipline and resisting the natural urge to react."
+  ]
+ ],
+ "the-real-value-of-financial-advice": [
+  [
+   "What is the key question to ask about financial advice?",
+   "Matt suggests the key question when looking for financial advice is how it will add value to your life."
+  ],
+  [
+   "What are the biggest levers for creating wealth?",
+   "He describes time and saving rate as the two biggest levers for creating wealth, alongside diversification, tax-efficient structuring and simple, evidence-based investing."
+  ],
+  [
+   "What changes after a sale?",
+   "After a sale, Matt says the focus moves to structuring assets, investing sensibly, drawing income effectively and reviewing plans regularly so the money lasts."
+  ]
+ ],
+ "why-financial-planning-matters-more-than-investments": [
+  [
+   "Where should financial planning start?",
+   "Matt believes the best financial planning starts with your life, not with a product or portfolio."
+  ],
+  [
+   "What happens when a firm starts with its own products?",
+   "He says that when a firm starts with its own products, advice can become more of a sales process than an advice journey."
+  ],
+  [
+   "When do investment decisions come?",
+   "Decisions about investments or structures come only after the plan is in place."
+  ],
+  [
+   "What should you ask an adviser?",
+   "He suggests asking whether you are being fitted into an existing solution or getting one built around you."
+  ]
+ ],
+ "why-fees-matter-more-than-you-think": [
+  [
+   "What are the three types of fee an investor typically pays?",
+   "The advice fee covers building the financial plan, the investment fee covers the underlying portfolio, and the platform fee covers holding the assets."
+  ],
+  [
+   "Why does the total cost matter more than any single fee?",
+   "He says people often focus only on the advice fee, but what matters is the total cost of all three combined."
+  ],
+  [
+   "How much difference can a small gap in fees make?",
+   "He illustrates this with an example of a 1 million portfolio growing at 8% a year over 30 years. He explains that the difference between paying 1% and 1.7% in fees comes to around 1.3 million by the end of that period."
+  ],
+  [
+   "What is the &together fee philosophy?",
+   "Fees should be simple, transparent, fair and as low as possible. Clients should always know what they are paying. There should be no barriers to entry or hidden charges, and no conflicts of interest."
+  ]
+ ],
+ "the-price-of-advice-the-value-of-partnership": [
+  [
+   "Is every pound in this paper one &together created?",
+   "If you save an extra £60,000 a year, most of the resulting wealth comes from your extra £60,000, not from us. If a portfolio earns 6% instead of 5%, we can't automatically claim the difference."
+  ],
+  [
+   "What does &together actually contribute?",
+   "Spotting the opportunity in the first place, working out whether it is right for you, building it into a plan, implementing it, and making sure it still happens in year five when life is busy. This is the part we are paid for."
+  ],
+  [
+   "What is the value you can't put in a spreadsheet?",
+   "Confidence to spend. Knowing when you have enough. Time back. Fewer sleepless nights when markets fall."
+  ]
+ ],
+ "independent-vs-restricted-financial-advice": [
+  [
+   "What are the two advice models in the UK?",
+   "Matt explains that there are two advice models in the UK, independent and restricted, and says that about half of advisers fall into each."
+  ],
+  [
+   "What can an independent adviser recommend?",
+   "An independent adviser can recommend solutions from across the whole market and is not tied to any one product provider."
+  ],
+  [
+   "What can a restricted adviser recommend?",
+   "A restricted adviser can only recommend from a limited range, which Matt likens to a set menu."
+  ],
+  [
+   "What should you ask an adviser?",
+   "He suggests asking whether an adviser's advice is built to serve a provider or to serve the client."
+  ]
+ ],
+ "choosing-the-right-financial-partner": [
+  [
+   "What matters most in financial advice?",
+   "Matt says the most important thing in financial advice is alignment, not size or brand."
+  ],
+  [
+   "Who are most financial firms built to serve?",
+   "In his view, most financial firms are built to serve shareholders, with incentives geared to revenue, margin and scale."
+  ],
+  [
+   "How can you test a firm?",
+   "His suggested test is to ask whether a firm is built to serve itself or built to serve you."
+  ]
+ ],
+ "3726-2": [
+  [
+   "How did the founders start &together?",
+   "Matt and Mohneet say they started with no clients, leads or introducers, but with years of experience working closely with advisers, wealth managers and private banks."
+  ],
+  [
+   "How did they prepare financially?",
+   "They planned for around two years without income. Their view is that starting a business financially desperate leads to cutting corners."
+  ],
+  [
+   "Why did they choose a network?",
+   "They chose a network over going directly authorised to get support while keeping their independence."
+  ]
+ ],
+ "the-real-adviser-podcast-from-minute-55": [
+  [
+   "What is Matt's background?",
+   "Matt Abouzeid spent 15 years at Vanguard in a range of distribution roles, working with IFAs, wealth managers, banks, platforms and wholesale clients in the UK and Ireland."
+  ],
+  [
+   "Where does &together start with a client?",
+   "He says &together always starts with the client and a cash flow model, and investment decisions follow from the plan."
+  ],
+  [
+   "What is the firm's investment philosophy?",
+   "Matt describes the firm's investment philosophy as global, market-tracking, low-cost and long-term."
+  ]
+ ],
+ "matts-video": [
+  [
+   "Why did &together focus on entrepreneurs?",
+   "&together chose to focus on entrepreneurs after the team spoke with dozens of business owners about the challenges of scaling, earn-outs and life after a sale."
+  ],
+  [
+   "What is the most important first step?",
+   "He sees starting early as the most important step. In his view, personal financial security outside the business gives more choice over the timing and terms of any sale."
+  ],
+  [
+   "Why does independence matter to &together?",
+   "Matt says being independent rather than restricted was a red line for &together, because it means working for the client rather than for a manufacturer."
+  ]
+ ],
+ "the-together-difference": [
+  [
+   "What was &together optimised for?",
+   "Matt explains that when &together was launched, the founders started with a blank canvas and asked what the business should be optimised for. They chose the client."
+  ],
+  [
+   "Is the portfolio the plan?",
+   "Matt stresses that the portfolio is not the plan."
+  ],
+  [
+   "Why do lower fees matter?",
+   "His reasoning is that money not paid in fees stays invested and keeps compounding."
+  ]
+ ]
+}
