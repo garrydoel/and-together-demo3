@@ -3218,7 +3218,7 @@ section.bf-sec-team .ux-fig{font-family:var(--serif);font-size:56px;line-height:
 
 /* =========================================================
    T-100: Google rating links always look like links
-   Home hero rating and quote band heading rating, as demo2: the words are always underlined (1px, offset 5px),
+   Home hero rating and quote band heading rating: the words are always underlined (1px, offset 5px),
    2px on hover; an up-right arrow follows the words and nudges 2px up-right on hover. The "5.0" number in the
    quote band heading and the stars are not underlined. Existing focus outlines unchanged.
    ========================================================= */
