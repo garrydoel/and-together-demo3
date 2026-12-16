@@ -3640,3 +3640,47 @@ body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .amp-mark{display:block;width
   .os3 .os3-split h3{font-size:22px;line-height:30px}
   .os3 .os3-close{font-size:20px;line-height:30px}
 }
+
+/* demo2 line 2787, scoped here to the &insights pages only (demo2 also lists .page-faqs and .page-contact). */
+body:is(.page-insights,.page-insights-videos,.page-insights-founders-wealth,.page-insights-investing,.page-insights-advice-and-fees,.page-insights-about-together) .d2m .d2-kicker{color:#fff}
+/* demo2 lines 2797-2812: hub and topic banners (body.t-hub / body.t-topic are only on the &insights pages). */
+body:is(.t-hub,.t-topic) main>section.d2m.d2-banner{background-color:var(--olive);color:#fff;background-image:url(../img/amp-mark.svg);background-repeat:no-repeat;background-size:min(760px,62vw) auto;background-position:right max(-80px,calc(50% - 720px)) center}
+body:is(.t-hub,.t-topic) main>section.d2m h1{color:#fff}
+body:is(.t-hub,.t-topic) main>section.d2m.d2-banner{padding:128px 0 112px}
+body:is(.t-hub,.t-topic) main>section.d2m.d2-banner--compact{padding:72px 0 80px}
+body:is(.t-hub,.t-topic) main>section.d2m+section{padding-top:80px}
+body:is(.t-hub,.t-topic) .d2m .crumbs{margin-bottom:32px}
+body:is(.t-hub,.t-topic) .d2m .crumbs,body:is(.t-hub,.t-topic) .d2m .crumbs a,body:is(.t-hub,.t-topic) .d2m .crumbs [aria-current]{color:#fff}
+body:is(.t-hub,.t-topic) .d2m .crumbs li:not(:last-child)::after{color:rgba(255,255,255,.75)}
+body:is(.t-hub,.t-topic) .d2m .crumbs a{text-decoration-color:rgba(255,255,255,.6)}
+body:is(.t-hub,.t-topic) .d2m h1{margin-bottom:0;max-width:24ch}
+body:is(.t-hub,.t-topic) .d2m .d2-banner-copy{margin-top:24px}
+body:is(.t-hub,.t-topic) .d2m .chips{margin-top:40px;gap:12px}
+body:is(.t-hub,.t-topic) .d2m .chip{background:var(--parch);color:var(--ink);border-color:var(--parch);box-shadow:none}
+body:is(.t-hub,.t-topic) .d2m .chip:hover{background:#fff;border-color:#fff;box-shadow:none}
+body:is(.t-hub,.t-topic) main>section.d2m .chip.on{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:none}
+body:is(.t-hub,.t-topic) .d2m .chip:focus-visible{outline:2px solid #fff;outline-offset:3px}
+/* demo2 lines 2823-2840, &insights lines only. */
+@media (max-width:1023px){
+  body:is(.t-hub,.t-topic) main>section.d2m.d2-banner{padding:96px 0 80px}
+  body:is(.t-hub,.t-topic) main>section.d2m.d2-banner{background-size:min(560px,80vw) auto;background-position:right -40px center}
+  body:is(.t-hub,.t-topic) main>section.d2m.d2-banner--compact{padding:64px 0 64px}
+}
+@media (max-width:760px){
+  body:is(.t-hub,.t-topic) main>section.d2m.d2-banner,body:is(.t-hub,.t-topic) main>section.d2m.d2-banner--compact{padding:48px 0 56px}
+  body:is(.t-hub,.t-topic) main>section.d2m+section{padding-top:48px}
+  body:is(.t-hub,.t-topic) main>section.d2m.d2-banner{background-size:360px auto;background-position:right -90px top 24px}
+  body:is(.t-hub,.t-topic) .d2m .chips{margin-top:28px;gap:8px}
+}
+@media (min-width:1024px) and (max-width:1279px){
+  body.page-insights .ih-d2 .d2-banner-in{grid-template-columns:minmax(0,1fr) 280px;gap:48px}
+}
+/* T-115: &insights hub banner uses the Videos compact banner padding (Garry, 16 Dec). Hub only. */
+body.t-hub main>section.d2m.d2-banner.ih-d2{padding:72px 0 80px}
+@media (max-width:1023px){
+  body.t-hub main>section.d2m.d2-banner.ih-d2{padding:64px 0 64px}
+}
+@media (max-width:760px){
+  body.t-hub main>section.d2m.d2-banner.ih-d2{padding:48px 0 56px}
+
+}
