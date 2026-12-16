@@ -3552,3 +3552,20 @@ body.page-our-team .tm-sec .hf-ic.icA:focus-visible{outline:2px solid var(--ink)
 @media (prefers-reduced-motion:reduce){body.page-our-team .tm-sec .hf-ic.icA,body.page-our-team .tm-sec .icA .icA-media img,body.page-our-team .tm-sec .hf-arr{transition:none!important}body.page-our-team .tm-sec .hf-ic.icA:hover{transform:none}body.page-our-team .tm-sec .icA:hover .icA-media img{transform:none}}
 @media (max-width:1279px){body.page-our-team .tm-sec .tm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){body.page-our-team .tm-sec .tm-grid{grid-template-columns:1fr;gap:16px}body.page-our-team .tm-sec .icA .icA-t{font-size:20px;line-height:28px}body.page-our-team .tm-sec .icA .icA-body{padding:16px 20px 20px}}
+
+/* T-117: demo2 profile banner (demo2 site.css lines 2899-2911), scoped to the two founder profile pages. */
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-hero.pf-d2{padding:40px 0 96px;background-position:right max(-80px,calc(50% - 720px)) bottom -40px}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .crumbs,body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .crumbs a,body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .crumbs li{color:#fff}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .crumbs li::before,body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .crumbs li::after{color:rgba(255,255,255,.75)}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 :is(.pf-role,.pf-name,.pf-lead,.pf-sub,.pf-sl,.num,.eyebrow){color:#fff}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .pf-name{max-width:none;margin:0}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .pf-lead{margin-top:20px}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .pf-stats li{border-top-color:rgba(255,255,255,.35)}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .pf-photo{background:rgba(255,255,255,.12)}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .pf-story{border-color:#fff;color:var(--ink);background:var(--parch)}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .pf-story:hover{background:#fff}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 .pf-other{color:#fff}
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-d2 :is(.pf-story,.pf-other):focus-visible{outline-color:#fff}
+@media (max-width:760px){body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .pf-hero.pf-d2{padding:16px 0 56px;background-position:right -90px bottom 24px}}
+/* T-117: demo2 line 2605 ".amp-mark{...}" draws the quote band ampersand as amp-mark.svg; demo3 lacks it, so it is copied here scoped to the two profile pages. */
+body:is(.page-matthew-abouzeid,.page-mohneet-dhir) .amp-mark{display:block;width:.86em;height:.71em;color:transparent!important;background:url(../img/amp-mark.svg) center/contain no-repeat;overflow:hidden;text-indent:-9999px}
