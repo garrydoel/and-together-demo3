@@ -3866,3 +3866,6 @@ body.page-contact .ct-d2 .bcard .btn:hover{background:#5f6030;color:#fff}
   body.page-contact main>section.ct-d2{padding:64px 0 72px}
   body.page-contact .ct-d2 .bcard{margin-top:16px}
 }
+/* T-125: homepage closing band two-button row (from Demo2) */
+body.page-home #beat-7 .hm-cta2{display:flex;flex-wrap:wrap;gap:16px}
+@media (max-width:760px){body.page-home #beat-7 .hm-cta2{flex-direction:column}body.page-home #beat-7 .hm-cta2 .btn{width:100%}}
