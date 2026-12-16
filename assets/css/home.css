@@ -72,3 +72,36 @@ body.page-home .hf-ins-band .hm-media-head .arrow{color:#ECE9D6;text-decoration-
 body.page-home .hf-ins-band .hf-ic{border-color:rgba(236,233,214,.28)}
 body.page-home .hf-ins-band .hf-ic.icA:focus-visible{outline-color:#ECE9D6}
 body.page-home .hm-news{background:#F5F4EA}
+/* In the press band (T-136), homepage only. Only .sp-* class names. */
+.sp-sec{padding:80px 0}
+.sp-press{background:#fff;color:var(--ink)}
+.sp-sec :focus-visible{outline:2px solid var(--olive-dk);outline-offset:3px;border-radius:2px}
+.sp-sec h2{font-size:40px;line-height:50px;margin:0 0 16px}
+.sp-sec .wrap{min-width:0}
+
+/* Layer 2: In the press */
+.sp-press-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;list-style:none;margin:32px 0 0;padding:0}
+.sp-pr{display:flex;height:100%;min-height:240px;background:var(--linen);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.sp-pr-ph{position:relative;flex:0 0 36%;max-width:220px;background:var(--parch)}
+.sp-pr-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 12%}
+.sp-pr-b{display:flex;flex-direction:column;align-items:flex-start;padding:28px 28px 24px;min-width:0}
+.sp-cw{display:flex;flex-direction:column;gap:2px;margin:0 0 14px}
+.sp-cw-word{font-family:var(--sans);font-size:26px;line-height:30px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.sp-cw-lab{font-family:var(--sans);font-size:11px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);opacity:.75}
+.sp-pr h3{font-family:var(--serif);font-weight:400;font-size:22px;line-height:31px;letter-spacing:-.01em;color:var(--olive);margin:0 0 20px;text-wrap:pretty}
+.sp-pr-link{margin-top:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;line-height:22px;font-weight:600;color:var(--olive-dk);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.sp-pr-link svg{width:14px;height:14px;flex:none}
+.sp-pr-link:hover{text-decoration-thickness:2px}
+
+@media (max-width:860px){
+  .sp-press-list{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:760px){
+  .sp-sec{padding:56px 0}
+  .sp-sec h2{font-size:30px;line-height:38px}
+  .sp-pr{min-height:200px}
+  .sp-pr-ph{flex-basis:34%}
+  .sp-pr-b{padding:20px 18px 16px}
+  .sp-cw-word{font-size:22px;line-height:26px}
+  .sp-pr h3{font-size:19px;line-height:27px;margin-bottom:12px}
+}
