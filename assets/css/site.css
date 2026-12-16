@@ -3289,3 +3289,65 @@ body.page-home #beat-5 .trail-wrap .stp .t2{max-width:30ch}
 @media (prefers-reduced-motion:reduce){
   #beat-3.rr .rr-name,#beat-3.rr .rr-pager button,#beat-3.rr.rr-js .rr-q,#beat-3.rr.rr-js .rr-q.is-on,#beat-3.rr .rr-more,#beat-3.rr.rr-js .rr-list .rr-extra{transition:none!important;transform:none!important;animation:none!important}
 }
+
+/* ---------- FAQs page, from demo2 (T-113) ---------- */
+.d2-banner{position:relative;overflow:hidden;isolation:isolate;background-color:var(--olive);color:#fff;padding:128px 0 112px;
+  background-image:url(../img/amp-mark.svg);background-repeat:no-repeat;background-size:min(760px,62vw) auto;background-position:right max(-80px,calc(50% - 720px)) center}
+.d2-banner::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--olive);opacity:.92}
+.d2-banner--charcoal,.d2-banner--charcoal::before{background-color:var(--ink)}
+.d2-banner--no-amp{background-image:none}
+.d2-banner--compact{padding:96px 0 80px}
+.d2-banner-in{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
+.d2-banner-main{max-width:760px}
+.d2-banner .d2-kicker{font-family:var(--sans);font-size:13px;line-height:1.6;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;margin:0 0 20px}
+.d2-banner h1{color:#fff;font-size:56px;line-height:64px;margin:0 0 28px;max-width:20ch}
+.d2-banner h2,.d2-banner h3{color:#fff}
+.d2-banner-copy p{font-size:19px;line-height:30px;font-weight:300;color:#fff;margin:0 0 16px;max-width:62ch}
+.d2-banner-copy p:last-child{margin-bottom:0}
+.d2-banner-copy a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.d2-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px}
+.d2-banner .btn{background:var(--parch);color:var(--ink)}
+.d2-banner .btn:hover{background:#fff;color:var(--ink)}
+.d2-banner .btn.btn-out,.d2-banner .btn.btn-light{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.d2-banner .btn.btn-out:hover,.d2-banner .btn.btn-light:hover{background:#fff;color:var(--ink)}
+.d2-banner :focus-visible{outline:2px solid #fff;outline-offset:4px}
+.d2-banner-side{border-top:1px solid rgba(255,255,255,.35);padding-top:24px}
+.d2-side-nav{list-style:none;margin:0;padding:0}
+.d2-side-nav li{margin:0;border-bottom:1px solid rgba(255,255,255,.22)}
+.d2-side-nav a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 4px;color:#fff;font-size:17px;line-height:26px;font-weight:500;text-decoration:none}
+.d2-side-nav a::after{content:"›";display:inline-block;font-size:20px;line-height:1;transition:transform .25s ease}
+.d2-side-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.d2-side-nav a:hover::after{transform:translateX(4px)}
+.d2-side-nav a[aria-current]{font-weight:700}
+.d2-side-nav a:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){.d2-side-nav a::after{transition:none}.d2-side-nav a:hover::after{transform:none}}
+@media (min-width:1024px){
+  .d2-banner-in{grid-template-columns:minmax(0,1fr) 320px;gap:80px}
+  .d2-banner-side{border-top:0;padding-top:0;border-left:1px solid rgba(255,255,255,.35);padding-left:40px;align-self:end}
+}
+@media (max-width:1023px){
+  .d2-banner{padding:96px 0 80px;background-size:min(560px,80vw) auto;background-position:right -40px center}
+  .d2-banner h1{font-size:46px;line-height:54px}
+}
+@media (max-width:760px){
+  .d2-banner,.d2-banner--compact{padding:64px 0 56px;background-size:360px auto;background-position:right -90px top 24px}
+  .d2-banner h1{font-size:36px;line-height:44px;margin-bottom:20px}
+  .d2-banner-copy p{font-size:17px;line-height:27px}
+  .d2-cta{margin-top:28px}
+  .d2-cta .btn{width:100%}
+}
+
+body.page-faqs .d2m .d2-kicker{color:#fff}
+
+body.page-faqs .faq-d2 .faq-chips{display:block;margin:0}
+body.page-faqs .faq-d2 .faq-chips .chip{display:flex;justify-content:space-between;align-items:center;gap:16px;height:auto;padding:14px 4px;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.22);border-radius:0;color:#fff;font-size:17px;line-height:26px;font-weight:500;text-decoration:none;box-shadow:none}
+body.page-faqs .faq-d2 .faq-chips .chip::after{content:"›";font-size:20px;line-height:1;transition:transform .25s ease}
+body.page-faqs .faq-d2 .faq-chips .chip:hover{text-decoration:underline;text-underline-offset:4px}
+body.page-faqs .faq-d2 .faq-chips .chip:hover::after{transform:translateX(4px)}
+body.page-faqs .faq-d2 .faq-chips .chip:focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:none;border-radius:2px}
+@media (prefers-reduced-motion:reduce){body.page-faqs .faq-d2 .faq-chips .chip::after{transition:none}body.page-faqs .faq-d2 .faq-chips .chip:hover::after{transform:none}}
+
+@media (min-width:1024px) and (max-width:1279px){
+  body.page-faqs .faq-d2 .d2-banner-in{grid-template-columns:minmax(0,1fr) 280px;gap:48px}
+  body.page-faqs .faq-d2 h1{font-size:46px;line-height:54px}
+}
