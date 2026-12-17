@@ -238,7 +238,9 @@ body.page-home .btn.hm-btn-out,body.page-home .btn.hm-btn-out:hover{background:n
    background:linear-gradient(180deg,rgba(18,20,12,0) 0,rgba(18,20,12,0) var(--sb-h),#12140C var(--sb-h))}
  body.page-home .band-in{grid-template-columns:39.33% minmax(0,1fr)}
  body.page-home .band-q{padding:0 48px 0 0;border-right:1px solid var(--t148-vline)}
- body.page-home .band .gr-hq blockquote p{font-size:20px;line-height:29px;color:#fff}
+ /* T-148 polish: quote sized to fit Christina Leaver's quote in the 240px strip (15.5/22 is the largest size that keeps the
+    attribution inside the strip; at 1440x900 it ends level with the WHO WE HELP column, 46px above the fold) */
+ body.page-home .band .gr-hq blockquote p{font-size:15.5px;line-height:22px;color:#fff}
  body.page-home .band .gr-hq blockquote p+p{margin-top:8px}
  body.page-home .band .gr-hq figcaption{margin-top:12px;font-size:13px;line-height:18px;color:var(--t148-gold)}
  body.page-home .band .whw2{padding-left:48px}
@@ -256,7 +258,8 @@ body.page-home .btn.hm-btn-out,body.page-home .btn.hm-btn-out:hover{background:n
 }
 @media (min-width:1024px) and (max-width:1279px){
  body.page-home .band{--sb-h:300px}
- body.page-home .band .gr-hq blockquote p{font-size:18px;line-height:26px}
+ /* T-148 polish: quote sized to fit Christina Leaver's quote in the 300px strip at 1024-1279px */
+ body.page-home .band .gr-hq blockquote p{font-size:15.5px;line-height:22px}
  body.page-home .band .whw2 ul{grid-template-columns:1fr;row-gap:18px}
 }
 /* section rhythm on this markup: hero/strip dark -> kb white -> reviews (#beat-3.rr) parchment -> olive -> press white ->
