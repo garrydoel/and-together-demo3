@@ -43,6 +43,10 @@ SITE = [
     # Not linked from anywhere, not in a sitemap, noindex like every demo page. To restore: copy build/pages/about-you-previous.html over about-you.html and rebuild.
     ("about-you-previous", "about-you-previous", "About you (previous version) – &amp;together (Demo)", "aboutyou",
      "We specialise in helping creative entrepreneurs turn business success into personal financial freedom.", False, "", "page-about-you"),
+    # Retirement calculator (T-147, Garry 17 Dec 2026): source demo3/calculator-source/index.html, Demo3 header/footer, styles scoped under .calc
+    ("calculator", "calculator", "When Can I Stop Working? | &amp;together", "calculator",
+     "See how your money might last through retirement.", False,
+     '<link rel="stylesheet" href="../assets/css/calculator.css">'),
     ("contact", "contact", "Book your 15-minute call – &amp;together (Demo)", "contact",
      "In 15 minutes, we'll get to know you and check we're the right fit.", False),
 ]
@@ -81,6 +85,7 @@ def header(slug, R, HOME, section, dark):
 
     nav = (f'<ul class="nav-list"><li><a href="{R}about-you/"{on("aboutyou")}{cur(slug, "about-you")}>About you</a></li>'
            + dd("about", "About us", ABOUT, "our-story") + dd("what", "What we do", WHAT, "our-approach")
+           + f'<li><a href="{R}calculator/"{on("calculator")}{cur(slug, "calculator")}>Calculator</a></li>'
            + f'<li><a href="{R}insights/"{on("insights")}{cur(slug, "insights")}>&amp;insights</a></li>'
            + f'<li><a href="{R}contact/"{on("contact")}{cur(slug, "contact")}>Contact</a></li></ul>')
 
@@ -89,7 +94,7 @@ def header(slug, R, HOME, section, dark):
              f'<div class="mh"><a class="logo" href="{HOME}"><img src="{R}assets/img/04-logo-white.svg" alt="&amp;together" width="100" height="24"></a>'
              f'<button type="button" class="mclose" aria-label="Close menu">✕</button></div>'
              f'<nav aria-label="Mobile"><ul class="mlist"><li><a href="{R}about-you/"{cur(slug, "about-you")}>About you</a></li><li class="mgroup"><a href="{R}our-story/">About us</a><button type="button" class="m-toggle" aria-expanded="true" aria-controls="m-about" data-grp="about" aria-label="Show About us pages">{MCHEV}</button></li>{msub(ABOUT, "about")}'
-             f'<li class="mgroup"><a href="{R}our-approach/">What we do</a><button type="button" class="m-toggle" aria-expanded="true" aria-controls="m-what" data-grp="what" aria-label="Show What we do pages">{MCHEV}</button></li>{msub(WHAT, "what")}<li><a href="{R}insights/"{cur(slug, "insights")}>&amp;insights</a></li>'
+             f'<li class="mgroup"><a href="{R}our-approach/">What we do</a><button type="button" class="m-toggle" aria-expanded="true" aria-controls="m-what" data-grp="what" aria-label="Show What we do pages">{MCHEV}</button></li>{msub(WHAT, "what")}<li><a href="{R}calculator/"{cur(slug, "calculator")}>Calculator</a></li><li><a href="{R}insights/"{cur(slug, "insights")}>&amp;insights</a></li>'
              f'<li><a href="{R}contact/"{cur(slug, "contact")}>Contact</a></li></ul></nav>'
              f'<div class="mlast"><a class="navcta" href="{cta}">Book a call</a></div></div>')
 
@@ -105,7 +110,7 @@ def header(slug, R, HOME, section, dark):
 
 def footer(R, HOME, credit=""):
     links = [("about-you", "About you"), ("our-story", "Our story"), ("our-team", "Our team"),
-             ("our-approach", "Our approach"), ("our-fees", "Our fees"), ("faqs", "FAQs"), ("insights", "&amp;insights"),
+             ("our-approach", "Our approach"), ("our-fees", "Our fees"), ("faqs", "FAQs"), ("calculator", "Calculator"), ("insights", "&amp;insights"),
              ("contact", "Contact")]
     row = "".join(f'<li><a href="{R}{s}/">{t}</a></li>' if s else f'<li><a {INERT}>{t}</a></li>' for s, t in links)
     credit = f'\n<p class="credit">{credit}</p>' if credit else ""
@@ -181,6 +186,10 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
     html = re.sub(r'(assets/css/home\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vh + '"', html)
     _vt = hashlib.md5((ROOT / "assets/css/our-team.css").read_bytes()).hexdigest()[:8]
     html = re.sub(r'(assets/css/our-team\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vt + '"', html)
+    _vc = hashlib.md5((ROOT / "assets/css/calculator.css").read_bytes()).hexdigest()[:8]
+    html = re.sub(r'(assets/css/calculator\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vc + '"', html)
+    _vj = hashlib.md5((ROOT / "assets/js/calculator.js").read_bytes()).hexdigest()[:8]
+    html = re.sub(r'(assets/js/calculator\.js)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vj + '"', html)
     out.write_text(html, encoding="utf-8")
     print("wrote", out.relative_to(ROOT))
 

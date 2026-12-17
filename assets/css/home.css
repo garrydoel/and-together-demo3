@@ -61,25 +61,7 @@ body.page-home .band .whw-item:focus-visible{outline:3px solid #55562A;outline-o
  body.page-home .band .whw-item svg{width:34px;height:34px}
  body.page-home .band .whw-item .t{font-size:21px;line-height:27px}
 }
-/* REST-A: charcoal anchors. kb + insights go charcoal; reviews go linen; newsletter linen. All values are brand colours. */
-body.page-home .kb{background:#1E1E1E;color:#ECE9D6}
-body.page-home .kb h2{color:#ECE9D6}
-body.page-home .kb h2 em{color:#C3C58A}
-body.page-home .kb .intro,body.page-home .kb .intro p{color:#ECE9D6}
-body.page-home .kb .intro .tg{color:#C3C58A}
-body.page-home .kb .rule{background:rgba(236,233,214,.32)}
-body.page-home .kb-points{border-top-color:rgba(236,233,214,.22)}
-body.page-home .kb-points li+li{border-left-color:rgba(236,233,214,.24);border-top-color:rgba(236,233,214,.22)}
-body.page-home .kb-points svg{color:#C3C58A}
-body.page-home .kb-points h3{color:#ECE9D6}
-body.page-home .kb-points p{color:#ECE9D6}
-body.page-home #beat-3.rr{background:#F5F4EA}
-body.page-home .hf-ins-band{background:#1E1E1E}
-body.page-home .hf-ins-band .hm-media-head h2,body.page-home .hf-ins-band .hf-ins .eyebrow{color:#ECE9D6}
-body.page-home .hf-ins-band .hm-media-head .arrow{color:#ECE9D6;text-decoration-color:#ECE9D6}
-body.page-home .hf-ins-band .hf-ic{border-color:rgba(236,233,214,.28)}
-body.page-home .hf-ins-band .hf-ic.icA:focus-visible{outline-color:#ECE9D6}
-body.page-home .hm-news{background:#F5F4EA}
+/* REST-A charcoal anchors (T-133) removed in T-148: kb and &insights are now white with dark text, reviews parchment, newsletter parchment (see the T-148 block at the end). */
 /* In the press band (T-136), homepage only. Only .sp-* class names. */
 .sp-sec{padding:80px 0}
 .sp-press{background:#fff;color:var(--ink)}
@@ -113,3 +95,174 @@ body.page-home .hm-news{background:#F5F4EA}
   .sp-cw-word{font-size:22px;line-height:26px}
   .sp-pr h3{font-size:19px;line-height:27px;margin-bottom:12px}
 }
+
+/* ===================================================================================================
+   T-148 — Homepage Option 2 (Type-Led) above the fold, brightened, plus section colour rhythm (Garry 17 Dec 2026).
+   From previews/t148-demo3-type-led-spec/t148-demo3-type-led.css (scoped to body.page-home), appended last so it wins over
+   the T-133/T-141 hero rules above. Changes from the spec file: hero height floors 788px (>=1280) / 848px (1024-1279) instead
+   of 760px, so a short viewport never pushes the rail into the headline or buttons. The adaptation block after it maps the
+   spec's in-hero proof strip and section rhythm onto this repo's markup (quote + WHO WE HELP live in section.band).
+   =================================================================================================== */
+body.page-home{
+  --t148-terra:#B05E38;        /* white text 4.66:1 (was #A05735 5.37:1) */
+  --t148-terra-hover:#8E4C2C;  /* white text 6.52:1 */
+  --t148-gold:#D8DA9E;         /* on dark strip >= 8.2:1 worst case (was #C3C58A 6.7:1) */
+  --t148-warm:#F5F4EA;         /* Linen: card descriptions on the strip, 10.9:1 worst case */
+  --t148-line:rgba(236,233,214,.30);
+  --t148-vline:rgba(236,233,214,.26);
+  --t148-hero-bg:#16180F;      /* charcoal-olive (was #0c1c20 teal) */
+  --t148-text-olive:#5C5D2C;   /* olive for SMALL text on Linen/Parchment (>= 5.6:1); #727337 only for large text / on white */
+}
+
+/* ===== 1. Buttons: one conversion colour (terracotta) for every primary CTA on the homepage ===== */
+body.page-home .navcta,
+body.page-home .btn:not(.btn-parch){background:var(--t148-terra);border-color:var(--t148-terra);color:#fff}
+body.page-home .navcta:hover,
+body.page-home .btn:not(.btn-parch):hover{background:var(--t148-terra-hover);border-color:var(--t148-terra-hover);color:#fff}
+body.page-home .home-hero.hh2 .acts .btn-parch{background:var(--t148-terra);color:#fff;border:0}
+body.page-home .home-hero.hh2 .acts .btn-parch:hover{background:var(--t148-terra-hover);color:#fff}
+/* secondary "Read our story" (parchment button on olive) is unchanged: ink on #ECE9D6 13.65:1 */
+
+/* ===== 2. Hero: brighter, fresher scrim (all widths) ===== */
+body.page-home .home-hero.hh2{background:var(--t148-hero-bg)}
+body.page-home .home-hero.hh2 .bg::after{background:
+  linear-gradient(180deg,rgba(14,16,10,.30) 0%,rgba(14,16,10,.22) 30%,rgba(14,16,10,.46) 50%,rgba(16,18,11,.86) 70%,rgba(18,20,12,.94) 100%)}
+body.page-home .home-hero.hh2 .gr-stars{color:var(--t148-gold)}
+body.page-home .home-hero.hh2 .whw-label{color:var(--t148-gold)}
+body.page-home .home-hero.hh2 .whw-item svg,
+body.page-home .home-hero.hh2 .whw-item .go{color:var(--t148-gold)}
+body.page-home .home-hero.hh2 .whw-item .d{color:var(--t148-warm);font-weight:400}
+body.page-home .home-hero.hh2 .gr-hq figcaption{color:var(--t148-gold)}
+body.page-home .home-hero.hh2 .gr-hq,
+body.page-home .home-hero.hh2 .gr-hq blockquote p{color:#fff}
+body.page-home .home-hero.hh2 .whw-label{border-top-color:var(--t148-line)}
+body.page-home .home-hero.hh2 .whw li.sep{background:var(--t148-vline)}
+@media (max-width:1023px){
+  body.page-home .home-hero.hh2 .bg::after{background:linear-gradient(180deg,rgba(14,16,10,.58) 0%,rgba(14,16,10,.52) 45%,rgba(16,18,11,.80) 75%,rgba(18,20,12,.92) 100%)}
+  body.page-home .site-header--dark .navcta{border:0}
+}
+
+/* ===== 3. Desktop Type-Led layout (>=1024px) ===== */
+@media (min-width:1024px){
+ body.page-home .home-hero.hh2{--cw:min(1200px,calc(100% - 64px));--band-h:240px;--rail-h:56px;
+   position:relative;display:block;height:clamp(788px,100svh,960px);min-height:0;overflow:hidden}
+ /* short-viewport floor: 788px keeps >=30px between the h1 / .acts row and the rail hairline (1440x900 stays 900px = 100svh) */
+ body.page-home .home-hero.hh2 .bg{position:absolute;inset:0;top:0;right:0;width:100%;height:100%;margin:0;z-index:0}
+ /* The golden hero-mountain-1727 photo has a pre-darkened left ~26% (old split design). At full width that shows as a seam, so it is drawn as a background and the left side is covered by a soft horizontal scrim (see .bg::after below) */
+ body.page-home .home-hero.hh2 .bg picture{display:none}
+ body.page-home .home-hero.hh2 .bg{background:#16180F url("../img/hero-mountain-1727.webp") 100% 40%/cover no-repeat}
+ body.page-home .home-hero.hh2 .bg::after{background:
+   radial-gradient(ellipse 640px 300px at 78% 40%,rgba(14,16,10,.54) 0%,rgba(14,16,10,.46) 50%,rgba(14,16,10,0) 100%),
+   linear-gradient(90deg,rgba(14,16,10,.66) 0%,rgba(14,16,10,.58) 30%,rgba(14,16,10,.38) 46%,rgba(14,16,10,.12) 62%,rgba(14,16,10,.02) 80%,rgba(14,16,10,0) 100%),
+   linear-gradient(180deg,rgba(14,16,10,.30) 0%,rgba(14,16,10,.14) 30%,rgba(14,16,10,.34) 50%,rgba(16,18,11,.86) 70%,rgba(18,20,12,.94) 100%)}
+ body.page-home .home-hero.hh2 .hh2-top>h1,body.page-home .home-hero.hh2 .hh2-top>.sub,body.page-home .home-hero.hh2 .hh2-top>.lead2,body.page-home .home-hero.hh2 .hh2-top>.acts{position:relative;z-index:2}
+ body.page-home .home-hero.hh2 .gr-top,body.page-home .home-hero.hh2 .gr-hq-hero,body.page-home .home-hero.hh2 .whw{z-index:2}
+
+ /* header: wordmark left, nav + Book a call grouped right */
+ body.page-home .site-header--dark .hdr{justify-content:flex-start}
+ body.page-home .site-header--dark .nav{margin-left:auto;margin-right:34px}
+ body.page-home .site-header--dark .navcta{height:38px;padding:0 18px;font-size:14px;border:0}
+
+ /* split hero: 3-line headline left; message + actions right */
+ body.page-home .home-hero.hh2 .hh2-top{position:static;display:grid;grid-template-columns:minmax(0,1fr) 426px;grid-template-rows:auto auto auto 1fr;align-content:start;
+   height:100%;box-sizing:border-box;padding-top:190px;padding-bottom:calc(var(--band-h) + var(--rail-h) + 24px);text-align:left}
+ body.page-home .home-hero.hh2 h1{grid-column:1;grid-row:1 / span 4;font-size:80px;line-height:80.5px;letter-spacing:-.02em;max-width:600px;margin:0;color:#fff;text-wrap:wrap}
+ body.page-home .home-hero.hh2 .sub{grid-column:2;grid-row:1;font-size:16px;line-height:25px;font-weight:600;max-width:none;margin:104px 0 0;color:#fff}
+ body.page-home .home-hero.hh2 .lead2{grid-column:2;grid-row:2;font-size:16px;line-height:25px;font-weight:400;max-width:none;margin:2px 0 0;color:#fff}
+ body.page-home .home-hero.hh2 .acts{grid-column:2;grid-row:3;margin-top:24px;gap:12px 22px;flex-wrap:wrap;justify-content:flex-start;align-items:center}
+ body.page-home .home-hero.hh2 .acts .btn-parch{height:48px;padding:0 22px;font-size:15px;border-radius:4px;gap:9px}
+ body.page-home .home-hero.hh2 .acts .arrow{font-size:14.5px;color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.65)}
+ body.page-home .home-hero.hh2 .acts .arrow::after{font-size:15px}
+
+ /* rail: rating row between two hairlines, pinned above the strip */
+ body.page-home .home-hero.hh2 .gr-top{position:absolute;left:0;right:0;bottom:var(--band-h);width:var(--cw);margin:0 auto;height:var(--rail-h);box-sizing:border-box;
+   display:flex;align-items:center;border-top:1px solid var(--t148-line);border-bottom:1px solid var(--t148-line)}
+ body.page-home .home-hero.hh2 .gr-top .gr-rating{font-size:14px;gap:10px;color:#fff}
+ body.page-home .home-hero.hh2 .gr-stars svg{width:14px;height:14px}
+
+ /* quote: left column of the strip */
+ body.page-home .home-hero.hh2 .gr-hq-hero{position:absolute;display:block;margin:0;left:calc((100% - var(--cw))/2);
+   top:calc(100% - var(--band-h) + 24px);width:calc(var(--cw)*.3933 - 48px)}
+ body.page-home .home-hero.hh2 .gr-hq-hero blockquote p{font-size:20px;line-height:29px;color:#fff}
+ body.page-home .home-hero.hh2 .gr-hq-hero figcaption{display:block;margin-top:12px;font-size:13px;line-height:18px;font-weight:600;letter-spacing:.02em}
+
+ /* WHO WE HELP: right column, two side-by-side items, vertical divider */
+ body.page-home .home-hero.hh2 .whw{position:absolute;left:0;right:0;bottom:0;margin:0 auto;width:var(--cw);height:var(--band-h);box-sizing:border-box;
+   padding:24px 0 0 calc(var(--cw)*.3933 + 48px)}
+ body.page-home .home-hero.hh2 .whw::before{content:"";position:absolute;left:39.33%;top:24px;bottom:28px;width:1px;background:var(--t148-vline)}
+ body.page-home .home-hero.hh2 .whw-label{border-top:0;padding-top:0;margin:0 0 16px;font-size:12px;line-height:16px;letter-spacing:.14em}
+ body.page-home .home-hero.hh2 .whw ul{grid-template-columns:1fr 1fr;column-gap:40px}
+ body.page-home .home-hero.hh2 .whw li.sep{display:none}
+ body.page-home .home-hero.hh2 .whw-item{position:relative;grid-template-columns:28px minmax(0,1fr);column-gap:14px;align-items:start;padding:0 30px 0 0}
+ body.page-home .home-hero.hh2 .whw-item svg{width:28px;height:28px;margin-top:0}
+ body.page-home .home-hero.hh2 .whw-item .t{font-size:20px;line-height:26px}
+ body.page-home .home-hero.hh2 .whw-item .d{font-size:13.5px;line-height:20px;margin-top:6px}
+ body.page-home .home-hero.hh2 .whw-item .go{position:absolute;right:0;top:0;font-size:20px;line-height:26px}
+}
+/* narrower desktops / tablet landscape: taller strip, quote smaller */
+@media (min-width:1024px) and (max-width:1279px){
+ body.page-home .home-hero.hh2{--band-h:300px;height:clamp(848px,100svh,960px)}
+ body.page-home .home-hero.hh2 h1{font-size:64px;line-height:66px;max-width:480px}
+ body.page-home .home-hero.hh2 .hh2-top{grid-template-columns:minmax(0,1fr) 340px;padding-top:170px}
+ body.page-home .home-hero.hh2 .sub{margin-top:70px}
+ body.page-home .home-hero.hh2 .whw ul{grid-template-columns:1fr;row-gap:18px}
+ body.page-home .home-hero.hh2 .gr-hq-hero blockquote p{font-size:18px;line-height:26px}
+}
+
+/* ===== 4. Section colour rhythm below the fold (all widths) ===== */
+body.page-home .kb{background:#FFFFFF}                                   /* 1  beat-1b  white   — first light band after the dark hero */
+body.page-home #beat-3.breather{background:#ECE9D6}                      /* 2  beat-3   parchment (unchanged) */
+body.page-home .ampband{background:#727337}                              /* 3  beat-4   olive (unchanged) */
+body.page-home .ampband h2,body.page-home .ampband .hf-stat .num{color:#FFFFFF}   /* parch-on-olive was 4.07:1; white 4.97:1 */
+body.page-home .hf-ins-band{background:#FFFFFF}                          /* 4  insights white; cards stay parchment */
+body.page-home #beat-5.parch{background:#ECE9D6}                         /* 5  plan     parchment (unchanged) */
+body.page-home #beat-6.linen{background:#FFFFFF}                         /* 6  press    white (was linen: same as the section below) */
+body.page-home #beat-6 .press{background:#F5F4EA;border:1px solid #DCDCCD;border-top:3px solid #727337}
+body.page-home #beat-6 .press .t{color:var(--t148-text-olive)}           /* olive on linen 4.50 -> 6.22 */
+body.page-home .grq{background:#ECE9D6}                                  /* 7  reviews  parchment (was linen) */
+body.page-home .grq-card{background:#FFFFFF;border:1px solid #DCDCCD}
+body.page-home #beat-7.cta-band{background:#1E1E1E}                      /* 8  closing  charcoal anchor (was pure black) */
+body.page-home .site-footer{background:#F5F4EA;--fmute:#474643}          /* 9  footer   linen */
+body.page-home .site-footer .legal a,body.page-home .site-footer .frisk,body.page-home .site-footer .freg,body.page-home .site-footer .credit{color:#474643}
+
+/* ===== T-148 adaptation to this repo's homepage markup =====
+   The spec was drawn on an older Demo3 where the quote and WHO WE HELP sat inside the hero. Here they are in section.band
+   (Christina Leaver quote, T-123/T-133), so on desktop the band is pulled up into the bottom --band-h of the hero and styled
+   as the dark proof strip (quote left, divider at 39.33%, two WHO WE HELP items right). Wording, links and order are unchanged.
+   Below 1024px the band stays the parchment band from T-133. */
+/* the hero's text link button ("Sign up to our newsletter") must stay a link, not a terracotta button */
+body.page-home .btn.hm-btn-out,body.page-home .btn.hm-btn-out:hover{background:none;border-color:transparent;box-shadow:none;color:#fff}
+@media (min-width:1024px){
+ body.page-home .home-hero.hh2 .acts .hm-btn-out{font-size:14.5px;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.65)}
+ body.page-home .band{--sb-h:240px;position:relative;z-index:3;margin-top:calc(-1 * var(--sb-h));min-height:var(--sb-h);padding:24px 0 28px;color:#fff;
+   background:linear-gradient(180deg,rgba(18,20,12,0) 0,rgba(18,20,12,0) var(--sb-h),#12140C var(--sb-h))}
+ body.page-home .band-in{grid-template-columns:39.33% minmax(0,1fr)}
+ body.page-home .band-q{padding:0 48px 0 0;border-right:1px solid var(--t148-vline)}
+ body.page-home .band .gr-hq blockquote p{font-size:20px;line-height:29px;color:#fff}
+ body.page-home .band .gr-hq blockquote p+p{margin-top:8px}
+ body.page-home .band .gr-hq figcaption{margin-top:12px;font-size:13px;line-height:18px;color:var(--t148-gold)}
+ body.page-home .band .whw2{padding-left:48px}
+ body.page-home .band .whw-label{margin:0 0 16px;font-size:12px;line-height:16px;color:var(--t148-gold)}
+ body.page-home .band .whw2 ul{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+ body.page-home .band .whw2 li,body.page-home .band .whw2 li:last-child{border:0}
+ body.page-home .band .whw2 li.sep{display:none}
+ body.page-home .band .whw-item{position:relative;grid-template-columns:28px minmax(0,1fr);column-gap:14px;padding:0 30px 0 0;color:#fff}
+ body.page-home .band .whw-item svg{width:28px;height:28px;margin-top:0;color:var(--t148-gold)}
+ body.page-home .band .whw-item .t{font-size:20px;line-height:26px;color:#fff}
+ body.page-home .band .whw-item .d{font-size:13.5px;line-height:20px;margin-top:6px;color:var(--t148-warm);font-weight:400}
+ body.page-home .band .whw-item .go{position:absolute;right:0;top:0;font-size:20px;line-height:26px;color:var(--t148-gold)}
+ body.page-home .band .whw-item:focus-visible{outline-color:#fff}
+ body.page-home .band :focus-visible{outline-color:#fff}
+}
+@media (min-width:1024px) and (max-width:1279px){
+ body.page-home .band{--sb-h:300px}
+ body.page-home .band .gr-hq blockquote p{font-size:18px;line-height:26px}
+ body.page-home .band .whw2 ul{grid-template-columns:1fr;row-gap:18px}
+}
+/* section rhythm on this markup: hero/strip dark -> kb white -> reviews (#beat-3.rr) parchment -> olive -> press white ->
+   plan parchment -> &insights white -> newsletter parchment -> closing charcoal -> footer linen */
+body.page-home #beat-3.rr{background:#ECE9D6}
+body.page-home .sp-press{background:#FFFFFF}
+body.page-home .sp-pr{border-top:3px solid #727337}
+body.page-home .sp-pr h3{color:var(--t148-text-olive)}                  /* olive on linen 4.50 -> 6.22 */
+body.page-home .hm-news{background:#ECE9D6}

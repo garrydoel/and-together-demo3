@@ -73,7 +73,7 @@ p+p{margin-top:16px}
 .site-header--dark{position:absolute;top:0;left:0;right:0;background:transparent;border-bottom:0}
 .hdr{height:92px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo img{width:116px;height:auto}
-.nav-list{display:flex;gap:56px;font-size:15px;color:var(--ink);align-items:center}
+.nav-list{display:flex;gap:40px;font-size:15px;color:var(--ink);align-items:center}
 .site-header--dark .nav-list{color:#fff}
 .nav-list>li{position:relative}
 .nav-list>li>a,.dd-btn{display:inline-block;padding:6px 0;line-height:24px;font-size:15px}
@@ -348,7 +348,7 @@ ol.stps,ol.steps5,ol.rules5{list-style:none}
    RESPONSIVE
    ========================================================= */
 @media (max-width:1279px){
-  .nav-list{gap:36px}
+  .nav-list{gap:24px}
   .home-hero .bg{width:40%}
   .home-hero h1{font-size:56px;line-height:64px}
   .ftable col.c1{width:130px}.ftable col.c3{width:150px}
