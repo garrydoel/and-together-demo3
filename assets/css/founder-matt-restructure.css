@@ -18,6 +18,9 @@ body.page-matthew-abouzeid #story .fq{margin-top:64px}
 .yt-strip.yt-linen .yt-card{background:#fff;border:1px solid rgba(114,115,55,.22);border-radius:6px;padding:14px;box-shadow:0 1px 2px rgba(30,30,30,.04),0 8px 24px -16px rgba(30,30,30,.18);transition:border-color .15s ease,box-shadow .15s ease}
 .yt-strip.yt-linen .yt-card:hover{border-color:rgba(114,115,55,.45);box-shadow:0 2px 4px rgba(30,30,30,.05),0 12px 28px -14px rgba(30,30,30,.24)}
 .yt-strip.yt-linen .yt-thumb{box-shadow:inset 0 0 0 1px rgba(114,115,55,.28)}
+/* T-156 QA fix: the white frame narrowed the title column and clamped titles; tighter frame and gap, clamp raised to 7 lines (Matt's strip only) */
+.yt-strip.yt-linen .yt-card{padding:10px;column-gap:12px}
+.yt-strip.yt-linen .yt-t{-webkit-line-clamp:7;line-clamp:7}
 
 /* ---- Change 3: slim Beyond finance strip ---- */
 .bf-slim{padding:23px 0 25px}
