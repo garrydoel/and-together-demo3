@@ -22,25 +22,9 @@ body.page-matthew-abouzeid #story .fq{margin-top:64px}
 .yt-strip.yt-linen .yt-card{padding:10px;column-gap:12px}
 .yt-strip.yt-linen .yt-t{-webkit-line-clamp:7;line-clamp:7}
 
-/* ---- Change 3: slim Beyond finance strip ---- */
-.bf-slim{padding:23px 0 25px}
-.bf-slim-eb{font-family:var(--sans);font-weight:600;font-size:12px;line-height:16px;letter-spacing:.14em;text-transform:uppercase;color:#5C5D2C;margin:0 0 16px}
-.bf-slim-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:25px}
-.bf-slim-item{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:12px;align-items:start;min-width:0}
-.bf-slim-item + .bf-slim-item::before{content:"";position:absolute;left:-13px;top:0;bottom:0;width:1px;background:rgba(114,115,55,.24)}
-.bf-slim .bf-ico{width:24px;height:24px;margin:0;color:#727337}
-.bf-slim .bf-ico .bf-tile{fill:none}
-.bf-slim-txt{display:contents}
-.bf-slim-role{grid-column:2;font-family:var(--sans);font-weight:600;font-size:14.5px;line-height:20px;letter-spacing:-0.005em;color:#1E1E1E;margin:0;white-space:nowrap}
-@media (max-width:1279px){.bf-slim-role{white-space:normal}}
-.bf-slim-note{grid-column:1 / 3;font-family:var(--sans);font-weight:400;font-size:14px;line-height:20px;color:#3A3A36;margin:6px 0 0}
-
 @media (min-width:761px) and (max-width:1023px){
   .fx-matt{margin-top:56px;padding-bottom:56px}
   .fx-matt .fx-grid{grid-template-columns:1fr;gap:24px}
-  .bf-slim-list{column-gap:33px}
-  .bf-slim-item + .bf-slim-item::before{left:-17px}
-  .bf-slim-role{white-space:normal}
 }
 @media (max-width:760px){
   .fx-matt{margin-top:44px;padding-bottom:48px}
@@ -53,16 +37,6 @@ body.page-matthew-abouzeid #story .fq{margin-top:64px}
   body.page-matthew-abouzeid #story .fq{margin-top:44px}
   .yt-strip.yt-linen{padding:44px 0 44px}
   .yt-strip.yt-linen .yt-card{padding:10px;column-gap:16px}
-  .bf-slim{padding:32px 0 36px}
-  .bf-slim-eb{margin-bottom:8px}
-  .bf-slim-list{grid-template-columns:1fr}
-  .bf-slim-list{row-gap:0}
-  .bf-slim-item{padding:16px 0}
-  .bf-slim-item:first-child{padding-top:12px}
-  .bf-slim-item:last-child{padding-bottom:0}
-  .bf-slim-item + .bf-slim-item::before{left:0;right:0;top:0;bottom:auto;width:auto;height:1px}
-  .bf-slim-item:last-child{padding-bottom:0}
-  .bf-slim-note{grid-column:2;margin-top:3px}
 }
 
 /* ---- Compact 3-box block (Garry 18 Dec 15:53 UK): cards hug their copy, tighter spacing around the block ---- */
