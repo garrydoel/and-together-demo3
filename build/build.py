@@ -16,7 +16,7 @@ PAGES = ROOT / "build" / "pages"
 SITE = [
     ("home", "", "&amp;together – Financial freedom for founders and leaders (Demo)", None,
      "Financial planning with clarity, not complexity. Know when work becomes optional, exit when you're ready and live life on your terms.", True,
-     '<link rel="stylesheet" href="assets/css/home.css">'),
+     '<link rel="stylesheet" href="assets/css/home.css">\n<link rel="stylesheet" href="assets/css/youtube-strip.css">\n<script src="assets/js/youtube-strip.js" defer></script>'),
     ("our-story", "our-story", "Our story – &amp;together (Demo)", "about",
      "Built around you. We started with one question: if we were the clients, what would we want? The answer shaped our independence, our fees and how we invest.", False),
     # Our story now carries Our purpose too (Garry 14 Dec 16:13 UK, Option B). Pre-merge copy of Our story lives at /our-story-previous/ (noindex, unlinked, tag story-purpose-pre-merge).
@@ -203,7 +203,7 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
     html = re.sub(r'(assets/css/calculator\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vc + '"', html)
     _vf = hashlib.md5((ROOT / "assets/css/founder-quotes.css").read_bytes()).hexdigest()[:8]
     html = re.sub(r'(assets/css/founder-quotes\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vf + '"', html)
-    # Founder pages only (T-153 / T-154 / T-156 / T-160): expertise pillars, the YouTube strip, Matt's restructure and the Citywire press strip.
+    # Founder pages (T-153 / T-154 / T-156 / T-160): expertise pillars, the YouTube strip, Matt's restructure and the Citywire press strip; the YouTube strip is on the homepage too (T-161).
     for _asset in ("assets/css/founder-expertise.css", "assets/css/founder-matt-restructure.css", "assets/css/youtube-strip.css", "assets/css/founder-press.css", "assets/js/youtube-strip.js"):
         _va = hashlib.md5((ROOT / _asset).read_bytes()).hexdigest()[:8]
         html = re.sub(r'(' + re.escape(_asset) + r')(\?v=[0-9a-f]+)?"', lambda m, _va=_va: m.group(1) + "?v=" + _va + '"', html)

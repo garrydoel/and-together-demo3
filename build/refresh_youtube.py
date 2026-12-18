@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""T-153: refresh the "Watch <founder> on YouTube" strips on the founder pages.
+"""T-153: refresh the "Watch <founder> on YouTube" strips on the founder pages
+(and, since T-161, the combined "Watch Matt & Mohneet on YouTube" strip on the homepage: entry "home").
 
 Run from the repo root:  python3 build/refresh_youtube.py   (add --no-fetch to re-render from the stored JSON only)
 
-For each founder in build/youtube-feeds.json it:
+For each entry (founder or page) in build/youtube-feeds.json it:
   1. fetches the channel or playlist RSS feed server-side (no API key) and takes the latest 8 entries,
   2. makes sure each video has a local poster in assets/yt-thumbs/<id>-poster.jpg
      (Shorts: centre 9:16 crop of maxresdefault.jpg, falling back to hqdefault.jpg; other videos: 16:9),
   3. reads the duration from the watch page (lengthSeconds); if that fails it keeps the stored duration,
      otherwise the badge is left out (never guessed),
   4. writes assets/data/youtube-<founder>.json,
-  5. regenerates the <section class="yt-strip" ...> block in that founder's build/pages/*.html.
+  5. regenerates the <section class="yt-strip" ...> block in that entry's build/pages/*.html.
 Then it runs build/build.py.
 
 Safe fallback: if a founder's feed fails (network error, non-200, unparseable, 0 entries) the

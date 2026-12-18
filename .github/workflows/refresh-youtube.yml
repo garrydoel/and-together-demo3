@@ -1,8 +1,8 @@
 name: Refresh YouTube strips
 
-# T-153: pulls the latest 8 videos for each founder (build/youtube-feeds.json), refreshes
-# assets/data/youtube-<founder>.json, assets/yt-thumbs/ and the strip markup on the founder
-# pages, rebuilds, and commits only if something changed. If a feed fails, the script keeps
+# T-153: pulls the latest 8 videos for each entry in build/youtube-feeds.json (each founder, plus
+# the homepage strip since T-161), refreshes assets/data/youtube-<entry>.json, assets/yt-thumbs/
+# and the strip markup on the founder pages and homepage, rebuilds, and commits only if something changed. If a feed fails, the script keeps
 # the last good state and exits 0.
 
 on:

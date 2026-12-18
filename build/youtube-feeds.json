@@ -16,5 +16,14 @@
     "feed_id": "UCAUTKZsg0JtKXKmi6v2hUxQ",
     "channel_url": "https://www.youtube.com/@andtogetheruk",
     "data": "assets/data/youtube-mohneet.json"
+  },
+  "home": {
+    "founder": "home",
+    "page": "build/pages/home.html",
+    "heading": "Watch Matt & Mohneet on YouTube",
+    "type": "channel",
+    "feed_id": "UCAUTKZsg0JtKXKmi6v2hUxQ",
+    "channel_url": "https://www.youtube.com/@andtogetheruk",
+    "data": "assets/data/youtube-home.json"
   }
 }
