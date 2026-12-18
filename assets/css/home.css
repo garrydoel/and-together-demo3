@@ -269,3 +269,21 @@ body.page-home .sp-press{background:#FFFFFF}
 body.page-home .sp-pr{border-top:3px solid #727337}
 body.page-home .sp-pr h3{color:var(--t148-text-olive)}                  /* olive on linen 4.50 -> 6.22 */
 body.page-home .hm-news{background:#ECE9D6}
+/* T-155 v2 hero CTA: underlined "free", no pill */
+.hh2 .acts .t155-cta-wrap{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.hh2 .acts .t155-cta .t155-u{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;
+  text-decoration-skip-ink:auto;text-decoration-color:rgba(255,255,255,.85)}
+.hh2 .acts .t155-micro{margin:0;font-family:Inter,system-ui,sans-serif;font-size:13px;line-height:18px;font-weight:400;
+  color:rgba(245,244,234,.92);letter-spacing:.005em;white-space:nowrap}
+.hh2 .acts .t155-micro .dot{opacity:.7;padding:0 3px}
+@media (min-width:1024px){
+  .hh2 .acts .t155-cta-wrap{flex-basis:100%;margin-bottom:8px}
+}
+@media (min-width:761px) and (max-width:1023px){
+  .hh2 .acts .t155-cta-wrap{flex-basis:100%}
+}
+@media (max-width:760px){
+  .hh2 .acts .t155-cta-wrap{width:100%;align-items:stretch;gap:10px}
+  .hh2 .acts .t155-micro{text-align:center;font-size:12px}
+  .hh2 .acts .t155-cta-wrap + .hm-btn-out{margin-top:18px}
+}
