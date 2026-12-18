@@ -1,0 +1,20 @@
+{
+  "matt": {
+    "founder": "matt",
+    "page": "build/pages/matthew-abouzeid.html",
+    "heading": "Watch Matt on YouTube",
+    "type": "channel",
+    "feed_id": "UCAUTKZsg0JtKXKmi6v2hUxQ",
+    "channel_url": "https://www.youtube.com/@andtogetheruk",
+    "data": "assets/data/youtube-matt.json"
+  },
+  "mohneet": {
+    "founder": "mohneet",
+    "page": "build/pages/mohneet-dhir.html",
+    "heading": "Watch Mohneet on YouTube",
+    "type": "channel",
+    "feed_id": "UCAUTKZsg0JtKXKmi6v2hUxQ",
+    "channel_url": "https://www.youtube.com/@andtogetheruk",
+    "data": "assets/data/youtube-mohneet.json"
+  }
+}

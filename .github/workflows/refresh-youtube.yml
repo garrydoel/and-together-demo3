@@ -1,0 +1,51 @@
+name: Refresh YouTube strips
+
+# T-153: pulls the latest 8 videos for each founder (build/youtube-feeds.json), refreshes
+# assets/data/youtube-<founder>.json, assets/yt-thumbs/ and the strip markup on the founder
+# pages, rebuilds, and commits only if something changed. If a feed fails, the script keeps
+# the last good state and exits 0.
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - build/refresh_youtube.py
+      - build/youtube-feeds.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-youtube
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: python3 -m pip install --disable-pip-version-check Pillow tzdata
+
+      - name: Refresh strips and rebuild
+        run: python3 build/refresh_youtube.py
+
+      - name: Commit and push if changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "T-153 refresh YouTube strips ($(date -u +%Y-%m-%d))"
+          git push
