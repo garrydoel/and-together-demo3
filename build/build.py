@@ -29,7 +29,9 @@ SITE = [
     ("matthew-abouzeid", "about-us/our-team/matthew-abouzeid", "Matthew Abouzeid – Our team – &amp;together (Demo)", "about",
      "Fifteen years inside Vanguard, with a front-row seat to how advice and investing really work.", False,
      '<link rel="stylesheet" href="../../../assets/css/founder-quotes.css">'
+     '\n<link rel="stylesheet" href="../../../assets/css/founder-expertise.css">'
      '\n<link rel="stylesheet" href="../../../assets/css/youtube-strip.css">'
+     '\n<link rel="stylesheet" href="../../../assets/css/founder-matt-restructure.css">'
      '\n<script src="../../../assets/js/youtube-strip.js" defer></script>'),
     ("mohneet-dhir", "about-us/our-team/mohneet-dhir", "Mohneet Dhir – Our team – &amp;together (Demo)", "about",
      "Institutional portfolio architect. Former senior leader in Vanguard's multi-asset team.", False,
@@ -197,8 +199,8 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
     html = re.sub(r'(assets/css/calculator\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vc + '"', html)
     _vf = hashlib.md5((ROOT / "assets/css/founder-quotes.css").read_bytes()).hexdigest()[:8]
     html = re.sub(r'(assets/css/founder-quotes\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vf + '"', html)
-    # Founder pages only (T-153 / T-154): expertise pillars and the YouTube strip.
-    for _asset in ("assets/css/founder-expertise.css", "assets/css/youtube-strip.css", "assets/js/youtube-strip.js"):
+    # Founder pages only (T-153 / T-154 / T-156): expertise pillars, the YouTube strip and Matt's restructure.
+    for _asset in ("assets/css/founder-expertise.css", "assets/css/founder-matt-restructure.css", "assets/css/youtube-strip.css", "assets/js/youtube-strip.js"):
         _va = hashlib.md5((ROOT / _asset).read_bytes()).hexdigest()[:8]
         html = re.sub(r'(' + re.escape(_asset) + r')(\?v=[0-9a-f]+)?"', lambda m, _va=_va: m.group(1) + "?v=" + _va + '"', html)
     _vj = hashlib.md5((ROOT / "assets/js/calculator.js").read_bytes()).hexdigest()[:8]

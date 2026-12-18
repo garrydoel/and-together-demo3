@@ -42,7 +42,8 @@ TIMEOUT = 20
 UA = "Mozilla/5.0 (compatible; site-youtube-refresh/1.0)"
 LONDON = ZoneInfo("Europe/London")
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
-STRIP_RE = re.compile(r'<section class="yt-strip"[^>]*>.*?</section>', re.S)
+# Matches the strip whatever extra classes it carries (Matt's is "yt-strip yt-linen", T-156); group 1 = class list.
+STRIP_RE = re.compile(r'<section class="(yt-strip(?: [^"]*)?)"[^>]*>.*?</section>', re.S)
 
 
 def warn(msg: str) -> None:
@@ -209,10 +210,10 @@ def render_card(v: dict) -> str:
             f'</button>\n')
 
 
-def render_strip(cfg: dict, videos: list[dict]) -> str:
+def render_strip(cfg: dict, videos: list[dict], cls: str = "yt-strip") -> str:
     n = len(videos)
     dots = "".join('<i class="on"></i>' if i == 0 else "<i></i>" for i in range(n))
-    return (f'<section class="yt-strip" aria-labelledby="yt-strip-h" data-yt-strip data-founder="{esc(cfg["founder"])}" data-yt-feed="{esc(cfg["feed_id"])}">\n'
+    return (f'<section class="{cls}" aria-labelledby="yt-strip-h" data-yt-strip data-founder="{esc(cfg["founder"])}" data-yt-feed="{esc(cfg["feed_id"])}">\n'
             f'<div class="wrap">\n'
             f'<div class="yt-head">\n'
             f'<div class="yt-head-l"><p class="yt-eyebrow">{EYEBROW_SVG}Latest on YouTube</p><h2 class="yt-title" id="yt-strip-h">{esc(cfg["heading"])}</h2></div>\n'
@@ -295,7 +296,8 @@ def update_page(cfg: dict, videos: list[dict]) -> bool:
     if len(found) != 1:
         warn(f"{cfg['founder']}: expected exactly one <section class=\"yt-strip\"> in {cfg['page']}, found {len(found)}; page left as is")
         return False
-    new = STRIP_RE.sub(lambda m: render_strip(cfg, videos), src, count=1)
+    # Keep the section's existing classes (e.g. yt-linen) when regenerating.
+    new = STRIP_RE.sub(lambda m: render_strip(cfg, videos, m.group(1)), src, count=1)
     return write_if_changed(page, new)
 
 

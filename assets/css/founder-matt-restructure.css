@@ -1,0 +1,90 @@
+/* T-156: Matt Abouzeid page restructure (Demo3). Matt's page only; linked after founder-expertise.css and youtube-strip.css.
+   Approved mock-up CSS, plus the compact 3-box block below (Garry, 18 Dec 2026 15:53 UK: "quite a bit smaller"). */
+
+/* ---- Change 1: elevated 3-column investor cards at the top of #story ---- */
+.fx-matt{margin-top:64px;margin-bottom:0;padding-bottom:72px;border-bottom:1px solid rgba(114,115,55,.28)}
+.fx-matt .fx-frame{display:flex;align-items:center;gap:24px}
+.fx-matt .fx-frame::before{content:"";flex:none;width:40px;height:2px;background:#727337}
+.fx-frame-t{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.25;letter-spacing:-0.012em;color:#5C5D2C;margin:0;text-wrap:balance}
+.fx-matt .fx-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
+.fx-matt .fx-card{display:flex;flex-direction:column}
+.fx-matt .fx-num{margin-bottom:24px}
+.fx-matt .fx-k{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.2;letter-spacing:-0.012em;color:#5C5D2C;margin:0 0 14px}
+.fx-matt .fx-body{font-size:16px;line-height:1.65}
+body.page-matthew-abouzeid #story .fq{margin-top:64px}
+
+/* ---- Change 2: relocated YouTube strip on Linen, posters framed for separation ---- */
+.yt-strip.yt-linen{background:var(--linen,#F5F4EA);padding:72px 0 76px}
+.yt-strip.yt-linen .yt-card{background:#fff;border:1px solid rgba(114,115,55,.22);border-radius:6px;padding:14px;box-shadow:0 1px 2px rgba(30,30,30,.04),0 8px 24px -16px rgba(30,30,30,.18);transition:border-color .15s ease,box-shadow .15s ease}
+.yt-strip.yt-linen .yt-card:hover{border-color:rgba(114,115,55,.45);box-shadow:0 2px 4px rgba(30,30,30,.05),0 12px 28px -14px rgba(30,30,30,.24)}
+.yt-strip.yt-linen .yt-thumb{box-shadow:inset 0 0 0 1px rgba(114,115,55,.28)}
+
+/* ---- Change 3: slim Beyond finance strip ---- */
+.bf-slim{padding:23px 0 25px}
+.bf-slim-eb{font-family:var(--sans);font-weight:600;font-size:12px;line-height:16px;letter-spacing:.14em;text-transform:uppercase;color:#5C5D2C;margin:0 0 16px}
+.bf-slim-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:25px}
+.bf-slim-item{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:12px;align-items:start;min-width:0}
+.bf-slim-item + .bf-slim-item::before{content:"";position:absolute;left:-13px;top:0;bottom:0;width:1px;background:rgba(114,115,55,.24)}
+.bf-slim .bf-ico{width:24px;height:24px;margin:0;color:#727337}
+.bf-slim .bf-ico .bf-tile{fill:none}
+.bf-slim-txt{display:contents}
+.bf-slim-role{grid-column:2;font-family:var(--sans);font-weight:600;font-size:14.5px;line-height:20px;letter-spacing:-0.005em;color:#1E1E1E;margin:0;white-space:nowrap}
+@media (max-width:1279px){.bf-slim-role{white-space:normal}}
+.bf-slim-note{grid-column:1 / 3;font-family:var(--sans);font-weight:400;font-size:14px;line-height:20px;color:#3A3A36;margin:6px 0 0}
+
+@media (min-width:761px) and (max-width:1023px){
+  .fx-matt{margin-top:56px;padding-bottom:56px}
+  .fx-matt .fx-grid{grid-template-columns:1fr;gap:24px}
+  .bf-slim-list{column-gap:33px}
+  .bf-slim-item + .bf-slim-item::before{left:-17px}
+  .bf-slim-role{white-space:normal}
+}
+@media (max-width:760px){
+  .fx-matt{margin-top:44px;padding-bottom:48px}
+  .fx-matt .fx-frame{gap:14px;align-items:flex-start}
+  .fx-matt .fx-frame::before{margin-top:13px;width:28px}
+  .fx-frame-t{font-size:22px;line-height:1.3}
+  .fx-matt .fx-grid{grid-template-columns:1fr;gap:20px;margin-top:28px}
+  .fx-matt .fx-k{font-size:24px;margin-bottom:10px}
+  .fx-matt .fx-body{font-size:15px}
+  body.page-matthew-abouzeid #story .fq{margin-top:44px}
+  .yt-strip.yt-linen{padding:44px 0 44px}
+  .yt-strip.yt-linen .yt-card{padding:10px;column-gap:16px}
+  .bf-slim{padding:32px 0 36px}
+  .bf-slim-eb{margin-bottom:8px}
+  .bf-slim-list{grid-template-columns:1fr}
+  .bf-slim-list{row-gap:0}
+  .bf-slim-item{padding:16px 0}
+  .bf-slim-item:first-child{padding-top:12px}
+  .bf-slim-item:last-child{padding-bottom:0}
+  .bf-slim-item + .bf-slim-item::before{left:0;right:0;top:0;bottom:auto;width:auto;height:1px}
+  .bf-slim-item:last-child{padding-bottom:0}
+  .bf-slim-note{grid-column:2;margin-top:3px}
+}
+
+/* ---- Compact 3-box block (Garry 18 Dec 15:53 UK): cards hug their copy, tighter spacing around the block ---- */
+.fx-matt{margin-top:30px;padding-bottom:32px}
+.fx-matt .fx-grid{margin-top:18px;gap:24px}
+.fx-matt .fx-card{min-height:0;padding:20px 24px 20px}
+.fx-matt .fx-num{margin-bottom:8px}
+.fx-matt .fx-k{font-size:22px;line-height:1.2;margin:0 0 8px}
+.fx-matt .fx-body{font-size:15.5px;line-height:1.55}
+body.page-matthew-abouzeid #story .fq{margin-top:32px}
+@media (min-width:761px) and (max-width:1023px){
+  .fx-matt{margin-top:28px;padding-bottom:30px}
+  .fx-matt .fx-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+  .fx-matt .fx-card{padding:18px 18px 20px}
+  .fx-matt .fx-num{margin-bottom:8px}
+  .fx-matt .fx-k{font-size:21px;margin-bottom:6px}
+  .fx-matt .fx-body{font-size:14.5px;line-height:1.55}
+  body.page-matthew-abouzeid #story .fq{margin-top:30px}
+}
+@media (max-width:760px){
+  .fx-matt{margin-top:24px;padding-bottom:26px}
+  .fx-matt .fx-grid{gap:12px;margin-top:14px}
+  .fx-matt .fx-card{padding:15px 18px 16px}
+  .fx-matt .fx-num{margin-bottom:8px}
+  .fx-matt .fx-k{font-size:20px;margin-bottom:6px}
+  .fx-matt .fx-body{font-size:14.5px;line-height:1.55}
+  body.page-matthew-abouzeid #story .fq{margin-top:26px}
+}
