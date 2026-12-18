@@ -1,0 +1,23 @@
+/* T-152: founder LinkedIn recommendation quotes (Demo3 founder pages). */
+.fq{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;row-gap:40px}
+.fq-item{display:flex;flex-direction:column;border-top:1px solid var(--ink);padding-top:24px;min-width:0}
+.fq-fig{display:flex;flex-direction:column;flex:1}
+.fq blockquote{margin:0 0 28px;padding:0;border:0}
+.fq-text{font-family:var(--serif);font-weight:400;font-size:19px;line-height:30px;color:var(--ink);letter-spacing:-0.005em;text-wrap:pretty}
+.fq-by{margin-top:auto}
+.fq-name{font-family:var(--sans);font-weight:600;font-size:15px;line-height:22px;color:var(--ink)}
+.fq-title{font-family:var(--sans);font-weight:400;font-size:13.5px;line-height:20px;color:#555550;margin-top:2px;text-wrap:balance}
+.fq-link{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-family:var(--sans);font-weight:500;font-size:13px;line-height:20px;color:#5C5D2C;text-decoration:none;border-bottom:1px solid rgba(92,93,44,.35);padding-bottom:1px}
+.fq-link:hover{border-bottom-color:#5C5D2C}
+.fq-link svg{width:14px;height:14px;flex:none;fill:#5C5D2C}
+@media (min-width:761px) and (max-width:1023px){.fq{column-gap:32px}.fq-text{font-size:17px;line-height:27px}}
+@media (max-width:760px){
+  .fq{grid-template-columns:1fr;row-gap:36px;margin-top:44px}
+  .fq-item{padding-top:20px}
+  .fq-text{font-size:17px;line-height:27px}
+  .fq blockquote{margin-bottom:20px}
+}
+/* v2: Mohneet, quotes above the background timeline. Top margin 0 so the section's own top padding sets the space under the olive hero;
+   bottom margin gives breathing room before "A bit about Mohneet's background". */
+.fq.fq-top{margin-top:0;margin-bottom:112px}
+@media (max-width:760px){.fq.fq-top{margin-top:0;margin-bottom:72px}}

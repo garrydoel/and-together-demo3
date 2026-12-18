@@ -27,9 +27,11 @@ SITE = [
      '<link rel="stylesheet" href="../assets/css/our-team.css">'),
     # Founder profiles at the live URL structure (team-profiles-mock, Garry 13 Dec 2026); meta = live sentence from each profile
     ("matthew-abouzeid", "about-us/our-team/matthew-abouzeid", "Matthew Abouzeid – Our team – &amp;together (Demo)", "about",
-     "Fifteen years inside Vanguard, with a front-row seat to how advice and investing really work.", False),
+     "Fifteen years inside Vanguard, with a front-row seat to how advice and investing really work.", False,
+     '<link rel="stylesheet" href="../../../assets/css/founder-quotes.css">'),
     ("mohneet-dhir", "about-us/our-team/mohneet-dhir", "Mohneet Dhir – Our team – &amp;together (Demo)", "about",
-     "Institutional portfolio architect. Former senior leader in Vanguard's multi-asset team.", False),
+     "Institutional portfolio architect. Former senior leader in Vanguard's multi-asset team.", False,
+     '<link rel="stylesheet" href="../../../assets/css/founder-quotes.css">'),
     ("our-approach", "our-approach", "Our approach – &amp;together (Demo)", "what",
      "Three parts, one plan. &amp;plan maps your money, business and goals. &amp;portfolio invests for the long term. &amp;together keeps it on track as life changes.", False),
     ("our-fees", "our-fees", "Our fees – &amp;together (Demo)", "what",
@@ -188,6 +190,8 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
     html = re.sub(r'(assets/css/our-team\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vt + '"', html)
     _vc = hashlib.md5((ROOT / "assets/css/calculator.css").read_bytes()).hexdigest()[:8]
     html = re.sub(r'(assets/css/calculator\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vc + '"', html)
+    _vf = hashlib.md5((ROOT / "assets/css/founder-quotes.css").read_bytes()).hexdigest()[:8]
+    html = re.sub(r'(assets/css/founder-quotes\.css)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vf + '"', html)
     _vj = hashlib.md5((ROOT / "assets/js/calculator.js").read_bytes()).hexdigest()[:8]
     html = re.sub(r'(assets/js/calculator\.js)(\?v=[0-9a-f]+)?"', lambda m: m.group(1) + "?v=" + _vj + '"', html)
     out.write_text(html, encoding="utf-8")
