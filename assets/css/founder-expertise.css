@@ -32,3 +32,30 @@
   .fx-sub{font-size:15.5px}
   .fx-body{font-size:15px}
 }
+
+/* ---- T-160 add-on: Mohneet compact 2x2 cards (Garry 18 Dec 16:08 UK, "make these smaller like Matt's").
+   Mirrors the Matt "Compact 3-box block" values; scoped to body.page-mohneet-dhir so Matt's page and any other page are unchanged.
+   Header (eyebrow/title/intro), 2px olive top accent, hairline borders, 01-04 indices and copy are untouched. ---- */
+body.page-mohneet-dhir .fx{margin-bottom:56px}
+body.page-mohneet-dhir .fx .fx-grid{margin-top:24px;gap:24px}
+body.page-mohneet-dhir .fx .fx-card{min-height:0;padding:20px 24px 20px}
+body.page-mohneet-dhir .fx .fx-num{margin-bottom:8px}
+body.page-mohneet-dhir .fx .fx-k{font-size:22px;line-height:1.2;margin:0 0 8px}
+body.page-mohneet-dhir .fx .fx-sub{margin-bottom:8px}
+body.page-mohneet-dhir .fx .fx-body{line-height:1.55}
+@media (min-width:761px) and (max-width:1023px){
+  body.page-mohneet-dhir .fx{margin-bottom:48px}
+  body.page-mohneet-dhir .fx .fx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+  body.page-mohneet-dhir .fx .fx-card{padding:18px 18px 20px}
+  body.page-mohneet-dhir .fx .fx-k{font-size:21px;margin-bottom:6px}
+  body.page-mohneet-dhir .fx .fx-sub{font-size:15px;margin-bottom:6px}
+  body.page-mohneet-dhir .fx .fx-body{font-size:14.5px;line-height:1.55}
+}
+@media (max-width:760px){
+  body.page-mohneet-dhir .fx{margin-bottom:40px}
+  body.page-mohneet-dhir .fx .fx-grid{grid-template-columns:1fr;gap:12px;margin-top:16px}
+  body.page-mohneet-dhir .fx .fx-card{padding:15px 18px 16px}
+  body.page-mohneet-dhir .fx .fx-k{font-size:20px;margin-bottom:6px}
+  body.page-mohneet-dhir .fx .fx-sub{font-size:15px;margin-bottom:6px}
+  body.page-mohneet-dhir .fx .fx-body{font-size:14.5px;line-height:1.55}
+}
