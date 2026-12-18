@@ -1,0 +1,34 @@
+/* T-165 mock-up: Mohneet Dhir, INVESTMENT DISCIPLINE cards as one compact 4-up row (desktop >=1024px).
+   Drop-in override. Load AFTER assets/css/founder-expertise.css.
+   Scoped to body.page-mohneet-dhir so Matt's page and every other page are unchanged.
+   Keeps: Linen band (--linen #F5F4EA), white card surface, 2px olive #727337 top accent, fine olive hairline,
+   01-04 indices, header (eyebrow / title / intro) and all copy verbatim.
+   Tablet (761-1023px) stays 2x2 and mobile (<=760px) stays 1-col, exactly as live today. */
+@media (min-width:1024px){
+  /* band: tighter vertical padding (live section padding is 112px top/bottom) */
+  body.page-mohneet-dhir #story.pf-sec{padding-top:56px;padding-bottom:56px}
+  body.page-mohneet-dhir #story .fx{margin-bottom:0}
+
+  /* header: slightly tighter, same type sizes */
+  body.page-mohneet-dhir #story .fx-head{padding-bottom:28px}
+  body.page-mohneet-dhir #story .fx-eyebrow{margin-bottom:14px}
+
+  /* one row of 4 inside the page's natural 1120px .mw wrap: (1120 - 3*16) / 4 = 268px per card */
+  body.page-mohneet-dhir #story .fx .fx-grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:16px;
+    margin-top:24px;
+    align-items:stretch;
+  }
+  body.page-mohneet-dhir #story .fx .fx-card{
+    display:flex;flex-direction:column;
+    min-height:0;
+    padding:18px 18px 20px;
+  }
+  body.page-mohneet-dhir #story .fx .fx-num{font-size:12px;line-height:16px;gap:10px;margin-bottom:10px}
+  body.page-mohneet-dhir #story .fx .fx-num::after{width:28px}
+  body.page-mohneet-dhir #story .fx .fx-k{font-size:18px;line-height:1.22;margin:0 0 6px}
+  /* reserve 2 lines so every subtitle block is the same height and the body text starts on one line across all 4 cards */
+  body.page-mohneet-dhir #story .fx .fx-sub{font-size:13px;line-height:1.4;margin-bottom:8px;min-height:2.8em}
+  body.page-mohneet-dhir #story .fx .fx-body{font-size:13.5px;line-height:1.5}
+}

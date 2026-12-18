@@ -39,6 +39,7 @@ SITE = [
      "Institutional portfolio architect. Former senior leader in Vanguard's multi-asset team.", False,
      '<link rel="stylesheet" href="../../../assets/css/founder-quotes.css">'
      '\n<link rel="stylesheet" href="../../../assets/css/founder-expertise.css">'
+     '\n<link rel="stylesheet" href="../../../assets/css/mohneet-discipline-4up.css">'
      '\n<link rel="stylesheet" href="../../../assets/css/youtube-strip.css">'
      '\n<link rel="stylesheet" href="../../../assets/css/founder-press.css">'
      '\n<link rel="stylesheet" href="../../../assets/css/youtube-16x9.css">'
@@ -208,7 +209,9 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
     # Founder pages (T-153 / T-154 / T-156 / T-160): expertise pillars, the YouTube strip, Matt's restructure and the Citywire press strip; the YouTube strip is on the homepage too (T-161).
     for _asset in ("assets/css/founder-expertise.css", "assets/css/founder-matt-restructure.css", "assets/css/youtube-strip.css", "assets/css/founder-press.css", "assets/js/youtube-strip.js",
                    # T-162: 16:9 long-form YouTube strip (4-up compact) on the homepage and both founder pages
-                   "assets/css/youtube-16x9.css", "assets/js/youtube-16x9.js"):
+                   "assets/css/youtube-16x9.css", "assets/js/youtube-16x9.js",
+                   # T-165: Mohneet-only 4-up Investment discipline row
+                   "assets/css/mohneet-discipline-4up.css"):
         _va = hashlib.md5((ROOT / _asset).read_bytes()).hexdigest()[:8]
         html = re.sub(r'(' + re.escape(_asset) + r')(\?v=[0-9a-f]+)?"', lambda m, _va=_va: m.group(1) + "?v=" + _va + '"', html)
     _vj = hashlib.md5((ROOT / "assets/js/calculator.js").read_bytes()).hexdigest()[:8]
