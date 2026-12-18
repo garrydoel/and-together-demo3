@@ -21,3 +21,13 @@
    bottom margin gives breathing room before "A bit about Mohneet's background". */
 .fq.fq-top{margin-top:0;margin-bottom:112px}
 @media (max-width:760px){.fq.fq-top{margin-top:0;margin-bottom:72px}}
+/* T-163: Mohneet only. LinkedIn quotes move out of Linen #story into their own full-bleed White band
+   (#story 2x2 cards -> White quotes -> Linen timeline + Citywire). Section padding (112px / 64px phones) sets the rhythm,
+   so the list's old pre-timeline margin and the cards' bottom margin are zeroed to keep spacing balanced. */
+body.page-mohneet-dhir .fq-band-white{background:#fff}
+body.page-mohneet-dhir .fq-band-white .fq.fq-top{margin-top:0;margin-bottom:0}
+body.page-mohneet-dhir #story .fx{margin-bottom:0}
+@media (max-width:760px){
+  body.page-mohneet-dhir .fq-band-white .fq.fq-top{margin-top:0;margin-bottom:0}
+  body.page-mohneet-dhir #story .fx{margin-bottom:0}
+}
