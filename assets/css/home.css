@@ -145,8 +145,8 @@ body.page-home .home-hero.hh2 .whw li.sep{background:var(--t148-vline)}
 /* ===== 3. Desktop Type-Led layout (>=1024px) ===== */
 @media (min-width:1024px){
  body.page-home .home-hero.hh2{--cw:min(1200px,calc(100% - 64px));--band-h:240px;--rail-h:56px;
-   position:relative;display:block;height:clamp(788px,100svh,960px);min-height:0;overflow:hidden}
- /* short-viewport floor: 788px keeps >=30px between the h1 / .acts row and the rail hairline (1440x900 stays 900px = 100svh) */
+   position:relative;display:block;height:max(788px,100vh);height:max(788px,100svh);min-height:0;overflow:hidden}
+ /* T-159: no 960px cap, the hero always fills the viewport. Short-viewport floor: 788px keeps >=30px between the h1 / .acts row and the rail hairline (1440x900 stays 900px = 100svh) */
  body.page-home .home-hero.hh2 .bg{position:absolute;inset:0;top:0;right:0;width:100%;height:100%;margin:0;z-index:0}
  /* The golden hero-mountain-1727 photo has a pre-darkened left ~26% (old split design). At full width that shows as a seam, so it is drawn as a background and the left side is covered by a soft horizontal scrim (see .bg::after below) */
  body.page-home .home-hero.hh2 .bg picture{display:none}
@@ -201,7 +201,7 @@ body.page-home .home-hero.hh2 .whw li.sep{background:var(--t148-vline)}
 }
 /* narrower desktops / tablet landscape: taller strip, quote smaller */
 @media (min-width:1024px) and (max-width:1279px){
- body.page-home .home-hero.hh2{--band-h:300px;height:clamp(848px,100svh,960px)}
+ body.page-home .home-hero.hh2{--band-h:300px;height:max(848px,100vh);height:max(848px,100svh)}
  body.page-home .home-hero.hh2 h1{font-size:64px;line-height:66px;max-width:480px}
  body.page-home .home-hero.hh2 .hh2-top{grid-template-columns:minmax(0,1fr) 340px;padding-top:170px}
  body.page-home .home-hero.hh2 .sub{margin-top:70px}
@@ -286,4 +286,29 @@ body.page-home .hm-news{background:#ECE9D6}
   .hh2 .acts .t155-cta-wrap{width:100%;align-items:stretch;gap:10px}
   .hh2 .acts .t155-micro{text-align:center;font-size:12px}
   .hh2 .acts .t155-cta-wrap + .hm-btn-out{margin-top:18px}
+}
+/* T-159 delayed scroll cue: brand bouncing down-arrow (s3-bounce), hidden until 6s after load while the visitor is still at the top.
+   Desktop: centred in the bottom padding of the proof strip, below the quote and WHO WE HELP. Below 1024px: centred in the hero's bottom padding. */
+body.page-home .home-hero.hh2 .t159-cue{position:absolute;left:50%;bottom:10px;z-index:4;display:flex;align-items:center;justify-content:center;
+  width:44px;height:36px;margin-left:-22px;color:rgba(245,244,234,.9);border-radius:4px;
+  opacity:0;pointer-events:none;visibility:hidden;transition:opacity .6s ease,visibility 0s linear .6s}
+body.page-home .home-hero.hh2 .t159-cue.is-on{opacity:1;pointer-events:auto;visibility:visible;transition:opacity .6s ease,visibility 0s linear 0s}
+body.page-home .home-hero.hh2 .t159-cue svg{display:block}
+body.page-home .home-hero.hh2 .t159-cue.is-on svg{animation:t159-bounce 1.8s ease-in-out infinite}
+body.page-home .home-hero.hh2 .t159-cue:hover{color:#fff}
+body.page-home .home-hero.hh2 .t159-cue:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@keyframes t159-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@media (min-width:1024px){
+  body.page-home .home-hero.hh2 .t159-cue{bottom:4px}
+}
+@media (min-width:761px) and (max-width:1023px){
+  body.page-home .home-hero.hh2{padding-bottom:52px}
+  body.page-home .home-hero.hh2 .t159-cue{bottom:8px}
+}
+@media (max-width:760px){
+  body.page-home .home-hero.hh2 .t159-cue{bottom:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  body.page-home .home-hero.hh2 .t159-cue,body.page-home .home-hero.hh2 .t159-cue.is-on{transition:opacity .6s ease,visibility 0s}
+  body.page-home .home-hero.hh2 .t159-cue.is-on svg{animation:none}
 }
