@@ -57,7 +57,9 @@ SITE = [
      "See how your money might last through retirement.", False,
      '<link rel="stylesheet" href="../assets/css/calculator.css">'),
     ("contact", "contact", "Book your 15-minute call – &amp;together (Demo)", "contact",
-     "In 15 minutes, we'll get to know you and check we're the right fit.", False),
+     "In 15 minutes, we'll get to know you and check we're the right fit.", False,
+     '<style>/* T-158: underline on contact h1 "free" */\n'
+     '.page-contact .ct-d2 h1 .ct-free{text-decoration:underline;text-decoration-color:rgba(255,255,255,.85);text-decoration-thickness:.045em;text-underline-offset:.14em;text-decoration-skip-ink:auto}</style>'),
 ]
 
 ABOUT = [("our-story", "Our story"), ("our-team", "Our team")]
