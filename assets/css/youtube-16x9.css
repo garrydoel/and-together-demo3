@@ -1,0 +1,132 @@
+/* &together Demo3 - T-162: 16:9 YouTube video shelf (homepage, Matt and Mohneet all use the 4-up compact modifier .yt16-compact).
+   Linked last: AFTER assets/css/youtube-strip.css (and after founder-matt-restructure.css / founder-press.css on the founder pages).
+   Reuses the T-153 header (eyebrow, serif heading, counter, round arrows, channel link) and restyles the cards
+   as classic YouTube 16:9 cards: thumbnail on top, channel avatar + 2-line title + meta underneath. */
+
+/* ---------- Cards: 3-up on desktop ---------- */
+.yt-strip.yt16 .yt-track{gap:24px}
+.yt-strip.yt16 .yt-card{flex:0 0 calc((100% - 48px)/3);display:flex;flex-direction:column;align-items:stretch;gap:0;grid-template-columns:none;background:none;border:0;padding:0;border-radius:12px;box-shadow:none;text-align:left}
+.yt-strip.yt16 .yt-thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#E9E8DC;box-shadow:inset 0 0 0 1px rgba(30,30,30,.08)}
+.yt-strip.yt16 .yt-thumb::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(30,30,30,.08);pointer-events:none;z-index:2}
+.yt-strip.yt16 .yt-thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block;transition:transform .4s ease}
+.yt-strip.yt16 .yt-card:hover .yt-thumb img{transform:scale(1.025)}
+
+/* Centred YouTube play button */
+.yt-strip.yt16 .yt-play{position:absolute;left:50%;top:50%;bottom:auto;transform:translate(-50%,-50%);width:56px;height:40px;border-radius:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.28));transition:transform .18s ease}
+.yt-strip.yt16 .yt-play svg{width:56px;height:40px;margin:0;display:block;fill:none}
+.yt-strip.yt16 .yt-play .yt-play-bg{fill:#E62117;fill-opacity:.92;transition:fill-opacity .18s ease,fill .18s ease}
+.yt-strip.yt16 .yt-card:hover .yt-play{background:none;transform:translate(-50%,-50%) scale(1.06)}
+.yt-strip.yt16 .yt-card:hover .yt-play .yt-play-bg{fill:#FF0000;fill-opacity:1}
+
+/* Duration pill, bottom-right */
+.yt-strip.yt16 .yt-dur{position:absolute;right:8px;bottom:8px;z-index:3;font-family:var(--sans);font-size:12px;line-height:16px;font-weight:600;color:#fff;background:rgba(15,15,15,.84);padding:2px 5px;border-radius:4px;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+
+/* Meta block under the thumbnail: channel avatar + title + channel/date */
+.yt-strip.yt16 .yt-meta{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:12px;align-items:start;padding:12px 2px 0}
+.yt-strip.yt16 .yt-avatar{width:36px;height:36px;border-radius:50%;background:var(--parch,#ECE9D6);display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px rgba(114,115,55,.18)}
+.yt-strip.yt16 .yt-avatar svg{width:19px;height:16px;display:block}
+.yt-strip.yt16 .yt-avatar svg path{fill:var(--olive,#727337)}
+.yt-strip.yt16 .yt-txt{display:flex;flex-direction:column;min-width:0;padding-top:0}
+.yt-strip.yt16 .yt-t{font-family:var(--sans);font-size:16px;line-height:22px;font-weight:600;letter-spacing:-.005em;color:var(--ink,#1E1E1E);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.yt-strip.yt16 .yt-card:hover .yt-t{text-decoration:none}
+.yt-strip.yt16 .yt-sub{display:flex;align-items:center;gap:6px;margin-top:4px;font-family:var(--sans);font-size:13px;line-height:18px;font-weight:400;color:#60605A}
+.yt-strip.yt16 .yt-chn{font-weight:500}
+
+/* ---------- White band (Homepage / Mohneet): borderless shelf ---------- */
+.yt-strip.yt16.yt-white{background:var(--white,#fff);padding:64px 0 68px}
+
+/* ---------- Linen band (Matt): borderless thumbnails, separation from the thumbnail hairline + white-ringed avatar ---------- */
+.yt-strip.yt16.yt-linen{background:var(--linen,#F5F4EA);padding:72px 0 76px;border-top:0;border-bottom:0}
+.yt-strip.yt16.yt-linen .yt-card{background:none;border:0;padding:0;border-radius:12px;box-shadow:none}
+.yt-strip.yt16.yt-linen .yt-card:hover{border-color:transparent;box-shadow:none}
+.yt-strip.yt16.yt-linen .yt-thumb{box-shadow:inset 0 0 0 1px rgba(30,30,30,.10),0 1px 2px rgba(30,30,30,.04),0 10px 24px -18px rgba(30,30,30,.30)}
+.yt-strip.yt16.yt-linen .yt-avatar{background:#fff;box-shadow:inset 0 0 0 1px rgba(114,115,55,.22)}
+
+/* ---------- Tablet ---------- */
+@media (max-width:1023px) and (min-width:768px){
+  .yt-strip.yt16 .yt-track{gap:20px}
+  .yt-strip.yt16 .yt-card{flex-basis:calc((100% - 20px)/2);grid-template-columns:none}
+  .yt-strip.yt16 .yt-thumb{width:100%}
+}
+
+/* ---------- Mobile: swipe rail, card 1 full + peek of card 2 ---------- */
+@media (max-width:767px){
+  .yt-strip.yt16.yt-white{padding:40px 0 40px}
+  .yt-strip.yt16.yt-linen{padding:44px 0 44px}
+  .yt-strip.yt16 .yt-head{margin-bottom:24px}
+  .yt-strip.yt16 .yt-rail{margin-right:-32px;padding-right:32px}
+  .yt-strip.yt16 .yt-track{gap:14px}
+  .yt-strip.yt16 .yt-card{flex:0 0 290px;grid-template-columns:none}
+  .yt-strip.yt16.yt-linen .yt-card{padding:0}
+  .yt-strip.yt16 .yt-thumb{width:100%;border-radius:10px}
+  .yt-strip.yt16 .yt-play,.yt-strip.yt16 .yt-play svg{width:48px;height:34px}
+  .yt-strip.yt16 .yt-meta{grid-template-columns:32px minmax(0,1fr);column-gap:10px;padding-top:10px}
+  .yt-strip.yt16 .yt-avatar{width:32px;height:32px}
+  .yt-strip.yt16 .yt-avatar svg{width:17px;height:14px}
+  .yt-strip.yt16 .yt-t{font-size:15px;line-height:20px}
+  .yt-strip.yt16 .yt-swipe{margin-top:18px}
+}
+@media (max-width:380px){
+  .yt-strip.yt16 .yt-rail{margin-right:-20px;padding-right:20px}
+}
+
+/* Mobile: drop the channel avatar so every title fits cleanly on 2 lines (the meta line still reads "&together · date") */
+@media (max-width:767px){
+  .yt-strip.yt16 .yt-meta{grid-template-columns:minmax(0,1fr)}
+  .yt-strip.yt16 .yt-avatar{display:none}
+}
+
+/* ---------- 4-up compact modifier (Garry 18 Dec 17:33 UK; on all three strips since 17:45 UK) ----------
+   Add class "yt16-compact" to the strip. The class alone switches desktop paging to 4 per page
+   (data-yt-per-page="4" is also honoured if present).
+   4 cards across the wrap, 18px gap (266.5px per card in the 1120px founder wrap). */
+.yt-strip.yt16.yt16-compact .yt-track{gap:18px}
+.yt-strip.yt16.yt16-compact .yt-card{flex:0 0 calc((100% - 54px)/4)}
+.yt-strip.yt16.yt16-compact .yt-thumb{border-radius:10px}
+.yt-strip.yt16.yt16-compact .yt-play,
+.yt-strip.yt16.yt16-compact .yt-play svg{width:46px;height:32px}
+.yt-strip.yt16.yt16-compact .yt-dur{right:6px;bottom:6px;font-size:11px;line-height:15px;padding:1px 4px}
+.yt-strip.yt16.yt16-compact .yt-meta{grid-template-columns:28px minmax(0,1fr);column-gap:10px;padding:10px 1px 0}
+.yt-strip.yt16.yt16-compact .yt-avatar{width:28px;height:28px}
+.yt-strip.yt16.yt16-compact .yt-avatar svg{width:15px;height:12px}
+.yt-strip.yt16.yt16-compact .yt-t{font-size:14px;line-height:18.5px}
+.yt-strip.yt16.yt16-compact .yt-sub{font-size:12px;line-height:16px;margin-top:3px}
+.yt-strip.yt16.yt16-compact.yt-white{padding:52px 0 56px}
+.yt-strip.yt16.yt16-compact.yt-linen{padding:52px 0 56px}
+.yt-strip.yt16.yt16-compact .yt-head{margin-bottom:26px}
+.yt-strip.yt16.yt16-compact .yt-title{font-size:26px;line-height:32px}
+
+/* Tablet 768-1023 (T-162 final, Garry 18 Dec 17:45 UK): 2 compact cards per view so no title clips
+   (3-up clipped titles here). The JS pages 2 at a time to match. */
+@media (min-width:768px) and (max-width:1023px){
+  .yt-strip.yt16.yt16-compact .yt-card{flex-basis:calc((100% - 18px)/2)}
+}
+/* Mobile keeps the approved swipe layout */
+@media (max-width:767px){
+  .yt-strip.yt16.yt16-compact.yt-white,.yt-strip.yt16.yt16-compact.yt-linen{padding:40px 0 40px}
+  .yt-strip.yt16.yt16-compact .yt-card{flex:0 0 290px}
+  .yt-strip.yt16.yt16-compact .yt-play,.yt-strip.yt16.yt16-compact .yt-play svg{width:48px;height:34px}
+  .yt-strip.yt16.yt16-compact .yt-dur{right:8px;bottom:8px;font-size:12px;line-height:16px;padding:2px 5px}
+  .yt-strip.yt16.yt16-compact .yt-meta{grid-template-columns:minmax(0,1fr);padding-top:10px}
+  .yt-strip.yt16.yt16-compact .yt-head{margin-bottom:24px}
+  .yt-strip.yt16.yt16-compact .yt-title{font-size:24px;line-height:30px}
+}
+
+/* Founder 4-up, desktop: with the avatar beside the title the text column is only ~227px and 2 of the 8 titles
+   ("The Triple Lock Is Ending..." and "The Real Value of Financial Advice...") ran to 3 lines and were cut with an ellipsis.
+   So on desktop the title takes the full card width (265px) and the "&" avatar moves down beside the "&together · date" line.
+   min-height keeps 1-line titles (video 8) aligned with the rest. */
+@media (min-width:1024px){
+  .yt-strip.yt16.yt16-compact .yt-meta{grid-template-columns:26px minmax(0,1fr);column-gap:8px;grid-template-rows:auto auto;row-gap:6px;padding-top:10px}
+  .yt-strip.yt16.yt16-compact .yt-txt{display:contents}
+  .yt-strip.yt16.yt16-compact .yt-t{grid-column:1 / -1;grid-row:1;min-height:37px}
+  .yt-strip.yt16.yt16-compact .yt-avatar{grid-column:1;grid-row:2;width:26px;height:26px;align-self:center}
+  .yt-strip.yt16.yt16-compact .yt-avatar svg{width:14px;height:11.5px}
+  .yt-strip.yt16.yt16-compact .yt-sub{grid-column:2;grid-row:2;margin-top:0;align-self:center}
+}
+/* Small desktop 1024-1199 (T-162 final QA): the wrap is narrower, so the 4 compact cards are only ~227-260px and
+   up to 4 titles need a 3rd line (they were cut with an ellipsis). Allow 3 lines here and reserve 3 lines' height
+   so the "&together · date" lines stay level across the row. >=1200 is unchanged (every title fits on 2 lines). */
+@media (min-width:1024px) and (max-width:1199px){
+  .yt-strip.yt16.yt16-compact .yt-t{-webkit-line-clamp:3;line-clamp:3;min-height:56px}
+}
