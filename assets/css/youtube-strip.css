@@ -43,7 +43,7 @@
 .yt-modal-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;color:#ECE9D6;font:500 13px/18px var(--sans);padding:0 24px;pointer-events:none}
 
 @media (max-width:1023px) and (min-width:768px){
-  .yt-strip .yt-card{flex-basis:calc((100% - 48px)/3);grid-template-columns:76px minmax(0,1fr);column-gap:20px}
+  .yt-strip .yt-card{flex-basis:calc((100% - 64px)/3);grid-template-columns:76px minmax(0,1fr);column-gap:20px}
   .yt-strip .yt-thumb{width:76px}
 }
 @media (max-width:767px){
