@@ -160,4 +160,72 @@
     form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
     calc();
   }
+
+  /* "Read the fees FAQs" modal (#offaq-modal): same shell as the calculator modal.
+     Only an unmodified primary click opens it; modified/middle clicks and no-JS follow the link. */
+  var faqModal = document.getElementById('offaq-modal');
+  var faqTrigger = null;
+  var FAQ_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
+  function faqFocusable() {
+    return Array.prototype.filter.call(faqModal.querySelectorAll(FAQ_FOCUSABLE), function (el) {
+      return el.offsetWidth > 0 || el.offsetHeight > 0 || el.getClientRects().length > 0;
+    });
+  }
+
+  function openFaqModal(trigger) {
+    if (!faqModal) return;
+    faqTrigger = trigger || document.activeElement;
+    faqModal.hidden = false;
+    document.body.classList.add('of-modal-open');
+    var body = faqModal.querySelector('.offaq-body');
+    if (body) body.scrollTop = 0;
+    var first = faqModal.querySelector('.of-modal-close');
+    if (first) setTimeout(function () { first.focus(); }, 20);
+  }
+
+  function closeFaqModal() {
+    if (!faqModal || faqModal.hidden) return;
+    faqModal.hidden = true;
+    document.body.classList.remove('of-modal-open');
+    if (faqTrigger && typeof faqTrigger.focus === 'function') faqTrigger.focus();
+  }
+
+  if (faqModal) {
+    document.querySelectorAll('[data-open-faqs-modal]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        openFaqModal(link);
+      });
+    });
+    faqModal.querySelectorAll('[data-close-faqs-modal]').forEach(function (btn) {
+      btn.addEventListener('click', closeFaqModal);
+    });
+    faqModal.addEventListener('click', function (e) {
+      if (e.target === faqModal) closeFaqModal();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (faqModal.hidden) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeFaqModal();
+        return;
+      }
+      if (e.key === 'Tab') {
+        var focusable = faqFocusable();
+        if (!focusable.length) { e.preventDefault(); return; }
+        var first = focusable[0], last = focusable[focusable.length - 1];
+        var active = document.activeElement;
+        if (!faqModal.contains(active)) {
+          e.preventDefault();
+          (e.shiftKey ? last : first).focus();
+        } else if (e.shiftKey && active === first) {
+          e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && active === last) {
+          e.preventDefault(); first.focus();
+        }
+      }
+    });
+  }
 })();

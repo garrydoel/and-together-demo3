@@ -166,6 +166,7 @@ body.of-modal-open{overflow:hidden}
   display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:4px;
   border:1px solid var(--rule-md);background:var(--white);color:var(--ink);
   font-family:var(--sans);font-size:13px;font-weight:600;cursor:pointer;
+  white-space:nowrap;
 }
 .of-modal-close:hover{background:var(--parch);border-color:var(--olive-mid)}
 .of-modal-body{padding:28px 44px 28px}
@@ -244,3 +245,84 @@ body.of-modal-open{overflow:hidden}
 .hyb-split-linen .o2-rule-rows{border-top-color:var(--rule-md)}
 .hyb-split-linen .o2-rule-rows li{border-bottom-color:var(--rule-md)}
 .hyb-calc-linen{background:var(--linen);border-top:1px solid var(--rule-md)}
+
+/* ==========================================================================
+   "READ THE FEES FAQS" MODAL (#offaq-modal)
+   Reuses the fee calculator modal shell (.of-modal-scrim > .of-modal-card >
+   .of-modal-top + .of-modal-body). Scoped to #offaq-modal / .offaq-* only:
+   header bar stays pinned while the Q&As scroll inside .offaq-body.
+   ========================================================================== */
+#offaq-modal .offaq-card{
+  width:min(860px,100%);display:flex;flex-direction:column;overflow:hidden;
+  max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);
+}
+#offaq-modal .of-modal-top{flex:0 0 auto;position:static}
+#offaq-modal .of-modal-pill{white-space:normal;min-width:0;line-height:1.3}
+#offaq-modal .of-modal-top-r{flex:0 0 auto}
+#offaq-modal .of-modal-close{white-space:nowrap}
+#offaq-modal .of-modal-close:focus-visible{outline:2px solid var(--olive-dp);outline-offset:2px}
+#offaq-modal .offaq-body{
+  flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;padding:32px 44px 40px;
+}
+#offaq-modal .offaq-head{margin-bottom:8px;border-bottom:1px solid var(--rule-md);padding-bottom:18px}
+#offaq-modal .offaq-head .of-h2{font-size:36px;margin-bottom:8px}
+#offaq-modal .offaq-intro{font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--slate);margin:0}
+#offaq-modal .offaq-list{margin:0;padding:0}
+#offaq-modal .offaq-item{padding:24px 0;border-bottom:1px solid var(--rule-lt)}
+#offaq-modal .offaq-item:last-child{border-bottom:0;padding-bottom:0}
+#offaq-modal .offaq-q{
+  font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.35;
+  letter-spacing:-.01em;color:var(--olive-dp);margin:0 0 10px;
+}
+#offaq-modal .offaq-a{font-family:var(--sans);font-size:16px;line-height:1.65;color:var(--slate)}
+#offaq-modal .offaq-a p{margin:0 0 12px}
+#offaq-modal .offaq-a p:last-child{margin-bottom:0}
+#offaq-modal .offaq-a ul{margin:0 0 12px;padding-left:20px}
+#offaq-modal .offaq-a li{margin:0 0 6px}
+#offaq-modal .offaq-a a{
+  color:var(--olive-dp);text-decoration:underline;text-underline-offset:3px;
+  text-decoration-thickness:1px;font-weight:500;
+}
+#offaq-modal .offaq-a a:hover{text-decoration-thickness:2px}
+#offaq-modal .offaq-a a:focus-visible{outline:2px solid var(--olive-dp);outline-offset:2px;border-radius:2px}
+@media (max-width:960px){
+  #offaq-modal .offaq-card{
+    width:100%;border-radius:0;
+    height:100vh;height:100dvh;min-height:100vh;min-height:100dvh;
+    max-height:100vh;max-height:100dvh;
+  }
+  #offaq-modal .of-modal-top{padding:12px 16px;gap:12px}
+  #offaq-modal .of-modal-pill{font-size:12px;padding:6px 12px}
+  #offaq-modal .offaq-body{padding:24px 20px 40px}
+  #offaq-modal .offaq-head .of-h2{font-size:30px}
+  #offaq-modal .offaq-q{font-size:19px}
+}
+
+/* ==========================================================================
+   /our-fees/ hero: 2-column layout like /our-story/ (kicker, h1, CTA left;
+   intro copy right as .d2-banner-side). Scoped to body.page-our-fees only.
+   site.css supplies the base .d2-banner-side rules (hairline left rule and
+   align-self:end at >=1024px; hairline top rule when stacked).
+   ========================================================================== */
+@media (min-width:1024px){
+  body.page-our-fees .d2-banner-in{grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:64px}
+  body.page-our-fees .d2-banner-side{padding-left:40px;align-self:end}
+}
+@media (max-width:1023px){
+  body.page-our-fees .d2-banner-in{gap:40px}
+}
+@media (max-width:760px){
+  body.page-our-fees .d2-banner-in{gap:32px}
+}
+
+/* ==========================================================================
+   Hero "&" watermark contrast fix (scoped to body.page-our-fees only).
+   site.css draws the pale "&" watermark as the .d2-banner background-image
+   under a .d2-banner::before olive overlay at opacity .92. Where white hero
+   text sits over the watermark, rendered contrast fell to 4.24:1 (plain
+   olive is 4.97:1). Raising the overlay to .96 keeps the watermark visible
+   but fainter, bringing white text over it to about 4.9:1 (WCAG AA).
+   Watermark position/size unchanged; site.css not edited.
+   ========================================================================== */
+body.page-our-fees .d2-banner::before{opacity:.96}
