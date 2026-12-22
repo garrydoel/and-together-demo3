@@ -1,0 +1,56 @@
+/* &together Demo3 - T-173 mock-up: /insights/videos/ #latest "Latest from YouTube" in the homepage YouTube 16:9 style,
+   laid out as a 4-column x 2-row grid (desktop).
+   Load order on /insights/videos/: site.css -> youtube-strip.css -> youtube-16x9.css -> this file (last).
+   Section markup: <section class="linen p80 vsec yt-strip yt16 yt16-compact yt-linen vy42" id="latest"> so every
+   homepage card rule (.yt-thumb, .yt-play, .yt-dur, .yt-meta, .yt-avatar, .yt-t, .yt-sub) applies unchanged. */
+
+/* Section padding: keep the page's own .p80 rhythm so it matches #principles / #different below. */
+.yt-strip.yt16.vy42 .vy42-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:18px;row-gap:32px}
+
+/* Cards: same borderless YouTube stack as the homepage 4-up compact strip */
+.yt-strip.yt16.vy42 .yt-card{display:flex;flex-direction:column;align-items:stretch;width:100%;min-width:0;background:none;border:0;padding:0;margin:0;border-radius:10px;box-shadow:none;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.yt-strip.yt16.vy42 .yt-thumb{border-radius:10px}
+
+/* Eyebrow: page's numbered eyebrow + the homepage red YouTube mark */
+.yt-strip.yt16.vy42 .vy42-eyebrow{display:flex;align-items:center;gap:8px}
+.yt-strip.yt16.vy42 .vy42-eyebrow svg{width:16px;height:16px;flex:none;display:block}
+
+/* Header: keep the page's .vhead (heading + lead left, olive Subscribe button right) */
+.yt-strip.yt16.vy42 .vy42-head{margin-bottom:32px}
+
+/* Tablet 768-1023: same arrangement as the desktop 4-up: title full width, "&" avatar beside the meta line */
+@media (min-width:768px) and (max-width:1023px){
+  .yt-strip.yt16.vy42 .yt-meta{grid-template-columns:26px minmax(0,1fr);column-gap:8px;grid-template-rows:auto auto;row-gap:6px;padding-top:10px}
+  .yt-strip.yt16.vy42 .yt-txt{display:contents}
+  .yt-strip.yt16.vy42 .yt-t{grid-column:1 / -1;grid-row:1}
+  .yt-strip.yt16.vy42 .yt-avatar{grid-column:1;grid-row:2;width:26px;height:26px;align-self:center}
+  .yt-strip.yt16.vy42 .yt-avatar svg{width:14px;height:11.5px}
+  .yt-strip.yt16.vy42 .yt-sub{grid-column:2;grid-row:2;margin-top:0;align-self:center}
+}
+
+/* Tablet 768-1023: 2 columns */
+@media (min-width:768px) and (max-width:1023px){
+  .yt-strip.yt16.vy42 .vy42-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:28px}
+  .yt-strip.yt16.vy42 .yt-t{font-size:15px;line-height:20px;min-height:0}
+}
+
+/* Mobile <=767: single column stack (cards full width, easy to scan down two rows' worth and beyond) */
+@media (max-width:767px){
+  .yt-strip.yt16.vy42 .vy42-grid{grid-template-columns:minmax(0,1fr);row-gap:26px}
+  .yt-strip.yt16.vy42 .vy42-head{margin-bottom:24px}
+  .yt-strip.yt16.vy42 .yt-play,.yt-strip.yt16.vy42 .yt-play svg{width:48px;height:34px}
+  .yt-strip.yt16.vy42 .yt-dur{right:8px;bottom:8px;font-size:12px;line-height:16px;padding:2px 5px}
+  .yt-strip.yt16.vy42 .yt-t{font-size:15px;line-height:20px}
+}
+
+/* T-173: YouTube red "Subscribe on YouTube" button (top right of #latest). White on #CC0000 = 5.89:1, on #A80000 = 7.9:1 (WCAG AA). */
+.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 26px;border:0;border-radius:var(--r);background:#CC0000;color:#FFFFFF;font-size:17px;font-weight:600;white-space:nowrap;text-decoration:none;transition:background-color .18s ease}
+.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub:hover{background:#A80000;color:#FFFFFF}
+.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub:focus-visible{background:#A80000;color:#FFFFFF;outline:3px solid #1E1E1E;outline-offset:3px}
+.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub .vy42-sub-ico{width:22px;height:16px;flex:none;display:block}
+.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub .vy42-sub-tri{fill:#CC0000;transition:fill .18s ease}
+.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub:hover .vy42-sub-tri,.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub:focus-visible .vy42-sub-tri{fill:#A80000}
+.yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub i{font-style:normal;font-size:20px;line-height:1}
+@media (max-width:760px){
+  .yt-strip.yt16.vy42 .vy42-head .btn.vy42-sub{display:flex;width:100%}
+}

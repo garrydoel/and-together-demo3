@@ -211,7 +211,9 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
                    # T-162: 16:9 long-form YouTube strip (4-up compact) on the homepage and both founder pages
                    "assets/css/youtube-16x9.css", "assets/js/youtube-16x9.js",
                    # T-165: Mohneet-only 4-up Investment discipline row
-                   "assets/css/mohneet-discipline-4up.css"):
+                   "assets/css/mohneet-discipline-4up.css",
+                   # T-173: /insights/videos/ #latest 4x2 YouTube grid + red Subscribe button (only that page links these)
+                   "assets/css/videos-yt-4x2.css", "assets/js/videos-yt-4x2.js"):
         _va = hashlib.md5((ROOT / _asset).read_bytes()).hexdigest()[:8]
         html = re.sub(r'(' + re.escape(_asset) + r')(\?v=[0-9a-f]+)?"', lambda m, _va=_va: m.group(1) + "?v=" + _va + '"', html)
     _vj = hashlib.md5((ROOT / "assets/js/calculator.js").read_bytes()).hexdigest()[:8]

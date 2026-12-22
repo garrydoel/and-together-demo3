@@ -1,4 +1,4 @@
 [
- ["insights-videos", "insights/videos", "Videos – &amp;insights – &amp;together (Demo)", "insights", "Every &amp;insights video in one place.", false, "", "t-hub"],
+ ["insights-videos", "insights/videos", "Videos – &amp;insights – &amp;together (Demo)", "insights", "Every &amp;insights video in one place.", false, "<link rel=\"stylesheet\" href=\"../../assets/css/youtube-strip.css\">\n<link rel=\"stylesheet\" href=\"../../assets/css/youtube-16x9.css\">\n<link rel=\"stylesheet\" href=\"../../assets/css/videos-yt-4x2.css\">\n<script src=\"../../assets/js/videos-yt-4x2.js\" defer></script>", "t-hub"],
  ["video-real-value", "insights/videos/the-real-value-of-financial-advice", "The Real Value of Financial Advice – Video – &amp;together (Demo)", "insights", "Matt Abouzeid explains that the real value of financial advice is not just about building more wealth.", false, "", "t-article t-video"]
 ]
