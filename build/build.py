@@ -162,11 +162,14 @@ def cta_band(body, R):
                       '<div class="ticks cta-chips"><span>No jargon</span><span>No sales pitch</span></div>')
     return body[:a] + sec + body[b:]
 
-def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
+def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls="", body_html=None):
+    # body_html (T-174): page body passed in by a generator (build/generate_video_pages.py) instead of build/pages/<slug>.html.
     depth = outdir.count("/") + 1 if outdir else 0
     R = "../" * depth
     HOME = R or "./"
-    body = (PAGES / f"{slug}.html").read_text(encoding="utf-8").replace("{{R}}", R).replace("{{HOME}}", HOME)
+    if body_html is None:
+        body_html = (PAGES / f"{slug}.html").read_text(encoding="utf-8")
+    body = body_html.replace("{{R}}", R).replace("{{HOME}}", HOME)
     body = cta_band(body, R)
     html = f'''<!doctype html>
 <html lang="en-GB">
@@ -213,7 +216,9 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls=""):
                    # T-165: Mohneet-only 4-up Investment discipline row
                    "assets/css/mohneet-discipline-4up.css",
                    # T-173: /insights/videos/ #latest 4x2 YouTube grid + red Subscribe button (only that page links these)
-                   "assets/css/videos-yt-4x2.css", "assets/js/videos-yt-4x2.js"):
+                   "assets/css/videos-yt-4x2.css", "assets/js/videos-yt-4x2.js",
+                   # T-174: the 8 #latest video pages at /insights/videos/<slug>/ (only those pages link it)
+                   "assets/css/video-page.css"):
         _va = hashlib.md5((ROOT / _asset).read_bytes()).hexdigest()[:8]
         html = re.sub(r'(' + re.escape(_asset) + r')(\?v=[0-9a-f]+)?"', lambda m, _va=_va: m.group(1) + "?v=" + _va + '"', html)
     _vj = hashlib.md5((ROOT / "assets/js/calculator.js").read_bytes()).hexdigest()[:8]
@@ -234,3 +239,8 @@ if __name__ == "__main__":
     if vids.exists():
         for p in json.load(open(vids, encoding="utf-8")):
             page(*p)
+    # T-174: the 8 "Latest from YouTube" video pages (data: build/latest-videos-pages.json)
+    import sys
+    sys.dont_write_bytecode = True   # keep build/ free of __pycache__
+    import generate_video_pages
+    generate_video_pages.build_all(page)

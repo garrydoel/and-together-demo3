@@ -1,0 +1,13 @@
+/* &together Demo3 T-174: video pages at /insights/videos/<slug>/ (the 8 #latest videos on /insights/videos/).
+   Rules from the approved mock-up's inline <style> (demo3-video-page-57-1m): the YouTube chapter list and the
+   transcript placeholder notes. Loaded after site.css, linked only by these 8 pages (build/generate_video_pages.py). */
+.vp-chaps{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid #DCDCCD}
+.vp-chaps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:baseline;padding:13px 0;border-bottom:1px solid #DCDCCD}
+.vp-chaps .ch-t{font-variant-numeric:tabular-nums;font-weight:600;font-size:16px;color:var(--olive-dk);text-decoration:none;border-bottom:1px solid currentColor;justify-self:start;line-height:24px}
+.vp-chaps .ch-t:hover{color:var(--ink)}
+.vp-chaps .ch-t:focus-visible{outline:2px solid #727337;outline-offset:3px;border-radius:2px}
+.vp-chaps .ch-n{font-size:18px;line-height:28px;color:var(--ink)}
+.vp-chapnote{font-size:14px;line-height:22px;color:#5f5f5f;margin-top:12px}
+.vp-note,.vp-ph{font-style:italic;color:#5f5f5f}
+.vp-ph{font-size:17px}
+.transcript .transcript__note{font-style:italic}

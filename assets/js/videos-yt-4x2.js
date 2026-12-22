@@ -1,10 +1,11 @@
 /* &together Demo3 T-173: /insights/videos/ #latest 4x2 YouTube grid.
-   Opens each .vy42 card in the lite modal (classes from youtube-strip.css). No YouTube requests until a card is clicked.
+   Opens each .vy42 card's thumbnail button (.yt-thumb-btn, T-174) in the lite modal (classes from youtube-strip.css).
+   No YouTube requests until a thumbnail is clicked. The card title is a plain link to the video's own page.
    Standalone: #latest has no data-yt-strip, so youtube-16x9.js never turns it into a carousel. */
 (function () {
   'use strict';
-  var cards = document.querySelectorAll('.vy42 .yt-card[data-yt]');
-  if (!cards.length) return;
+  var btns = document.querySelectorAll('.vy42 .yt-thumb-btn[data-yt]');
+  if (!btns.length) return;
   var modal = null, lastFocus = null, prevOverflow = '';
 
   function ensureModal() {
@@ -22,8 +23,8 @@
     return modal;
   }
 
-  function openModal(card) {
-    var id = card.getAttribute('data-yt'), title = card.getAttribute('data-yt-title') || 'YouTube video';
+  function openModal(btn) {
+    var id = btn.getAttribute('data-yt'), title = btn.getAttribute('data-yt-title') || 'YouTube video';
     var m = ensureModal(), box = m.querySelector('.yt-modal-box');
     var old = box.querySelector('iframe'); if (old) old.remove();
     var f = document.createElement('iframe');
@@ -35,7 +36,7 @@
     box.appendChild(f);
     m.setAttribute('aria-label', title);
     m.querySelector('.yt-modal-cap').textContent = title;
-    lastFocus = card;
+    lastFocus = btn;
     prevOverflow = document.documentElement.style.overflow;
     document.documentElement.style.overflow = 'hidden';
     m.hidden = false;
@@ -50,7 +51,7 @@
     if (lastFocus) { lastFocus.focus(); lastFocus = null; }
   }
 
-  Array.prototype.forEach.call(cards, function (card) {
-    card.addEventListener('click', function (e) { e.preventDefault(); openModal(card); });
+  Array.prototype.forEach.call(btns, function (btn) {
+    btn.addEventListener('click', function (e) { e.preventDefault(); openModal(btn); });
   });
 })();

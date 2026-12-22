@@ -1,0 +1,726 @@
+{
+ "_about": "T-174: data for the 8 #latest video pages on /insights/videos/<slug>/, rendered by build/generate_video_pages.py from build/build.py. Title, upload_date, duration, chapters, YouTube description and DISCLAIMER come from yt-dlp metadata (22 Dec 2026). YouTube returned HTTP 429 on automatic English captions for all 8 videos, so Summary endings, Q&A answers and transcripts are honest placeholders to be filled from the transcript before launch.",
+ "speakers": {
+  "matt": {
+   "name": "Matt Abouzeid",
+   "role": "Co-founder & Managing Director, &together",
+   "profile_slug": "matthew-abouzeid",
+   "photo": "assets/img/insights/author-matthew-abouzeid",
+   "link_label": "More about Matt",
+   "aria": "About Matt Abouzeid"
+  },
+  "mohneet": {
+   "name": "Mohneet Dhir",
+   "role": "Co-founder & Chief Investment Officer, &together",
+   "profile_slug": "mohneet-dhir",
+   "photo": "assets/img/insights/author-mohneet-dhir",
+   "link_label": "More about Mohneet",
+   "aria": "About Mohneet Dhir"
+  }
+ },
+ "videos": [
+  {
+   "slot": 1,
+   "id": "tItrJjEFPgo",
+   "slug": "im-57-with-1-million-can-i-retire-and-spend-60000-year",
+   "speaker": "matt",
+   "title": "I'm 57 With £1 Million. Can I Retire and Spend £60,000/year?",
+   "upload_date": "20261204",
+   "duration": 737,
+   "uploader": "Matt Abouzeid",
+   "channel_url": "https://www.youtube.com/channel/UC332YqPrpfz1LY8MWfKKiZQ",
+   "webpage_url": "https://www.youtube.com/watch?v=tItrJjEFPgo",
+   "thumbnail": "https://i.ytimg.com/vi/tItrJjEFPgo/hq720.jpg",
+   "chapters": [
+    {
+     "start": 0,
+     "title": "The retirement question"
+    },
+    {
+     "start": 66,
+     "title": "Assessing current assets"
+    },
+    {
+     "start": 136,
+     "title": "The initial retirement plan"
+    },
+    {
+     "start": 248,
+     "title": "The Goldilocks problem"
+    },
+    {
+     "start": 348,
+     "title": "Strategic retirement levers"
+    },
+    {
+     "start": 437,
+     "title": "Refining the spending model"
+    },
+    {
+     "start": 514,
+     "title": "Tax and withdrawal strategy"
+    },
+    {
+     "start": 597,
+     "title": "Managing senior role details"
+    },
+    {
+     "start": 637,
+     "title": "Mitigating market risks"
+    },
+    {
+     "start": 692,
+     "title": "Final takeaways"
+    }
+   ],
+   "youtube_description": "Our client is 57 with around £1m saved, he wants to retire at 60 and spend £60,000 per year in retirement? \n\nWe built him a plan to see whether it was possible, and what changes he could make if he wanted to.\n\nBook a free 15-minute consultation today: https://bit.ly/at-callbooking\n\nCalculate your retirement picture with our free calculator: https://bit.ly/4iRdTxR\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "Matt Abouzeid looks at a client who is 57 with around £1m saved and wants to retire at 60 and spend £60,000 per year in retirement.",
+   "in_short": "Our client is 57 with around £1m saved. He wants to retire at 60 and spend £60,000 per year in retirement. In this video, Matt Abouzeid walks through the plan we built for him to see whether that was possible, and what changes he could make if he wanted to.",
+   "summary": [
+    "This video follows a real client scenario: a 57-year-old with around £1m saved who wants to retire at 60 and spend £60,000 per year in retirement. Matt built a plan for the client to test whether that was possible, and to show what changes the client could make if he wanted to.",
+    "Across its ten chapters, the video moves from the retirement question and an assessment of the client's current assets to the initial retirement plan. It then covers what the chapter titles call the Goldilocks problem and the strategic retirement levers, before refining the spending model and looking at tax and withdrawal strategy. The final chapters cover managing senior role details, mitigating market risks and the final takeaways."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary, including the plan's outcome, will be written from the YouTube transcript before build.]",
+   "questions": [
+    "Can a 57-year-old with around £1m retire at 60 and spend £60,000 a year?",
+    "What is the Goldilocks problem in this retirement plan?",
+    "Which retirement levers, spending refinements and tax and withdrawal choices are considered?",
+    "How do senior role details and market risks factor in?"
+   ],
+   "related": [
+    {
+     "num": 3841,
+     "slug": "when-can-i-stop-working-five-decisions-that-could-change-everything",
+     "eyebrow": "Guide · 4 November 2026",
+     "title": "When Can I Stop Working? Five Decisions That Could Change Everything",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 683,
+     "thumb": "assets/img/insights/thumb-3841"
+    },
+    {
+     "num": 3773,
+     "slug": "the-cost-of-waiting",
+     "eyebrow": "Guide · 21 October 2026",
+     "title": "The Cost of Waiting",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3773"
+    },
+    {
+     "num": 3676,
+     "slug": "why-financial-planning-matters-more-than-investments",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "Why Financial Planning Matters More Than Investments",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3676"
+    }
+   ]
+  },
+  {
+   "slot": 2,
+   "id": "wbsjXF-i0pU",
+   "slug": "60-with-900k-how-id-invest-it",
+   "speaker": "mohneet",
+   "title": "60 with £900k? This Is Exactly How I'd Invest It (Former Vanguard Manager)",
+   "upload_date": "20261213",
+   "duration": 547,
+   "uploader": "Mohneet Dhir",
+   "channel_url": "https://www.youtube.com/channel/UCRWOcJa2V_7lsxg6hFHwKRA",
+   "webpage_url": "https://www.youtube.com/watch?v=wbsjXF-i0pU",
+   "thumbnail": "https://i.ytimg.com/vi/wbsjXF-i0pU/hq720.jpg",
+   "chapters": [
+    {
+     "start": 0,
+     "title": "Intro"
+    },
+    {
+     "start": 55,
+     "title": "Paul's Current Situation"
+    },
+    {
+     "start": 127,
+     "title": "Order of Returns is Vital"
+    },
+    {
+     "start": 203,
+     "title": "When Bonds Become Helpful"
+    },
+    {
+     "start": 315,
+     "title": "3 Jobs for Your Money"
+    },
+    {
+     "start": 390,
+     "title": "Paying Yourself"
+    },
+    {
+     "start": 440,
+     "title": "Stress Test the Plan"
+    }
+   ],
+   "youtube_description": "A client recently came to us wanting to know the best way to split up their £900,000 in savings to create the best retirement possible. In this video I break down exactly how I'd go about investing that amount as a former fund manager at Vanguard.\n\n📞 Book a free introductory call today: https://bit.ly/at-callbooking\n\n📊 Calculate your current retirement numbers: https://bit.ly/4iRdTxR\n\nSECTIONS:\n\n00:00 - Intro\n00:55 - Paul's Current Situation\n02:07 - Order of Returns is Vital\n03:23 - When Bonds Become Helpful\n05:15 - 3 Jobs for Your Money\n06:30 - Paying Yourself \n07:20 - Stress Test the Plan\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "Mohneet Dhir, a former fund manager at Vanguard, breaks down how he would invest a client's £900,000 in savings to create the best retirement possible.",
+   "in_short": "A client came to us wanting to know the best way to split up their £900,000 in savings to create the best retirement possible. In this video, Mohneet Dhir, a former fund manager at Vanguard, breaks down exactly how he would go about investing that amount.",
+   "summary": [
+    "This video starts from a real client question: the best way to split up £900,000 in savings to create the best retirement possible. Mohneet, a former fund manager at Vanguard, breaks down how he would go about investing that amount.",
+    "Across its seven chapters, the video moves from Paul's current situation to why the order of returns is vital and when bonds become helpful. It then covers what the chapter titles call three jobs for your money, paying yourself, and stress testing the plan."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary will be written from the YouTube transcript before build.]",
+   "questions": [
+    "How would a former Vanguard fund manager invest £900,000 in savings for retirement?",
+    "Why is the order of returns vital?",
+    "When do bonds become helpful?",
+    "What are the three jobs for your money, and how is the plan stress tested?"
+   ],
+   "related": [
+    {
+     "num": 3757,
+     "slug": "the-power-of-diversification",
+     "eyebrow": "Guide · 21 October 2026",
+     "title": "The Power of Diversification",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3757"
+    },
+    {
+     "num": 3705,
+     "slug": "together-investment-principles-what-makes-our-investing-approach-different",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "&amp;together Investment Principles: What makes our investing approach different?",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3705"
+    },
+    {
+     "num": 3841,
+     "slug": "when-can-i-stop-working-five-decisions-that-could-change-everything",
+     "eyebrow": "Guide · 4 November 2026",
+     "title": "When Can I Stop Working? Five Decisions That Could Change Everything",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 683,
+     "thumb": "assets/img/insights/thumb-3841"
+    }
+   ]
+  },
+  {
+   "slot": 3,
+   "id": "_GCACjddjOQ",
+   "slug": "retirement-savings-before-april-2027",
+   "speaker": "matt",
+   "title": "If You Have Money Saved for Retirement, Do This (Before April 2027)",
+   "upload_date": "20261128",
+   "duration": 449,
+   "uploader": "Matt Abouzeid",
+   "channel_url": "https://www.youtube.com/channel/UC332YqPrpfz1LY8MWfKKiZQ",
+   "webpage_url": "https://www.youtube.com/watch?v=_GCACjddjOQ",
+   "thumbnail": "https://i.ytimg.com/vi/_GCACjddjOQ/hq720.jpg",
+   "chapters": [
+    {
+     "start": 0,
+     "title": "Intro"
+    },
+    {
+     "start": 97,
+     "title": "Business + Capital Gains Tax"
+    },
+    {
+     "start": 270,
+     "title": "Taxes on Your Savings"
+    },
+    {
+     "start": 330,
+     "title": "Cash ISAs"
+    },
+    {
+     "start": 357,
+     "title": "Pensions & Inheritance Tax"
+    },
+    {
+     "start": 395,
+     "title": "Before April 2027"
+    }
+   ],
+   "youtube_description": "Capital gains tax, business asset disposal relief, cash ISAs and pensions all got a mention in this year's budget, and you need to know what changed.\n\nBook a free 15-minute consultation today: https://bit.ly/at-callbooking\n\nIf you have significant savings, pensions or a business you're planning to sell - the 2026 Autumn Budget announced changes that will probably affect your finances in the next few months.\n\nIn this video, I break down exactly what those changes are, who they affect, and what you to do between now and April 2027.\n\nCalculate your retirement picture with our free calculator: https://bit.ly/4iRdTxR\n\nCHAPTERS:\n\n00:00 - Intro\n01:37 - Business + Capital Gains Tax\n04:30 - Taxes on Your Savings\n05:30 - Cash ISAs\n05:57 - Pensions & Inheritance Tax\n06:35 - Before April 2027\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "Matt Abouzeid breaks down what the 2026 Autumn Budget changed for capital gains tax, business asset disposal relief, cash ISAs and pensions, who it affects, and what to do before April 2027.",
+   "in_short": "Capital gains tax, business asset disposal relief, cash ISAs and pensions all got a mention in the 2026 Autumn Budget. In this video, Matt Abouzeid breaks down what those changes are, who they affect, and what to do between now and April 2027.",
+   "summary": [
+    "This video is for people with significant savings, pensions or a business they're planning to sell. The 2026 Autumn Budget announced changes that will probably affect their finances in the next few months, and Matt breaks down what those changes are and who they affect.",
+    "Across its six chapters, the video covers business and capital gains tax, taxes on your savings, cash ISAs, and pensions and inheritance tax, before closing on what to do before April 2027."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary will be written from the YouTube transcript before build.]",
+   "questions": [
+    "What did the 2026 Autumn Budget change for business owners and capital gains tax?",
+    "How are taxes on savings and cash ISAs affected?",
+    "What changes for pensions and inheritance tax?",
+    "What should you do between now and April 2027?"
+   ],
+   "related": [
+    {
+     "num": 3841,
+     "slug": "when-can-i-stop-working-five-decisions-that-could-change-everything",
+     "eyebrow": "Guide · 4 November 2026",
+     "title": "When Can I Stop Working? Five Decisions That Could Change Everything",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 683,
+     "thumb": "assets/img/insights/thumb-3841"
+    },
+    {
+     "num": 3322,
+     "slug": "all-eggs-one-basket",
+     "eyebrow": "Guide · 20 March 2026",
+     "title": "All eggs, one basket",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3322"
+    },
+    {
+     "num": 3676,
+     "slug": "why-financial-planning-matters-more-than-investments",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "Why Financial Planning Matters More Than Investments",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3676"
+    }
+   ]
+  },
+  {
+   "slot": 4,
+   "id": "GWbG7A3pcCE",
+   "slug": "im-50-with-1-million-how-should-i-invest-it",
+   "speaker": "mohneet",
+   "title": "I'm 50 with £1 Million, How Should I Invest It?",
+   "upload_date": "20261129",
+   "duration": 353,
+   "uploader": "Mohneet Dhir",
+   "channel_url": "https://www.youtube.com/channel/UCRWOcJa2V_7lsxg6hFHwKRA",
+   "webpage_url": "https://www.youtube.com/watch?v=GWbG7A3pcCE",
+   "thumbnail": "https://i.ytimg.com/vi/GWbG7A3pcCE/hq720.jpg",
+   "chapters": [
+    {
+     "start": 0,
+     "title": "Intro"
+    },
+    {
+     "start": 44,
+     "title": "Current Situation"
+    },
+    {
+     "start": 107,
+     "title": "Why 'Safe' is Risky"
+    },
+    {
+     "start": 164,
+     "title": "Lump Sum vs Gradual Investments"
+    },
+    {
+     "start": 231,
+     "title": "Where Should You Hold Your Money?"
+    },
+    {
+     "start": 270,
+     "title": "The Costs of Investing £1m"
+    }
+   ],
+   "youtube_description": "'I'm 50 with £1 Million, How Should I Invest It?'. Everything you need to consider, explained by a former Vanguard fund manager, step by step.\n\n📞 Book a free introductory call today: https://bit.ly/at-callbooking\n\n📊 Calculate your current retirement numbers: https://bit.ly/4iRdTxR\n\nSECTIONS:\n\n00:00 - Intro\n00:44 - Current Situation\n01:47 - Why 'Safe' is Risky\n02:44 - Lump Sum vs Gradual Investments\n03:51 - Where Should You Hold Your Money?\n04:30 - The Costs of Investing £1m\n\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "Mohneet Dhir, a former Vanguard fund manager, explains step by step everything to consider if you're 50 with £1 million to invest.",
+   "in_short": "If you're 50 with £1 million, how should you invest it? In this video, Mohneet Dhir, a former Vanguard fund manager, explains everything you need to consider, step by step.",
+   "summary": [
+    "The video takes the question in its title, being 50 with £1 million and deciding how to invest it, and works through everything you need to consider, step by step.",
+    "Across its six chapters, it moves from the current situation to why 'safe' is risky, then compares lump sum and gradual investments, looks at where you should hold your money, and finishes with the costs of investing £1m."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary will be written from the YouTube transcript before build.]",
+   "questions": [
+    "Why can 'safe' be risky when investing £1 million?",
+    "Should you invest a lump sum or invest gradually?",
+    "Where should you hold your money?",
+    "What are the costs of investing £1m?"
+   ],
+   "related": [
+    {
+     "num": 3773,
+     "slug": "the-cost-of-waiting",
+     "eyebrow": "Guide · 21 October 2026",
+     "title": "The Cost of Waiting",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3773"
+    },
+    {
+     "num": 3673,
+     "slug": "why-fees-matter-more-than-you-think",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "Why Fees Matter More Than You Think",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3673"
+    },
+    {
+     "num": 3752,
+     "slug": "why-staying-invested-matters",
+     "eyebrow": "Guide · 21 October 2026",
+     "title": "Why Staying Invested Matters",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3752"
+    }
+   ]
+  },
+  {
+   "slot": 5,
+   "id": "M-P5KAxX_YE",
+   "slug": "the-7-step-exit-plan-every-founder-needs",
+   "speaker": "matt",
+   "title": "The 7-Step Exit Plan Every Founder Needs (Before Selling)",
+   "upload_date": "20261118",
+   "duration": 572,
+   "uploader": "Matt Abouzeid",
+   "channel_url": "https://www.youtube.com/channel/UC332YqPrpfz1LY8MWfKKiZQ",
+   "webpage_url": "https://www.youtube.com/watch?v=M-P5KAxX_YE",
+   "thumbnail": "https://i.ytimg.com/vi/M-P5KAxX_YE/hq720.jpg",
+   "chapters": [
+    {
+     "start": 0,
+     "title": "Intro"
+    },
+    {
+     "start": 98,
+     "title": "Step 1"
+    },
+    {
+     "start": 160,
+     "title": "Step 2"
+    },
+    {
+     "start": 238,
+     "title": "Step 3"
+    },
+    {
+     "start": 346,
+     "title": "Step 4"
+    },
+    {
+     "start": 408,
+     "title": "Step 5"
+    },
+    {
+     "start": 461,
+     "title": "Step 6"
+    },
+    {
+     "start": 495,
+     "title": "Step 7"
+    }
+   ],
+   "youtube_description": "Book a free call today: https://bit.ly/at-callbooking\n\nHoping to sell your business in the next few years? \n\nIn this video I'll take you through 7 keys steps that will set you up for a smooth exit and an enjoyable life after the sale.\n\nGet a free overview of your current retirement numbers: https://bit.ly/4iRdTxR\n\nCHAPTERS:\n\n00:00 - Intro\n01:38 - Step 1\n02:40 - Step 2\n03:58 - Step 3\n05:46 - Step 4\n06:48 - Step 5\n07:41 - Step 6\n08:15 - Step 7\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "Hoping to sell your business in the next few years? Matt Abouzeid takes you through seven key steps for a smooth exit and an enjoyable life after the sale.",
+   "in_short": "Hoping to sell your business in the next few years? In this video, Matt Abouzeid takes you through seven key steps that will set you up for a smooth exit and an enjoyable life after the sale.",
+   "summary": [
+    "This video is for founders hoping to sell their business in the next few years. Matt walks through seven key steps to set up a smooth exit and an enjoyable life after the sale.",
+    "After a short introduction, the chapters take each step in turn, from Step 1 to Step 7. The chapter titles on YouTube number the steps but do not name them."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary will be written from the YouTube transcript before build.]",
+   "questions": [
+    "What are the seven steps every founder needs before selling?",
+    "How can founders set themselves up for a smooth exit?",
+    "What helps set up an enjoyable life after the sale?"
+   ],
+   "related": [
+    {
+     "num": 3322,
+     "slug": "all-eggs-one-basket",
+     "eyebrow": "Guide · 20 March 2026",
+     "title": "All eggs, one basket",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3322"
+    },
+    {
+     "num": 3327,
+     "slug": "personal-wealth-strategy-essential-when-building-a-business",
+     "eyebrow": "Press · 5 March 2026",
+     "title": "Personal wealth strategy essential when building a business",
+     "cta": "Read the article",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3327"
+    },
+    {
+     "num": 3659,
+     "slug": "choosing-the-right-financial-partner",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "Choosing the Right Financial Adviser",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3659"
+    }
+   ]
+  },
+  {
+   "slot": 6,
+   "id": "O37GjAkk-W0",
+   "slug": "is-vanguards-new-fund-risky-for-retirees",
+   "speaker": "mohneet",
+   "title": "Is Vanguard's New Fund Risky for Retirees?",
+   "upload_date": "20261118",
+   "duration": 478,
+   "uploader": "Mohneet Dhir",
+   "channel_url": "https://www.youtube.com/channel/UCRWOcJa2V_7lsxg6hFHwKRA",
+   "webpage_url": "https://www.youtube.com/watch?v=O37GjAkk-W0",
+   "thumbnail": "https://i.ytimg.com/vi/O37GjAkk-W0/hq720.jpg",
+   "chapters": [
+    {
+     "start": 0,
+     "title": "Intro"
+    },
+    {
+     "start": 55,
+     "title": "What the fund really is"
+    },
+    {
+     "start": 128,
+     "title": "The downsides"
+    },
+    {
+     "start": 174,
+     "title": "The weighting issue"
+    },
+    {
+     "start": 237,
+     "title": "Why it matters approaching retirement"
+    },
+    {
+     "start": 270,
+     "title": "Should you sell?"
+    },
+    {
+     "start": 335,
+     "title": "What do professionals say?"
+    },
+    {
+     "start": 414,
+     "title": "The bigger picture"
+    }
+   ],
+   "youtube_description": "Get a free overview of your current retirement numbers: https://bit.ly/4iRdTxR\n\nBook a free 15-minute consultation today: https://bit.ly/at-callbooking\n\nThe Power of Diversification: https://bit.ly/3WDluJa\n\nCHAPTERS:\n\n00:00 - Intro\n00:55 - What the fund really is\n02:08 - The downsides\n02:54 - The weighting issue\n03:57 - Why it matters approaching retirement\n04:30 - Should you sell?\n05:35 - What do professionals say?\n06:54 - The bigger picture\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "Mohneet Dhir asks whether Vanguard's new fund is risky for retirees: what the fund really is, its downsides, the weighting issue and why it matters approaching retirement.",
+   "in_short": "Is Vanguard's new fund risky for retirees? In this video, Mohneet Dhir looks at what the fund really is, its downsides and why that matters for people approaching retirement.",
+   "summary": [
+    "This video asks whether Vanguard's new fund is risky for retirees, with a focus on people approaching retirement.",
+    "Across its eight chapters, the video explains what the fund really is, its downsides and the weighting issue, then why it matters approaching retirement. It goes on to ask whether you should sell and what professionals say, and closes on the bigger picture.",
+    "The video's YouTube description points to our guide The Power of Diversification, which is linked under Related articles below."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary will be written from the YouTube transcript before build.]",
+   "questions": [
+    "What is Vanguard's new fund, really?",
+    "What are its downsides, and what is the weighting issue?",
+    "Why does it matter for people approaching retirement?",
+    "Should you sell, and what do professionals say?"
+   ],
+   "related": [
+    {
+     "num": 3757,
+     "slug": "the-power-of-diversification",
+     "eyebrow": "Guide · 21 October 2026",
+     "title": "The Power of Diversification",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3757"
+    },
+    {
+     "num": 3457,
+     "slug": "magnificent-seven-are-index-funds-too-tech-concentrated",
+     "eyebrow": "Video · 1 April 2026",
+     "title": "Magnificent Seven: are index funds too tech concentrated?",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3457"
+    },
+    {
+     "num": 3708,
+     "slug": "3708-2",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "&amp;together Investment Principles: #1 The Institutional Edge for UK Investors",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3708"
+    }
+   ]
+  },
+  {
+   "slot": 7,
+   "id": "sdWtIqEUglc",
+   "slug": "everything-i-learned-from-15-years-at-vanguard",
+   "speaker": "matt",
+   "title": "Everything I Learned From 15 Years at Vanguard (in 14 Minutes)",
+   "upload_date": "20261221",
+   "duration": 807,
+   "uploader": "Matt Abouzeid",
+   "channel_url": "https://www.youtube.com/channel/UC332YqPrpfz1LY8MWfKKiZQ",
+   "webpage_url": "https://www.youtube.com/watch?v=sdWtIqEUglc",
+   "thumbnail": "https://i.ytimg.com/vi/sdWtIqEUglc/hq720.jpg",
+   "chapters": [],
+   "youtube_description": "I spent 15 years at Vanguard and this is everything I learnt about investing.\n\nIf you want to get a free breakdown of your own retirement numbers, use our free calculator: https://bit.ly/4iRdTxR\n\nOr book a free call today: https://bit.ly/at-callbooking\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "Matt Abouzeid spent 15 years at Vanguard. In this video he shares everything he learnt about investing.",
+   "in_short": "Matt Abouzeid spent 15 years at Vanguard. In this video, he shares everything he learnt about investing in that time.",
+   "summary": [
+    "Matt spent 15 years at Vanguard, and in this video he sets out everything he learnt about investing there."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary will be written from the YouTube transcript before build.]",
+   "questions": [
+    "What did Matt learn about investing in 15 years at Vanguard?",
+    "Which investing lessons from Vanguard does this video cover?",
+    "How do those lessons apply to your own investing?"
+   ],
+   "related": [
+    {
+     "num": 3325,
+     "slug": "how-to-be-a-great-investor",
+     "eyebrow": "Guide · 20 March 2026",
+     "title": "How to be a great investor",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3325"
+    },
+    {
+     "num": 3712,
+     "slug": "together-investment-principles-2-why-trading-on-market-noise-quietly-erodes-returns",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "&amp;together Investment Principles: #2 Why Trading on Market Noise Quietly Erodes Returns",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3712"
+    },
+    {
+     "num": 3273,
+     "slug": "matts-video",
+     "eyebrow": "Podcast · 20 March 2026",
+     "title": "Why I Left Asset Management to Build a Client-First Advice Firm",
+     "cta": "Listen to the podcast",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3273"
+    }
+   ]
+  },
+  {
+   "slot": 8,
+   "id": "XCgt_COQd2I",
+   "slug": "uk-government-bonds-gilts-for-savings",
+   "speaker": "mohneet",
+   "title": "Is It Time to Move Your Savings Into UK Government Bonds?",
+   "upload_date": "20261221",
+   "duration": 516,
+   "uploader": "Mohneet Dhir",
+   "channel_url": "https://www.youtube.com/channel/UCRWOcJa2V_7lsxg6hFHwKRA",
+   "webpage_url": "https://www.youtube.com/watch?v=XCgt_COQd2I",
+   "thumbnail": "https://i.ytimg.com/vi/XCgt_COQd2I/hq720.jpg",
+   "chapters": [],
+   "youtube_description": "With rates on the rise, is now the time to buy UK Government Bonds (gilts)? \n\n(Filmed November 2026)\n\n📞 Book a free introductory call today: https://bit.ly/at-callbooking\n\n📊 Calculate your current retirement numbers: https://bit.ly/4iRdTxR\n\nDISCLAIMER:\n\nThis video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.\n\nThe value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.\n\nTax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority.\n\nwww.and-together.co.uk",
+   "disclaimer": [
+    "This video is intended for general information and educational purposes only. It does not constitute personal financial advice and should not be relied upon when making investment or financial planning decisions.\nThe suitability of any investment or financial strategy depends on your individual circumstances, objectives and attitude to risk.",
+    "The value of investments can fall as well as rise, and you may get back less than you invest. Past performance is not a reliable indicator of future returns.",
+    "Tax treatment depends on individual circumstances and may change.\n&together advisory limited is an appointed representative of New Leaf Distribution Ltd, which is authorised and regulated by the Financial Conduct Authority."
+   ],
+   "meta_description": "With rates on the rise, Mohneet Dhir asks whether now is the time to move your savings into UK government bonds (gilts). Filmed November 2026.",
+   "in_short": "With rates on the rise, is now the time to buy UK government bonds (gilts)? In this video, Mohneet Dhir looks at whether it is time to move your savings into them.",
+   "summary": [
+    "This video asks whether, with rates on the rise, now is the time to move your savings into UK government bonds, also known as gilts.",
+    "The video was filmed in November 2026 and published on YouTube on 21 December 2026."
+   ],
+   "summary_note": "[Summary placeholder — the fuller summary will be written from the YouTube transcript before build.]",
+   "questions": [
+    "Is it time to move your savings into UK government bonds?",
+    "What are UK government bonds (gilts)?",
+    "How do rising rates affect the case for buying gilts?"
+   ],
+   "related": [
+    {
+     "num": 3757,
+     "slug": "the-power-of-diversification",
+     "eyebrow": "Guide · 21 October 2026",
+     "title": "The Power of Diversification",
+     "cta": "Read the guide",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3757"
+    },
+    {
+     "num": 3718,
+     "slug": "together-investment-principles-4-why-staying-invested-consistently-beats-timing-markets",
+     "eyebrow": "Video · 15 June 2026",
+     "title": "&amp;together Investment Principles: #4 Why staying invested consistently beats timing markets",
+     "cta": "Watch the video",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3718"
+    },
+    {
+     "num": 3506,
+     "slug": "the-limits-of-market-narratives-why-resilient-portfolios-outperform-predictive-str",
+     "eyebrow": "Article · 4 April 2026",
+     "title": "The Limits of Market Narratives: Why Resilient Portfolios Outperform",
+     "cta": "Read the article",
+     "width": 1024,
+     "height": 576,
+     "thumb": "assets/img/insights/thumb-3506"
+    }
+   ]
+  }
+ ]
+}
