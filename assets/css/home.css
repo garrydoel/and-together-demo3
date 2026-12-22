@@ -273,6 +273,9 @@ body.page-home .hm-news{background:#ECE9D6}
 .hh2 .acts .t155-cta-wrap{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .hh2 .acts .t155-cta .t155-u{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;
   text-decoration-skip-ink:auto;text-decoration-color:rgba(255,255,255,.85)}
+/* T-184 follow-up: same underlined "free" on the #beat-5 CTA */
+body.page-home #beat-5 .b5-cta .t155-u{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;
+  text-decoration-skip-ink:auto;text-decoration-color:rgba(255,255,255,.85)}
 .hh2 .acts .t155-micro{margin:0;font-family:Inter,system-ui,sans-serif;font-size:13px;line-height:18px;font-weight:400;
   color:rgba(245,244,234,.92);letter-spacing:.005em;white-space:nowrap}
 .hh2 .acts .t155-micro .dot{opacity:.7;padding:0 3px}
