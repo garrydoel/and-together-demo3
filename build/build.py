@@ -45,7 +45,8 @@ SITE = [
      '\n<link rel="stylesheet" href="../../../assets/css/youtube-16x9.css">'
      '\n<script src="../../../assets/js/youtube-16x9.js" defer></script>'),
     ("our-approach", "our-approach", "Our approach – &amp;together (Demo)", "what",
-     "Three parts, one plan. &amp;plan maps your money, business and goals. &amp;portfolio invests for the long term. &amp;together keeps it on track as life changes.", False),
+     "Three parts, one plan. &amp;plan maps your money, business and goals. &amp;portfolio invests for the long term. &amp;together keeps it on track as life changes.", False,
+     '<link rel="stylesheet" href="../assets/css/our-approach-v2.css">'),
     ("our-fees", "our-fees", "Our fees – &amp;together (Demo)", "what",
      "We believe great financial advice should come with clear, fair and transparent pricing. You'll always know what you're paying, what you're getting and why it matters.", False),
     ("faqs", "faqs", "FAQs – &amp;together (Demo)", "what",
@@ -218,7 +219,9 @@ def page(slug, outdir, title, section, desc, dark, extra_head="", bodycls="", bo
                    # T-173: /insights/videos/ #latest 4x2 YouTube grid + red Subscribe button (only that page links these)
                    "assets/css/videos-yt-4x2.css", "assets/js/videos-yt-4x2.js",
                    # T-174: the 8 #latest video pages at /insights/videos/<slug>/ (only those pages link it)
-                   "assets/css/video-page.css"):
+                   "assets/css/video-page.css",
+                   # T-176/T-177/T-178: /our-approach/ plan body, Variant B stage bar and portfolio body (only that page links it)
+                   "assets/css/our-approach-v2.css"):
         _va = hashlib.md5((ROOT / _asset).read_bytes()).hexdigest()[:8]
         html = re.sub(r'(' + re.escape(_asset) + r')(\?v=[0-9a-f]+)?"', lambda m, _va=_va: m.group(1) + "?v=" + _va + '"', html)
     _vj = hashlib.md5((ROOT / "assets/js/calculator.js").read_bytes()).hexdigest()[:8]
