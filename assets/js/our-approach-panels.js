@@ -102,9 +102,120 @@
     return Array.prototype.filter.call(
       card.querySelectorAll('button,[href],input,select,textarea,iframe,[tabindex]'),
       function (el) {
-        return el.tabIndex >= 0 && !el.disabled && !el.closest('[hidden]') && (el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+        return el.tabIndex >= 0 && !el.disabled && !el.classList.contains('oa-pm-sentinel') && !el.closest('[hidden]') && (el.offsetWidth || el.offsetHeight || el.getClientRects().length);
       });
   }
+
+  /* T-185 QA fix: Tab trap across the same-origin calculator iframe. */
+  var INNER_SEL = 'a[href],button,input,select,textarea,summary,iframe,svg[tabindex],[tabindex],[contenteditable="true"]';
+
+  function iframeDoc() {
+    if (!iframe || !iframe.getAttribute('src')) return null;
+    try { return iframe.contentDocument || null; } catch (err) { return null; }
+  }
+
+  function innerFocusables() {
+    var doc = iframeDoc();
+    if (!doc) return [];
+    var seen = [];
+    Array.prototype.forEach.call(doc.querySelectorAll(INNER_SEL), function (el) {
+      if (seen.indexOf(el) !== -1) return;
+      if (!(el.tabIndex >= 0) || el.disabled) return;
+      if (el.closest('[hidden]')) return;
+      var det = el.parentNode && el.parentNode.closest ? el.parentNode.closest('details') : null;
+      while (det) {
+        if (!det.open) {
+          var sum = null;
+          for (var c = det.firstElementChild; c; c = c.nextElementSibling) {
+            if (c.tagName && c.tagName.toLowerCase() === 'summary') { sum = c; break; }
+          }
+          if (el !== sum) return;
+        }
+        det = det.parentNode && det.parentNode.closest ? det.parentNode.closest('details') : null;
+      }
+      if (!(el.offsetWidth || el.offsetHeight || el.getClientRects().length)) return;
+      seen.push(el);
+    });
+    return seen;
+  }
+
+  function parentBeforeIframe(f) {
+    var i = f.indexOf(iframe);
+    if (i > 0) return f[i - 1];
+    return f.length ? f[f.length - 1] : null;
+  }
+
+  function focusFirstParent() {
+    var f = focusables();
+    if (f.length) f[0].focus(); else card.focus();
+  }
+
+  function focusBeforeIframe() {
+    var t = parentBeforeIframe(focusables());
+    if (t) t.focus(); else card.focus();
+  }
+
+  /* Returns true when it handled (and prevented) the Tab. */
+  function innerTab(e, doc) {
+    if (!isOpen() || current !== 'calculator') return false;
+    var inner = innerFocusables();
+    if (!inner.length) return false;
+    var a = doc.activeElement;
+    if (!e.shiftKey && a === inner[inner.length - 1]) {
+      e.preventDefault(); focusFirstParent(); return true;
+    }
+    if (e.shiftKey && a === inner[0]) {
+      e.preventDefault(); focusBeforeIframe(); return true;
+    }
+    if (e.shiftKey && (!a || a === doc.body || a === doc.documentElement)) {
+      e.preventDefault(); inner[inner.length - 1].focus(); return true;
+    }
+    return false;
+  }
+
+  function onInnerKeydown(e) {
+    if (e.key !== 'Tab' || e.ctrlKey || e.metaKey || e.altKey) return;
+    var doc = iframeDoc();
+    if (doc) innerTab(e, doc);
+  }
+
+  function bindIframe() {
+    var doc = iframeDoc();
+    if (!doc) return;
+    try {
+      if (doc.__oaPmTrap) return;
+      doc.__oaPmTrap = true;
+      doc.addEventListener('keydown', onInnerKeydown);
+    } catch (err) { /* cross-origin or detached */ }
+  }
+
+  if (iframe) {
+    iframe.addEventListener('load', bindIframe);
+    var d0 = iframeDoc();
+    if (d0 && d0.readyState === 'complete') bindIframe();
+  }
+
+  function mkSentinel() {
+    var s = document.createElement('span');
+    s.className = 'oa-pm-sentinel';
+    s.setAttribute('tabindex', '0');
+    s.setAttribute('aria-hidden', 'true');
+    return s;
+  }
+  var sentStart = mkSentinel(), sentEnd = mkSentinel();
+  card.insertBefore(sentStart, card.firstChild);
+  card.appendChild(sentEnd);
+
+  function onSentStart() {
+    if (current === 'calculator') {
+      var inner = innerFocusables();
+      if (inner.length) { inner[inner.length - 1].focus(); return; }
+    }
+    var f = focusables();
+    if (f.length) f[f.length - 1].focus(); else card.focus();
+  }
+  sentStart.addEventListener('focus', onSentStart);
+  sentEnd.addEventListener('focus', focusFirstParent);
 
   function open(name, trigger) {
     lastTrigger = trigger || document.activeElement;
@@ -146,6 +257,12 @@
       return;
     }
     if (e.key === 'Tab') {
+      if (document.activeElement === sentEnd) { e.preventDefault(); focusFirstParent(); return; }
+      if (document.activeElement === sentStart) { e.preventDefault(); onSentStart(); return; }
+      if (document.activeElement === iframe && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        var idoc = iframeDoc();
+        if (idoc && innerTab(e, idoc)) return;
+      }
       var f = focusables();
       if (!f.length) { e.preventDefault(); card.focus(); return; }
       var first = f[0], last = f[f.length - 1], a = document.activeElement;

@@ -589,3 +589,16 @@ body.oa-pm-lock{overflow:hidden}
   .page-our-approach .oa-pm-tab{padding:6px 6px;font-size:12px;line-height:1.25}
   .page-our-approach .oa-pm-top-r{gap:12px}
 }
+
+/* T-185 QA fix: focus sentinels guarding the plan modal Tab trap */
+.page-our-approach .oa-pm-sentinel{position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;border:0;padding:0;margin:0;outline:none}
+
+/* T-181 QA fix: Timeline modal fits without internal scroll at 1440x900 (desktop >= 1024px) */
+@media (min-width:1024px){
+  .page-our-approach .oa-pm-body:has(#oa-pm-panel-timeline:not([hidden])){padding-top:16px}
+  .page-our-approach #oa-pm-panel-timeline .vp-timeline .vp-lead{margin-bottom:14px}
+  .page-our-approach #oa-pm-panel-timeline .vp-timeline .tl-kpis{margin-bottom:16px}
+  .page-our-approach #oa-pm-panel-timeline .vp-timeline .tl-rows{gap:12px}
+  .page-our-approach #oa-pm-panel-timeline .vp-timeline .tl-axis{margin:2px 0 10px}
+  .page-our-approach #oa-pm-panel-timeline .vp-timeline .tl-callout{margin-bottom:8px}
+}
