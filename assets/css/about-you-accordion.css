@@ -1,0 +1,242 @@
+/* &together Demo3 — /about-you/ Option 5: Horizontal Accordion / Expanding Pillars (T-186)
+   Ported from the approved mock-up (about-you-options.css, Option 5 + shared tokens).
+   STRICTLY scoped under body.page-about-you .o5-band — no :root rules, nothing touches .ay2-banner, .closing or other pages.
+   Fonts (Libre Caslon Text incl. italic, Inter) are already declared in site.css. */
+
+/* ---------- Tokens (scoped to the band, never :root) ---------- */
+body.page-about-you .o5-band{
+  --ay-ink:#1E1E1E;
+  --ay-slate:#4A4A40;
+  --ay-olive-mid:#595A2B;
+  --ay-olive-dp:#4E4F24;
+  --ay-parch:#ECE9D6;
+  --ay-linen:#F5F4EA;
+  --ay-rule-md:#C5C4AE;
+  --ay-rule-lt:#DCDCCD;
+  --ay-white:#FFFFFF;
+  --ay-serif:"Libre Caslon Text",Georgia,"Times New Roman",serif;
+  --ay-sans:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  background:var(--ay-linen);padding:64px 0 72px;color:var(--ay-ink);
+  font-family:var(--ay-sans);overflow:hidden;
+}
+
+/* ---------- Resets (BEFORE the specific rules, so the specific rules win) ---------- */
+body.page-about-you .o5-band p,
+body.page-about-you .o5-band h2,
+body.page-about-you .o5-band ul,
+body.page-about-you .o5-band li{margin:0}
+body.page-about-you .o5-band p+p{margin-top:0}
+body.page-about-you .o5-band ul{list-style:none;padding:0}
+body.page-about-you .o5-band li::marker{content:""}
+
+/* ---------- Container + eyebrow bar ---------- */
+body.page-about-you .o5-band .ay-wrap{width:min(1200px,calc(100% - 64px));margin:0 auto}
+body.page-about-you .o5-band .ay-sec-top{
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding-bottom:22px;margin-bottom:32px;border-bottom:1px solid var(--ay-rule-md);
+}
+body.page-about-you .o5-band .ay-eyebrow{
+  font-family:var(--ay-sans);font-size:12px;font-weight:600;line-height:1.4;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--ay-olive-dp);
+}
+body.page-about-you .o5-band .ay-sec-rule{flex:1;height:1px;background:var(--ay-rule-lt)}
+
+/* ---------- Shared typography ---------- */
+body.page-about-you .o5-band .ay-icpsub{
+  font-family:var(--ay-serif);font-weight:400;font-size:18px;line-height:1.42;
+  color:var(--ay-olive-dp);margin:12px 0 0;
+}
+body.page-about-you .o5-band .ay-body{
+  font-family:var(--ay-sans);font-size:14.5px;line-height:1.54;color:var(--ay-slate);margin:10px 0 0;
+}
+body.page-about-you .o5-band .ay-sub{
+  font-family:var(--ay-sans);font-size:11.5px;font-weight:700;line-height:1.4;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--ay-olive-dp);
+  margin:0 0 8px;padding-bottom:5px;border-bottom:1px solid var(--ay-rule-lt);
+}
+body.page-about-you .o5-band .ay-mind{display:flex;flex-direction:column;gap:6px}
+body.page-about-you .o5-band .ay-mind li{
+  font-family:var(--ay-serif);font-style:italic;font-size:16px;line-height:1.34;
+  color:var(--ay-ink);padding-left:0;
+}
+body.page-about-you .o5-band .ay-help{display:flex;flex-direction:column;gap:8px}
+body.page-about-you .o5-band .ay-help li{
+  position:relative;padding-left:18px;font-family:var(--ay-sans);
+  font-size:14px;line-height:1.45;color:var(--ay-ink);
+}
+body.page-about-you .o5-band .ay-help li::before{
+  content:"";position:absolute;left:0;top:9px;width:9px;height:2px;
+  background:var(--ay-olive-dp);
+}
+
+/* ---------- CTA button ---------- */
+body.page-about-you .o5-band .ay-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  height:48px;padding:0 22px;border-radius:4px;
+  background:var(--ay-olive-dp);color:var(--ay-white);
+  font-family:var(--ay-sans);font-size:15px;font-weight:600;line-height:1;
+  letter-spacing:.005em;text-decoration:none;white-space:nowrap;
+  transition:background .18s ease,transform .18s ease;
+}
+body.page-about-you .o5-band .ay-btn:hover{background:var(--ay-olive-mid);color:var(--ay-white)}
+body.page-about-you .o5-band .ay-btn:focus-visible{outline:2px solid var(--ay-olive-dp);outline-offset:3px}
+body.page-about-you .o5-band .ay-btn i{font-style:normal;font-size:20px;line-height:1;transition:transform .18s ease}
+body.page-about-you .o5-band .ay-btn:hover i{transform:translateX(3px)}
+
+/* ---------- Photo framing (climber, hiker, skier) ---------- */
+body.page-about-you .o5-band .ay-photo{overflow:hidden;border-radius:6px;background:var(--ay-parch)}
+body.page-about-you .o5-band .ay-photo picture{display:block;width:100%;height:100%}
+body.page-about-you .o5-band .ay-photo img{width:100%;height:100%;object-fit:cover;display:block}
+body.page-about-you .o5-band .ay-photo--selling img{object-position:34% 46%}
+body.page-about-you .o5-band .ay-photo--retiring img{object-position:50% 42%}
+body.page-about-you .o5-band .ay-photo--life img{object-position:42% 40%}
+
+/* ---------- Stage + pillars ---------- */
+body.page-about-you .o5-band .o5-stage{
+  display:flex;gap:14px;align-items:stretch;min-height:620px;
+}
+body.page-about-you .o5-band .o5-pillar{
+  position:relative;padding:0;border-radius:6px;overflow:hidden;min-width:0;
+  display:flex;scroll-margin-top:24px;
+  transition:flex-grow .38s cubic-bezier(.22,.61,.36,1),box-shadow .25s ease;
+}
+body.page-about-you .o5-band .o5-pillar[data-expanded="true"]{
+  flex:1 1 64%;background:var(--ay-white);border:1px solid var(--ay-rule-md);
+  box-shadow:inset 0 4px 0 var(--ay-olive-dp),0 18px 46px rgba(30,30,30,.08);
+}
+body.page-about-you .o5-band .o5-pillar[data-expanded="false"]{
+  flex:0 0 218px;background:#252717;border:1px solid rgba(30,30,30,.2);cursor:pointer;
+}
+body.page-about-you .o5-band .o5-pillar[data-expanded="false"]:hover{box-shadow:0 12px 30px rgba(30,30,30,.18)}
+
+/* Collapsed spine: full-bleed photo, dark olive scrim (>=8:1 for white text), readable horizontal text */
+body.page-about-you .o5-band .o5-spine{
+  position:relative;width:100%;height:100%;align-self:stretch;border:0;background:transparent;
+  text-align:left;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;
+  padding:28px 22px;color:var(--ay-white);overflow:hidden;
+}
+body.page-about-you .o5-band .o5-pillar[data-expanded="true"] .o5-spine{display:none}
+body.page-about-you .o5-band .o5-spine:focus-visible{outline:3px solid #ECE9D6;outline-offset:-4px}
+body.page-about-you .o5-band .o5-spine picture{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
+body.page-about-you .o5-band .o5-spine-img{
+  position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;z-index:0;
+  transition:transform .45s ease;
+}
+body.page-about-you .o5-band .o5-pillar--selling .o5-spine-img{object-position:34% 46%}
+body.page-about-you .o5-band .o5-pillar--retiring .o5-spine-img{object-position:50% 34%}
+body.page-about-you .o5-band .o5-pillar--life .o5-spine-img{object-position:40% 36%}
+body.page-about-you .o5-band .o5-spine:hover .o5-spine-img{transform:scale(1.04)}
+body.page-about-you .o5-band .o5-spine::before{
+  content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(
+    180deg,
+    rgba(34,36,16,.72) 0%,
+    rgba(40,42,19,.38) 30%,
+    rgba(34,36,16,.78) 54%,
+    rgba(24,26,12,.94) 100%
+  );
+}
+body.page-about-you .o5-band .o5-spine-top,
+body.page-about-you .o5-band .o5-spine-mid,
+body.page-about-you .o5-band .o5-spine-bot{position:relative;z-index:2}
+body.page-about-you .o5-band .o5-spine-mid{margin-top:auto;margin-bottom:22px}
+body.page-about-you .o5-band .o5-spine-num{
+  font-family:var(--ay-serif);font-size:44px;line-height:1;color:var(--ay-parch);
+  font-variant-numeric:tabular-nums;display:block;padding-bottom:16px;
+  border-bottom:1px solid rgba(236,233,214,.35);
+}
+body.page-about-you .o5-band .o5-spine-title{
+  font-family:var(--ay-serif);font-weight:400;font-size:23px;line-height:1.22;
+  color:var(--ay-white);display:block;margin-bottom:12px;
+}
+body.page-about-you .o5-band .o5-spine-quote{
+  font-family:var(--ay-serif);font-style:italic;font-size:15px;line-height:1.42;
+  color:var(--ay-parch);display:block;
+}
+body.page-about-you .o5-band .o5-spine-btn{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;
+  border:1px solid rgba(236,233,214,.62);background:rgba(24,26,12,.55);
+  font-family:var(--ay-sans);font-size:12.5px;font-weight:600;line-height:1.2;color:var(--ay-white);
+  white-space:nowrap;
+  transition:background .18s ease,color .18s ease;
+}
+body.page-about-you .o5-band .o5-spine:hover .o5-spine-btn{background:var(--ay-parch);color:var(--ay-ink);border-color:var(--ay-parch)}
+
+/* Expanded pillar body */
+body.page-about-you .o5-band .o5-body{
+  display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:32px;
+  width:100%;padding:34px 36px;align-items:stretch;
+}
+body.page-about-you .o5-band .o5-pillar[data-expanded="false"] .o5-body{display:none}
+body.page-about-you .o5-band .o5-pillar[data-expanded="true"].is-entering .o5-body{animation:o5FadeIn .28s ease}
+@keyframes o5FadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+body.page-about-you .o5-band .o5-content{display:flex;flex-direction:column;min-width:0}
+body.page-about-you .o5-band .o5-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+body.page-about-you .o5-band .o5-num{
+  font-family:var(--ay-sans);font-size:11.5px;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ay-olive-dp);font-variant-numeric:tabular-nums;
+}
+body.page-about-you .o5-band .o5-bar{width:32px;height:2px;background:var(--ay-olive-dp)}
+body.page-about-you .o5-band .o5-title{
+  font-family:var(--ay-serif);font-weight:400;font-size:32px;line-height:1.18;
+  letter-spacing:-.015em;color:var(--ay-ink);margin:0;
+}
+body.page-about-you .o5-band .o5-title:focus{outline:none}
+body.page-about-you .o5-band .o5-title:focus-visible{outline:2px solid var(--ay-olive-dp);outline-offset:4px;border-radius:2px}
+body.page-about-you .o5-band .o5-quote{
+  font-family:var(--ay-serif);font-style:italic;font-size:17px;line-height:1.38;
+  color:var(--ay-olive-dp);margin:10px 0 0;padding-left:12px;border-left:2px solid var(--ay-olive-dp);
+}
+body.page-about-you .o5-band .o5-lists{
+  display:flex;flex-direction:column;gap:16px;margin-top:18px;padding-top:16px;
+  border-top:1px solid var(--ay-rule-lt);
+}
+body.page-about-you .o5-band .o5-cta{margin-top:auto;padding-top:20px}
+body.page-about-you .o5-band .o5-photo{min-height:100%;border:1px solid var(--ay-rule-lt)}
+
+/* ---------- Responsive ---------- */
+/* Narrower desktops: slimmer spines and photo column so the copy column never collapses */
+@media (min-width:1024px) and (max-width:1279px){
+  body.page-about-you .o5-band .o5-pillar[data-expanded="false"]{flex-basis:176px}
+  body.page-about-you .o5-band .o5-spine{padding:24px 18px}
+  body.page-about-you .o5-band .o5-spine-num{font-size:36px}
+  body.page-about-you .o5-band .o5-spine-title{font-size:20px}
+  body.page-about-you .o5-band .o5-body{grid-template-columns:minmax(0,1fr) 200px;gap:24px;padding:30px 30px}
+}
+@media (min-width:1024px) and (max-width:1139px){
+  body.page-about-you .o5-band .o5-pillar[data-expanded="false"]{flex-basis:160px}
+  body.page-about-you .o5-band .o5-body{grid-template-columns:minmax(0,1fr) 160px}
+  body.page-about-you .o5-band .o5-spine{padding:24px 12px}
+  body.page-about-you .o5-band .o5-spine-btn{padding:8px 10px;font-size:11.5px;gap:5px}
+}
+
+@media (max-width:1023px){
+  body.page-about-you .o5-band .o5-stage{flex-direction:column;min-height:0}
+  body.page-about-you .o5-band .o5-pillar[data-expanded="false"]{flex:1 1 auto;min-height:168px}
+  body.page-about-you .o5-band .o5-pillar[data-expanded="true"]{flex:1 1 auto}
+  body.page-about-you .o5-band .o5-spine{height:auto;min-height:168px;padding:22px 22px}
+  body.page-about-you .o5-band .o5-spine-top{margin-bottom:16px}
+  body.page-about-you .o5-band .o5-spine-num{font-size:30px;padding-bottom:10px}
+  body.page-about-you .o5-band .o5-spine-mid{margin-top:0;margin-bottom:16px}
+  body.page-about-you .o5-band .o5-spine-title{font-size:22px}
+  body.page-about-you .o5-band .o5-body{grid-template-columns:minmax(0,1fr)}
+  body.page-about-you .o5-band .o5-photo{min-height:320px;aspect-ratio:4/5}
+}
+@media (max-width:760px){
+  body.page-about-you .o5-band{padding:44px 0 52px}
+  body.page-about-you .o5-band .ay-wrap{width:calc(100% - 32px)}
+  body.page-about-you .o5-band .ay-sec-top{flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:24px}
+  body.page-about-you .o5-band .ay-sec-rule{display:none}
+  body.page-about-you .o5-band .o5-body{grid-template-columns:minmax(0,1fr);padding:24px 20px}
+  body.page-about-you .o5-band .o5-title{font-size:28px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  body.page-about-you .o5-band .ay-btn,
+  body.page-about-you .o5-band .ay-btn i,
+  body.page-about-you .o5-band .o5-pillar,
+  body.page-about-you .o5-band .o5-spine-img,
+  body.page-about-you .o5-band .o5-spine-btn{transition:none !important}
+  body.page-about-you .o5-band .o5-spine:hover .o5-spine-img{transform:none}
+  body.page-about-you .o5-band .o5-pillar.is-entering .o5-body{animation:none !important}
+}
