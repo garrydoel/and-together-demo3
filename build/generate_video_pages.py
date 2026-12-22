@@ -29,6 +29,24 @@ TRANSCRIPT_NOTE = ("[Transcript placeholder — to be pulled from YouTube before
 ANSWER_PH = "[Exact answer to be added from the YouTube transcript before build.]"
 
 
+# T-187b: Option 4 slim Linen jump bar (same markup as the /insights/ hub), linking to the hub sections;
+# "Latest videos" is marked current on video pages. Styles come from insights-hub.css (linked just before the jumpbar).
+HUB_CSS = '<link rel="stylesheet" href="{{R}}assets/css/insights-hub.css?v=bd0d237d">'
+JUMPBAR = """<div class="ih-jumpbar" role="region" aria-label="Jump to section">
+  <div class="ih-wrap ih-jumpbar__inner">
+    <ul class="ih-jumpbar__links">
+      <li><a class="ih-jump-link" href="{{R}}insights/#latest-videos" aria-current="page">Latest videos</a></li>
+      <li><a class="ih-jump-link" href="{{R}}insights/#founders-wealth">Founders’ wealth (3)</a></li>
+      <li><a class="ih-jump-link" href="{{R}}insights/#investing">Investing (14)</a></li>
+      <li><a class="ih-jump-link" href="{{R}}insights/#advice-and-fees">Advice, planning and fees (6)</a></li>
+      <li><a class="ih-jump-link" href="{{R}}insights/#about-together">Press and podcasts (4)</a></li>
+    </ul>
+    <a class="ih-yt-sub " href="https://www.youtube.com/channel/UCAUTKZsg0JtKXKmi6v2hUxQ" target="_blank" rel="noopener noreferrer" aria-label="Subscribe on YouTube (opens in a new tab)"><svg viewBox="0 0 24 17" aria-hidden="true" focusable="false"><rect width="24" height="17" rx="4.5" fill="#fff"/><path class="ih-yt-tri" d="M9.6 12.1V4.9L16 8.5z"/></svg><span>Subscribe on YouTube</span> <i aria-hidden="true">›</i></a>
+  </div>
+</div>
+"""
+
+
 def esc(s: str) -> str:
     """Text node: escape & < > only (apostrophes stay as typed, as in the mock-up)."""
     return html.escape(s, quote=False)
@@ -141,6 +159,7 @@ def body(v: dict, sp: dict) -> str:
 <div class="c-8-13"><figure class="art-cover rec-player"><div class="ytp ytp-lg" data-yt="{vid}" data-yt-title="{attr(t)}"><button type="button" class="ytp-btn" aria-label="Play video: {attr(t)}"><img src="{{{{R}}}}assets/img/yt-16x9/{vid}.jpg" alt="" width="1280" height="720"><span class="play" aria-hidden="true"><b>&#9654;</b></span></button></div><figcaption class="fs14">Video on YouTube · {dw} · press play to watch it here</figcaption></figure></div>
 </div></section>
 
+''' + HUB_CSS + "\n" + JUMPBAR + f'''
 <section class="p80 artbody"><div class="wrap g" style="align-items:start">
 <div class="c-1-9 post">
 <aside class="answer" aria-label="In short"><p class="eyebrow">In short</p><p>{esc(v["in_short"])}</p></aside>
