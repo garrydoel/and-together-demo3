@@ -110,7 +110,6 @@
   .page-our-approach .oa-hero > .wrap,
   .page-our-approach .oa-plan-top > .wrap,
   .page-our-approach .oa-plan-olive > .wrap,
-  .page-our-approach .oa-plan-foot > .wrap,
   .page-our-approach .oa-pf-outer > .wrap,
   .page-our-approach .oa-tg-top > .wrap,
   .page-our-approach .oa-tg-mid > .wrap,
@@ -149,9 +148,6 @@
 .page-our-approach .oa-st-body p{color:var(--linen);margin:0}
 .page-our-approach .oa-st-body p + p{margin-top:14px}
 
-.page-our-approach .oa-plan-foot{background:var(--linen);padding:48px 0 56px;text-align:center}
-.page-our-approach .oa-plan-cta{margin:0}
-.page-our-approach .oa-plan-foot .s3-cue{margin-top:32px}
 
 @media (max-width:900px){
   .page-our-approach ol.oa-stages{grid-template-columns:1fr}
@@ -170,7 +166,6 @@
   .page-our-approach .oa-qt{font-size:19px;line-height:27px}
   .page-our-approach .oa-plan-olive{padding:52px 0 56px}
   .page-our-approach .oa-st h3{font-size:30px;line-height:38px}
-  .page-our-approach .oa-plan-foot{padding:40px 0 44px}
 }
 
 /* ---------- Hero (T-180): Demo2 olive hero ---------- */
@@ -217,7 +212,7 @@
 }
 
 /* ---------- Stage 2: #portfolio (T-178 Option 3, framed architectural folio) ---------- */
-.page-our-approach .oa-pf-outer{background:var(--linen);padding:48px 0 60px}
+.page-our-approach .oa-pf-outer{background:var(--linen);padding:48px 0 64px}
 .page-our-approach .oa-o3-folio{background:var(--white);border:1px solid var(--oa-rule-md);border-radius:4px;overflow:hidden}
 .page-our-approach .oa-o3-b1{display:grid;grid-template-columns:1.12fr .88fr;border-bottom:1px solid var(--oa-rule-md)}
 .page-our-approach .oa-o3-b1-l{padding:44px 48px 42px;border-right:1px solid var(--rule);display:flex;flex-direction:column;justify-content:space-between;min-width:0}
@@ -274,7 +269,6 @@
 .page-our-approach .oa-o3-mo-link:focus-visible,
 .page-our-approach .oa-o3-mrow:focus-visible,
 .page-our-approach .oa-o3-glist a:focus-visible{outline:2px solid var(--oa-olive-aa);outline-offset:3px}
-.page-our-approach .oa-pf-outer .s3-cue{margin-top:40px}
 
 @media (max-width:960px){
   .page-our-approach .oa-o3-b1,
@@ -291,7 +285,7 @@
   .page-our-approach .oa-o3-b3-r{padding:36px 32px 40px}
 }
 @media (max-width:640px){
-  .page-our-approach .oa-pf-outer{padding:36px 0 48px}
+  .page-our-approach .oa-pf-outer{padding:36px 0 44px}
   .page-our-approach .oa-o3-b1-l,
   .page-our-approach .oa-o3-b1-r,
   .page-our-approach .oa-o3-b2,
@@ -304,7 +298,6 @@
   .page-our-approach h3.oa-o3-b2-h{font-size:25px}
   .page-our-approach .oa-o3-mrow{grid-template-columns:124px 1fr;gap:12px;padding:10px}
   .page-our-approach .oa-o3-mt{font-size:15px}
-  .page-our-approach .oa-pf-outer .s3-cue{margin-top:32px}
 }
 
 /* ---------- Stage 3: #together (T-179 Option 3 deep olive) ---------- */
