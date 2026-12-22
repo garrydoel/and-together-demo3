@@ -1,0 +1,246 @@
+/* &together Demo3 — /our-fees/ Hybrid v1 (T-183)
+   Page-scoped styles for the four middle sections (Option 1 glance, Option 2 split + Q&A, Option 5 calc band)
+   and the fee calculator modal. Extracted 1:1 from the approved mock-up
+   previews/demo3-our-fees-5-options/html/assets/css/our-fees-options.css (rules for unused options removed).
+   Only linked from /our-fees/. Header, .d2-banner hero, .cta-band and footer come from site.css unchanged. */
+
+:root{
+  --ink:#1E1E1E;
+  --slate:#4A4A40;
+  --muted:#5C5B4E;
+  --olive:#727337;
+  --olive-mid:#595A2B;
+  --olive-dp:#4E4F24;
+  --olive-ed:#555628;
+  --parch:#ECE9D6;
+  --linen:#F5F4EA;
+  --stone:#F9F8F2;
+  --rule-md:#C5C4AE;
+  --rule-lt:#DCDCCD;
+  --white:#FFFFFF;
+  --charcoal:#1E1E1E;
+  --serif:"Libre Caslon Text",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+
+/* Shared helper classes */
+.of-wrap{width:min(1200px,calc(100% - 64px));margin:0 auto}
+.of-eyebrow{
+  font-family:var(--sans);font-size:12px;font-weight:600;line-height:1.4;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--olive-mid);margin:0 0 12px;
+}
+.of-h2{
+  font-family:var(--serif);font-weight:400;font-size:40px;line-height:1.2;
+  letter-spacing:-.02em;color:var(--olive-dp);margin:0;
+}
+.of-lead{font-family:var(--sans);font-size:17px;line-height:1.62;color:var(--slate);margin:0}
+.of-footnote{font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--slate);margin:14px 0 0}
+
+/* Trigger buttons */
+.of-btn-olive{
+  display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:4px;
+  background:var(--olive-dp);color:var(--white);border:1px solid var(--olive-dp);
+  font-family:var(--sans);font-size:15px;font-weight:600;line-height:1.2;white-space:nowrap;
+  cursor:pointer;transition:background .15s ease,border-color .15s ease;
+}
+.of-btn-olive:hover{background:var(--olive-mid);border-color:var(--olive-mid)}
+.of-btn-ghost{
+  display:inline-flex;align-items:center;gap:10px;padding:11px 20px;border-radius:999px;
+  background:var(--white);color:var(--olive-dp);border:1px solid var(--olive-mid);
+  font-family:var(--sans);font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;
+  cursor:pointer;transition:background .15s ease,color .15s ease;
+}
+.of-btn-ghost:hover{background:var(--olive-dp);color:var(--white)}
+.of-plus{font-weight:400;font-size:17px;line-height:1}
+
+/* ==========================================================================
+   OPTION 1 — STRUCTURED ARCHITECTURAL LEDGER
+   ========================================================================== */
+.o1-glance{background:var(--white);padding:88px 0 76px}
+.o1-head{
+  display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px;
+  align-items:end;padding-bottom:36px;border-bottom:1px solid var(--ink);
+}
+.o1-head-l{grid-column:1/6}
+.o1-head-r{grid-column:7/13}
+.o1-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.o1-table col.o1-c1{width:38%}
+.o1-table col.o1-c2{width:31%}
+.o1-table col.o1-c3{width:31%}
+.o1-table thead th{
+  font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;text-align:left;padding:18px 24px;
+  border-bottom:1px solid var(--ink);
+}
+.o1-table thead th.o1-us-h{background:var(--olive-dp);color:var(--white)}
+.o1-table thead th.o1-ind-h{background:var(--linen);color:var(--ink)}
+.o1-table thead th.o1-blank{background:var(--white);padding-left:0}
+.o1-table tbody th{
+  font-family:var(--sans);font-size:16px;font-weight:600;color:var(--ink);
+  text-align:left;padding:24px 24px 24px 0;vertical-align:top;
+  border-bottom:1px solid var(--rule-md);
+}
+.o1-table tbody td{
+  padding:22px 24px;vertical-align:top;border-bottom:1px solid var(--rule-md);
+}
+.o1-table tbody td.o1-us{background:#F3F3EC;color:var(--olive-dp)}
+.o1-table tbody td.o1-ind{background:var(--white);color:var(--ink)}
+.o1-big{
+  display:block;font-family:var(--serif);font-size:32px;line-height:1.12;
+  letter-spacing:-.02em;font-variant-numeric:tabular-nums;
+}
+.o1-big--sm{font-size:22px;line-height:1.28;white-space:normal}
+.o1-big--ind{color:var(--slate)}
+.o1-sub{display:block;font-family:var(--sans);font-size:13px;line-height:1.45;color:var(--slate);margin-top:6px}
+.o1-table tbody tr.o1-total th{border-bottom:2px solid var(--ink);font-weight:700}
+.o1-table tbody tr.o1-total td{border-bottom:2px solid var(--ink)}
+.o1-table tbody tr.o1-total td.o1-us{background:var(--olive-dp);color:var(--white)}
+.o1-table tbody tr.o1-total td.o1-us .o1-big{color:var(--white)}
+.o1-table tbody tr.o1-total td.o1-ind{background:var(--linen)}
+
+
+/* O2: Paired 2-column split (Included left | Rules right) */
+.o2-split{background:var(--white);padding:88px 0}
+.o2-split-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:48px}
+.o2-split-l{grid-column:1/6;padding-right:32px;border-right:1px solid var(--rule-md)}
+.o2-split-r{grid-column:6/13;padding-left:28px}
+.o2-split-l .of-h2,.o2-split-r .of-h2{font-size:34px;margin-bottom:14px}
+.o2-incl-rows{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--rule-md)}
+.o2-incl-rows li{
+  display:flex;align-items:center;gap:14px;padding:18px 0;
+  border-bottom:1px solid var(--rule-lt);font-size:16.5px;font-weight:500;color:var(--ink);
+}
+.o2-incl-rows li span{color:var(--olive-dp);font-weight:700;font-size:16px}
+.o2-rule-rows{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--rule-md)}
+.o2-rule-rows li{
+  display:grid;grid-template-columns:46px 1fr;column-gap:16px;align-items:start;
+  padding:18px 0;border-bottom:1px solid var(--rule-lt);
+}
+.o2-rnum{font-family:var(--serif);font-size:22px;line-height:1.2;color:var(--olive-dp);font-variant-numeric:tabular-nums}
+.o2-rule-rows h3{font-family:var(--serif);font-size:19px;font-weight:400;color:var(--ink);margin:0 0 4px}
+.o2-rule-rows p{font-size:15px;line-height:1.55;color:var(--slate);margin:0}
+
+/* O2 Band 4: Parchment Q&A */
+.o2-q{background:var(--parch);padding:76px 0}
+.o2-q-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px;align-items:center}
+.o2-q-l{grid-column:1/6}
+.o2-q-r{grid-column:7/13}
+
+/* O5: Centred calculator banner */
+.o5-calc{background:var(--parch);padding:68px 0;text-align:center}
+.o5-calc-in{max-width:700px;margin:0 auto}
+.o5-calc-in .of-h2{font-size:36px;margin-bottom:12px}
+.o5-calc-in .of-lead{margin-bottom:14px}
+.o5-calc-teaser{
+  font-family:var(--sans);font-size:14px;color:var(--olive-dp);font-weight:600;
+  margin:0 0 26px;font-variant-numeric:tabular-nums;
+}
+
+/* ==========================================================================
+   T-181 OPTION 2 STYLE CENTRED MODAL LIGHTBOX (SHARED ACROSS ALL 5 OPTIONS)
+   ========================================================================== */
+body.of-modal-open{overflow:hidden}
+.of-modal-scrim{
+  position:fixed;inset:0;z-index:200;background:rgba(28,30,22,.64);
+  display:flex;align-items:center;justify-content:center;padding:32px 24px;
+  backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);
+}
+.of-modal-scrim[hidden]{display:none !important}
+.of-modal-card{
+  width:min(1080px,100%);max-height:calc(100vh - 48px);overflow-y:auto;
+  background:var(--white);border-radius:6px;box-shadow:0 28px 80px rgba(0,0,0,.38);
+}
+.of-modal-top{
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:16px 32px;background:var(--linen);border-bottom:1px solid var(--rule-md);
+  position:sticky;top:0;z-index:2;
+}
+.of-modal-pill{
+  display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;
+  background:var(--olive-dp);color:var(--white);
+  font-family:var(--sans);font-size:13px;font-weight:600;white-space:nowrap;
+}
+.of-modal-top-r{display:flex;align-items:center;gap:16px}
+.of-modal-hint{font-family:var(--sans);font-size:12px;color:var(--muted)}
+.of-modal-close{
+  display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:4px;
+  border:1px solid var(--rule-md);background:var(--white);color:var(--ink);
+  font-family:var(--sans);font-size:13px;font-weight:600;cursor:pointer;
+}
+.of-modal-close:hover{background:var(--parch);border-color:var(--olive-mid)}
+.of-modal-body{padding:28px 44px 28px}
+.of-modal-head{margin-bottom:22px;border-bottom:1px solid var(--rule-lt);padding-bottom:16px}
+.of-modal-head .of-h2{font-size:36px;margin-bottom:8px}
+.of-modal-grid{display:grid;grid-template-columns:340px 1fr;column-gap:40px;align-items:start}
+.of-calc-form{display:flex;flex-direction:column;gap:20px}
+.of-field label{display:block;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.of-field input{
+  width:100%;height:50px;padding:0 16px;border:1px solid var(--olive-mid);border-radius:4px;
+  background:var(--white);color:var(--ink);font-family:var(--serif);font-size:22px;
+  font-variant-numeric:tabular-nums;
+}
+.of-field input:focus{outline:2px solid var(--olive-dp);outline-offset:2px}
+.of-hint{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-top:6px}
+.of-err{display:block;font-family:var(--sans);font-size:12.5px;color:#8B1E1E;margin-top:4px;font-weight:600}
+.of-calc-inputs-card{background:var(--linen);border:1px solid var(--rule-md);border-radius:6px;padding:24px}
+
+.of-out-summary{
+  font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--olive-mid);margin:0 0 18px;font-variant-numeric:tabular-nums;
+}
+.of-out-row{margin-bottom:18px}
+.of-out-row-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px;gap:12px}
+.of-out-lab{font-family:var(--sans);font-size:15px;font-weight:600;color:var(--ink)}
+.of-out-val{font-family:var(--serif);font-size:26px;color:var(--olive-dp);font-variant-numeric:tabular-nums}
+.of-out-ind .of-out-val{color:var(--slate)}
+.of-bar-bg{display:block;width:100%;height:12px;background:var(--linen);border:1px solid var(--rule-lt);border-radius:999px;overflow:hidden}
+.of-bar-bg i{display:block;height:100%;border-radius:999px;background:var(--olive-dp)}
+.of-out-ind .of-bar-bg i{background:#8A8B6F}
+
+.of-diff-box{
+  margin-top:20px;background:var(--olive-dp);color:var(--white);border-radius:6px;
+  padding:18px 24px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+}
+.of-diff-box .of-diff-lab{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--parch);margin:0}
+.of-diff-box .of-diff-val{font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--white);margin:0;font-variant-numeric:tabular-nums}
+
+/* Clean SVG compounding growth chart inside modal */
+.of-chart-wrap{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule-lt)}
+.of-chart-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:12px;flex-wrap:wrap}
+.of-chart-title{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.of-chart-legend{display:flex;gap:16px;font-size:12px;color:var(--slate)}
+.of-chart-legend span{display:inline-flex;align-items:center;gap:6px}
+.of-dot-us{width:10px;height:3px;background:var(--olive-dp);display:inline-block}
+.of-dot-ind{width:10px;height:2px;background:#7B7C68;display:inline-block;border-top:2px dashed #7B7C68}
+.of-chart-svg{width:100%;height:auto;display:block}
+.of-modal-assume{
+  margin:18px 0 0;padding-top:14px;border-top:1px solid var(--rule-lt);
+  font-family:var(--sans);font-size:12.5px;line-height:1.55;color:var(--slate);
+}
+.of-ph{
+  display:inline-block;white-space:nowrap;font-family:var(--sans);font-size:12px;color:var(--olive-dp);
+  background:var(--parch);padding:1px 7px;border-radius:3px;border:1px solid var(--rule-md);
+}
+
+/* Responsive mobile stacking (390px) */
+@media (max-width:960px){
+  .o1-head,.o2-split-grid,.o2-q-grid{grid-template-columns:1fr;row-gap:28px}
+  .o1-head-l,.o1-head-r,.o2-split-l,.o2-split-r,.o2-q-l,.o2-q-r{grid-column:1/-1;border-right:0;padding-right:0;padding-left:0}
+  .of-modal-scrim{padding:0;align-items:flex-end}
+  .of-modal-card{width:100%;max-height:100vh;min-height:100vh;border-radius:0}
+  .of-modal-body{padding:24px 20px 32px}
+  .of-modal-grid{grid-template-columns:1fr;row-gap:24px}
+  .of-modal-hint{display:none}
+}
+
+/* ==========================================================================
+   HYBRID v1 SCOPED BACKGROUND OVERRIDES (zero impact on Option 1-5)
+   Rhythm: Olive hero -> White -> Linen -> Parchment -> Linen -> Dark CTA -> Footer
+   ========================================================================== */
+.hyb-split-linen{background:var(--linen);border-top:1px solid var(--rule-md)}
+.hyb-split-linen .o2-split-l{border-right-color:var(--rule-md)}
+.hyb-split-linen .o2-incl-rows{border-top-color:var(--rule-md)}
+.hyb-split-linen .o2-incl-rows li{border-bottom-color:var(--rule-md)}
+.hyb-split-linen .o2-rule-rows{border-top-color:var(--rule-md)}
+.hyb-split-linen .o2-rule-rows li{border-bottom-color:var(--rule-md)}
+.hyb-calc-linen{background:var(--linen);border-top:1px solid var(--rule-md)}
