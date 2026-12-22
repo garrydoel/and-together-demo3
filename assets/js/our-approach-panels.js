@@ -6,8 +6,11 @@
   var card = scrim.querySelector('.oa-pm-card');
   var body = scrim.querySelector('.oa-pm-body');
   var tabs = Array.prototype.slice.call(scrim.querySelectorAll('[data-oa-panel-tab]'));
-  var panels = { engine: document.getElementById('oa-pm-panel-engine'), timeline: document.getElementById('oa-pm-panel-timeline') };
-  var order = ['engine', 'timeline'];
+  var panels = { engine: document.getElementById('oa-pm-panel-engine'), timeline: document.getElementById('oa-pm-panel-timeline'), calculator: document.getElementById('oa-pm-panel-calculator') };
+  var order = ['engine', 'timeline', 'calculator'];
+  var TITLE_IDS = { engine: 'oa-pm-title-engine', timeline: 'oa-pm-title-timeline', calculator: 'oa-pm-title-calculator' };
+  var iframe = panels.calculator ? panels.calculator.querySelector('iframe') : null;
+  var extLink = scrim.querySelector('[data-oa-panel-ext]');
   var current = 'engine';
   var lastTrigger = null;
   var SVGNS = 'http://www.w3.org/2000/svg';
@@ -85,14 +88,19 @@
       if (on && focusTab) t.focus();
     });
     order.forEach(function (k) { panels[k].hidden = k !== name; });
-    card.setAttribute('aria-labelledby', 'oa-pm-title-' + name);
+    card.setAttribute('aria-labelledby', TITLE_IDS[name]);
+    card.classList.toggle('is-calc', name === 'calculator');
+    if (extLink) extLink.hidden = name !== 'calculator';
+    if (name === 'calculator' && iframe && !iframe.getAttribute('src')) {
+      iframe.setAttribute('src', iframe.getAttribute('data-src'));
+    }
     body.scrollTop = 0;
     if (name === 'engine') schedule();
   }
 
   function focusables() {
     return Array.prototype.filter.call(
-      card.querySelectorAll('button,[href],input,select,textarea,[tabindex]'),
+      card.querySelectorAll('button,[href],input,select,textarea,iframe,[tabindex]'),
       function (el) {
         return el.tabIndex >= 0 && !el.disabled && !el.closest('[hidden]') && (el.offsetWidth || el.offsetHeight || el.getClientRects().length);
       });
@@ -145,6 +153,10 @@
       else if (e.shiftKey && (a === first || a === card)) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && a === last) { e.preventDefault(); first.focus(); }
     }
+  });
+
+  window.addEventListener('message', function (e) {
+    if (e.origin === window.location.origin && e.data && e.data.type === 'oa-calc-close' && isOpen()) close();
   });
 
   window.addEventListener('resize', schedule);

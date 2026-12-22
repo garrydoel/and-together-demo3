@@ -234,3 +234,8 @@ body.page-calculator{--c-olive:#55562A;--c-sage:#5C5D2C;--c-cream:#F5F4EA;--c-li
 .calc .swatch[style*="31583d"]{background:#55562A!important}
 .calc .swatch-band{background:#C3C58A}
 .calc .swatch-dash{border-top-color:#B05E38}
+
+/* Embed mode (?embed=1): frameless inside the /our-approach/ modal. Standalone page unaffected. */
+html.calc-embed .skip,html.calc-embed .site-header,html.calc-embed .mmenu,html.calc-embed .site-footer,html.calc-embed .to-top{display:none!important}
+html.calc-embed body.page-calculator{padding-top:0!important;margin-top:0!important}
+html.calc-embed .calc .calc-main{padding-top:24px;padding-bottom:32px}

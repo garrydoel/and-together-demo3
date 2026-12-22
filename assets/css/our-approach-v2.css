@@ -322,8 +322,6 @@
 .page-our-approach .oa-tg-intro p + p{margin-top:14px}
 .page-our-approach .oa-tg-intro p.oa-tg-lead{font-size:18px}
 .page-our-approach .oa-tg-intro p.oa-tg-strong{font-weight:600;color:#FFFFFF}
-.page-our-approach .oa-tg-ph{margin-top:32px}
-.page-our-approach .oa-tg-ph p.oa-ph{margin:0;display:block;font-size:14px;line-height:20px;font-weight:500;letter-spacing:.01em;padding:11px 18px;border:1px dashed rgba(236,233,214,.55);border-radius:2px;color:#ECE9D6}
 
 .page-our-approach .oa-tg-mid{background:var(--parch);padding:80px 0 84px}
 .page-our-approach p.oa-tg-quote{font-family:var(--serif);font-weight:400;font-size:42px;line-height:54px;letter-spacing:-.02em;color:#4E4F24;max-width:960px;margin:0 0 56px}
@@ -409,7 +407,7 @@ body.oa-pm-lock{overflow:hidden}
 /* Trigger bar */
 .page-our-approach .oa-pm-bar{margin-top:46px;padding-top:26px;border-top:1px solid rgba(236,233,214,.30);display:flex;align-items:center;justify-content:space-between;gap:24px}
 .page-our-approach .oa-pm-bar-lbl{font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pm-parch)}
-.page-our-approach .oa-pm-bar-btns{display:flex;gap:14px}
+.page-our-approach .oa-pm-bar-btns{display:flex;flex-wrap:wrap;gap:12px;min-width:0}
 .page-our-approach .oa-pm-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:11px 20px;border-radius:999px;cursor:pointer;
   border:1px solid rgba(245,244,234,.62);background:rgba(255,255,255,.06);color:#fff;
@@ -436,7 +434,7 @@ body.oa-pm-lock{overflow:hidden}
 }
 .page-our-approach .oa-pm-card:focus{outline:none}
 .page-our-approach .oa-pm-top{
-  flex-shrink:0;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  flex-shrink:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;
   padding:16px 32px;background:var(--pm-linen);border-bottom:1px solid var(--pm-rule-md);
 }
 .page-our-approach .oa-pm-tabs{display:inline-flex;gap:6px;background:var(--pm-parch);padding:4px;border-radius:999px;border:1px solid rgba(92,93,44,.18)}
@@ -555,4 +553,39 @@ body.oa-pm-lock{overflow:hidden}
   .page-our-approach .oa-pm-btn,
   .page-our-approach .oa-pm-tab,
   .page-our-approach .oa-pm-close{transition:none}
+}
+
+/* T-185 Calculator panel (3rd tab) + desktop timeline fit polish */
+.page-our-approach .oa-pm-sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+.page-our-approach .oa-pm-ext{font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--pm-olive-aa);white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.page-our-approach .oa-pm-ext:hover{color:var(--pm-olive-dp)}
+.page-our-approach .oa-pm-ext:focus-visible{outline:2px solid var(--pm-olive-aa);outline-offset:3px;border-radius:2px}
+.page-our-approach .oa-pm-ext[hidden]{display:none!important}
+.page-our-approach .oa-pm-panel--calc{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;width:100%}
+.page-our-approach .oa-pm-panel--calc[hidden]{display:none!important}
+.page-our-approach .oa-pm-iframe{flex:1 1 auto;width:100%;height:100%;min-height:0;border:0;display:block;background:#FFFFFF}
+.page-our-approach .oa-pm-card.is-calc .oa-pm-body{padding:0;overflow:hidden;display:flex;flex-direction:column}
+@media (min-width:961px){
+  .page-our-approach .oa-pm-card.is-calc{max-width:min(1240px,94vw);height:min(88dvh,920px);max-height:calc(100dvh - 40px)}
+  .page-our-approach .oa-pm-top{padding:12px 32px}
+  .page-our-approach .oa-pm-body{padding:22px 48px 24px}
+  .page-our-approach .vp-timeline .vp-eyebrow{margin-bottom:8px}
+  .page-our-approach .vp-timeline .vp-title{margin-bottom:6px}
+  .page-our-approach .vp-timeline .vp-lead{margin-bottom:18px}
+  .page-our-approach .vp-timeline .tl-kpis{margin-bottom:20px}
+  .page-our-approach .vp-timeline .tl-kpi{padding-top:10px}
+  .page-our-approach .vp-timeline .tl-kpi-val{font-size:36px}
+  .page-our-approach .vp-timeline .tl-rows{gap:14px}
+  .page-our-approach .vp-timeline .tl-track{height:36px}
+  .page-our-approach .vp-timeline .tl-axis{margin:4px 0 14px}
+  .page-our-approach .vp-timeline .tl-callout{padding:14px 24px;margin-bottom:12px}
+  .page-our-approach .vp-timeline .tl-footnote{font-size:11.5px;line-height:1.5}
+  .page-our-approach .oa-pm-card.is-calc .oa-pm-body{padding:0}
+}
+@media (max-width:960px){
+  .page-our-approach .oa-pm-card.is-calc .oa-pm-body{padding:0}
+}
+@media (max-width:640px){
+  .page-our-approach .oa-pm-tab{padding:6px 6px;font-size:12px;line-height:1.25}
+  .page-our-approach .oa-pm-top-r{gap:12px}
 }
