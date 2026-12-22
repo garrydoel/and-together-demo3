@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="{{R}}assets/css/insights-hub.css?v=bd0d237d">
+<link rel="stylesheet" href="{{R}}assets/css/insights-hub.css?v=b68acd83">
 <section class="d2-banner d2m ih-d2" aria-labelledby="pg-title"><div class="wrap d2-banner-in">
 <div class="d2-banner-main"><p class="d2-kicker">Built by founders. For founders and leaders.</p>
 <h1 id="pg-title">&amp;insights</h1>
@@ -83,3 +83,74 @@
 <h2 class="h-56">What could your next chapter look like?</h2>
 <p class="lead" style="color:var(--parch)">It starts with a conversation. We'd love to understand what matters to you.</p>
 <div class="ctarow"><a class="btn" href="{{R}}contact/">Book your 15-minute call <i aria-hidden="true">›</i></a></div></div></div></section>
+<script>
+/* T-187 QA: hide the hub Back to top button while it would cover text, links, arrows or images (hub only). */
+(function () {
+  var body = document.body;
+  if (!body || !body.classList || !body.classList.contains('page-insights')) return;
+  var btn = null, raf = 0, M = 4;
+  function hit(a, b) { return a.width > 0 && a.height > 0 && a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top; }
+  function isFocusVis(el) { try { return el.matches(':focus-visible'); } catch (e) { return document.activeElement === el; } }
+  function hiddenEl(el) {
+    if (!el) return false;
+    var cs = window.getComputedStyle(el);
+    return cs.visibility === 'hidden' || cs.display === 'none';
+  }
+  function check() {
+    raf = 0;
+    btn = btn || document.querySelector('.to-top');
+    if (!btn || !btn.getBoundingClientRect) return;
+    if (isFocusVis(btn)) { btn.classList.remove('ih-btt-away'); return; }
+    var r = btn.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    var p = { left: r.left - M, right: r.right + M, top: r.top - M, bottom: r.bottom + M };
+    var bad = false, i, j, n, rs, els;
+    try {
+      var tw = document.createTreeWalker(body, 4, null, false);
+      while (!bad && (n = tw.nextNode())) {
+        if (!n.nodeValue || !/\S/.test(n.nodeValue)) continue;
+        var pe = n.parentElement;
+        if (!pe || btn.contains(pe)) continue;
+        var rg = document.createRange(); rg.selectNodeContents(n);
+        rs = rg.getClientRects();
+        for (j = 0; j < rs.length; j++) { if (hit(rs[j], p)) { if (!hiddenEl(pe)) bad = true; break; } }
+      }
+      if (!bad) {
+        els = body.querySelectorAll('.ih-play, .ih-yt-sub, .ih-media, img, picture, svg');
+        for (i = 0; i < els.length; i++) {
+          if (btn.contains(els[i])) continue;
+          if (hit(els[i].getBoundingClientRect(), p) && !hiddenEl(els[i])) { bad = true; break; }
+        }
+      }
+      if (!bad && document.elementsFromPoint) {
+        var pts = [[(r.left + r.right) / 2, (r.top + r.bottom) / 2], [r.left, r.top], [r.right - 1, r.top], [r.left, r.bottom - 1], [r.right - 1, r.bottom - 1]];
+        for (i = 0; i < pts.length && !bad; i++) {
+          els = document.elementsFromPoint(pts[i][0], pts[i][1]) || [];
+          for (j = 0; j < els.length; j++) {
+            var e = els[j];
+            if (e === btn || btn.contains(e)) continue;
+            if (/^(IMG|SVG|PICTURE|svg)$/.test(e.tagName) || (e.closest && e.closest('.ih-media'))) { bad = true; break; }
+          }
+        }
+      }
+    } catch (err) { bad = false; }
+    btn.classList.toggle('ih-btt-away', bad);
+  }
+  function sched() { if (!raf) raf = (window.requestAnimationFrame || function (f) { return setTimeout(f, 16); })(check); }
+  function later() { sched(); setTimeout(sched, 300); setTimeout(sched, 1200); }
+  function init() {
+    btn = document.querySelector('.to-top');
+    if (!btn) return;
+    btn.addEventListener('focus', sched);
+    btn.addEventListener('blur', sched);
+    btn.addEventListener('keyup', sched);
+    sched();
+  }
+  window.addEventListener('scroll', sched, { passive: true });
+  window.addEventListener('resize', sched);
+  window.addEventListener('hashchange', later);
+  window.addEventListener('load', later);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(sched);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>

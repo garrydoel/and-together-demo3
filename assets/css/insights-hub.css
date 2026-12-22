@@ -324,3 +324,21 @@ body.page-insights .o4-list-box .ih-row { border-bottom-color: var(--ih-rule); }
   body.page-insights #latest-videos .ih-card:hover .ih-play--yt,
   body.page-insights #latest-videos .ih-row:hover .ih-play--yt { transform: translate(-50%, -50%); }
 }
+
+/* T-187 fix [t724u]: trim hub hero top/bottom padding (hub only). */
+body.page-insights.t-hub main>section.d2m.d2-banner.ih-d2 { padding: 36px 0 32px; }
+@media (max-width: 1023px) {
+  body.page-insights.t-hub main>section.d2m.d2-banner.ih-d2 { padding: 32px 0 28px; }
+}
+@media (max-width: 760px) {
+  body.page-insights.t-hub main>section.d2m.d2-banner.ih-d2 { padding: 28px 0 28px; }
+}
+
+/* T-187 fix: darker olive overlay so white hero side links clear AA over the & watermark (matches /our-fees/). */
+body.page-insights .d2-banner::before { opacity: .96; }
+
+/* T-187 QA: compact icon-only Back to top circle tucked to the right edge (hub only). */
+body.page-insights .to-top { right: 12px; bottom: 16px; width: 44px; height: 44px; min-width: 44px; padding: 0; gap: 0; }
+body.page-insights .to-top .to-top-tx { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+/* Hidden while it would cover content; stays focusable and shows on keyboard focus. */
+html.js body.page-insights .to-top.ih-btt-away:not(:focus-visible) { opacity: 0; pointer-events: none; }
