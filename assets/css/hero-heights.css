@@ -1,0 +1,34 @@
+/* T-189: olive top banners matched to /faqs/ (496.8px) on desktop; Garry [t740u] 22 Dec 2026 approved, [t741u] excludes all /insights/ pages and /contact/. */
+@media (min-width: 1024px) {
+  html body.page-about-you main section.d2-banner.ay2-banner,
+  html body.page-our-approach main section.oa-hero,
+  html body.page-our-fees main section.d2-banner,
+  html body.page-our-story main section.d2-banner {
+    box-sizing: border-box !important;
+    height: 496.8px !important;
+    min-height: 496.8px !important;
+    max-height: 496.8px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  html body.page-about-you main section.d2-banner.ay2-banner > .wrap,
+  html body.page-our-approach main section.oa-hero > .wrap,
+  html body.page-our-fees main section.d2-banner > .wrap,
+  html body.page-our-story main section.d2-banner > .wrap {
+    flex: 0 0 auto !important;
+  }
+
+  html body.page-our-team main section.d2-banner.team-d2 {
+    padding-top: 48px !important;
+    padding-bottom: 48px !important;
+  }
+
+  html body:is(.page-matthew-abouzeid, .page-mohneet-dhir) main section.pf-hero.d2-banner.pf-d2 {
+    padding-bottom: 40px !important;
+  }
+}
