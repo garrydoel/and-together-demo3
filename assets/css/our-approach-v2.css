@@ -602,3 +602,20 @@ body.oa-pm-lock{overflow:hidden}
   .page-our-approach #oa-pm-panel-timeline .vp-timeline .tl-axis{margin:2px 0 10px}
   .page-our-approach #oa-pm-panel-timeline .vp-timeline .tl-callout{margin-bottom:8px}
 }
+
+/* T-190: landscape tablet /our-approach/ hero (1024-1135px). Garry approved 23 Dec 2026.
+   Overrides T-189 hero-heights.css (loaded later, !important, specificity 0,2,4) via the doubled .oa-hero class (0,3,4).
+   Hero grows to fit with balanced 56px top/bottom padding (min 496.8px); right column centred against the left.
+   From 1136px the layout already matches desktop, so the band stops at 1135px. */
+@media (min-width: 1024px) and (max-width: 1135px) {
+  html body.page-our-approach main section.oa-hero.oa-hero {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 496.8px !important;
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+  html body.page-our-approach main section.oa-hero .oa-hero-side {
+    align-self: center !important;
+  }
+}
